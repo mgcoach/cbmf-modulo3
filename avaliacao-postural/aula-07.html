@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 7 · Avaliação postural (parte 2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.grid2{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:14px;align-items:start}@media(max-width:600px){.grid2{grid-template-columns:1fr}}
+.ck label{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1.5px solid #ffe0cc;border-radius:10px;padding:8px 10px;margin:6px 0;cursor:pointer}
+.ck input{accent-color:#1a8a3a;width:18px;height:18px;margin-top:2px;flex:none}
+.cmp{width:100%;border-collapse:collapse;margin:10px 0}.cmp th,.cmp td{border:1px solid #ffe0cc;padding:8px;text-align:left;vertical-align:top}.cmp th{background:#fff3ea}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 7 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 7</div>
+<h1>Avaliação estática: músculos tônicos e fásicos, padrão e linha de prumo</h1>
+<p class="lead">Classificação tônico × fásico, inibição recíproca, como padronizar a avaliação (roupa, cabelo, vistas) e por onde a linha de prumo passa em cada vista.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Vista frontal e lateral com a linha de prumo">
+<g font-size="12">
+<g fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2"><circle cx="130" cy="40" r="20"/><rect x="105" y="64" width="50" height="90" rx="16"/><rect x="108" y="154" width="20" height="110" rx="9"/><rect x="132" y="154" width="20" height="110" rx="9"/></g>
+<line x1="130" y1="10" x2="130" y2="272" stroke="#c62839" stroke-width="3"/>
+<g fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2"><circle cx="380" cy="40" r="20"/><rect x="362" y="64" width="34" height="90" rx="14"/><rect x="366" y="154" width="24" height="110" rx="10"/><rect x="360" y="262" width="44" height="10" rx="5"/></g>
+<line x1="376" y1="10" x2="376" y2="272" stroke="#c62839" stroke-width="3"/>
+<g fill="#ff6b1a"><circle cx="376" cy="42" r="5"/><circle cx="376" cy="76" r="5"/><circle cx="376" cy="150" r="5"/><circle cx="376" cy="206" r="5"/><circle cx="376" cy="258" r="5"/></g>
+<g font-weight="700">
+<text x="175" y="40" fill="#c62839">nariz, queixo</text><text x="175" y="100" fill="#c62839">esterno, umbigo</text><text x="175" y="160" fill="#c62839">sínfise púbica</text><text x="175" y="240" fill="#c62839">entre os pés</text>
+<text x="410" y="46" fill="#ff6b1a">orelha</text><text x="410" y="80" fill="#ff6b1a">cabeça do úmero</text><text x="410" y="154" fill="#ff6b1a">trocânter maior</text><text x="410" y="210" fill="#ff6b1a">à frente do joelho</text><text x="410" y="262" fill="#ff6b1a">à frente do maléolo</text></g>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#tf">Tônicos × fásicos</a><a href="#ir">Inibição recíproca</a><a href="#padrao">Padronização</a><a href="#prumo">Linha de prumo</a><a href="#lab">Checklist</a><a href="#extra">O que mais observar</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Músculos <b>tônicos</b> (posturais, fibras tipo I) tendem a <b>encurtar e ficar hiperativos</b>; <b>fásicos</b> (movimento, tipo II) tendem a <b>inibir e atrofiar</b>. A <b>inibição recíproca</b> (Sherrington) relaxa o antagonista quando o agonista contrai. A avaliação estática usa 4 fotos (frente, dois perfis, costas) com <b>roupa e cabelo padronizados</b> e a <b>linha de prumo</b> como referência.</div>
+
+<h2 id="tf">Músculos tônicos × fásicos</h2>
+<table class="cmp">
+<tr><th></th><th style="color:#2f5fd0">Tônicos</th><th style="color:#c62839">Fásicos</th></tr>
+<tr><td><b>Função</b></td><td>Equilíbrio estático, antigravitacionais; impedir/limitar o desequilíbrio</td><td>Equilíbrio dinâmico; alinhamento em movimento (marcha, corrida, força)</td></tr>
+<tr><td><b>Controle</b></td><td>Reflexo, inconsciente</td><td>Voluntário, consciente</td></tr>
+<tr><td><b>Fibras</b></td><td>Tipo I, lentas, vascularizadas, aeróbias</td><td>Tipo II, rápidas, força e velocidade</td></tr>
+<tr><td><b>No desuso / sobrecarga</b></td><td>Encurtam e ficam hiperativos</td><td>Inibem e atrofiam</td></tr>
+</table>
+
+<h2 id="ir">Inibição recíproca (lei de Sherrington)</h2>
+<p>Quando o motoneurônio alfa do <b>agonista</b> é ativado, um interneurônio inibitório na medula inibe o motoneurônio do <b>antagonista</b>. Na flexão do cotovelo, o bíceps contrai e o tríceps é inibido e se alonga. Isso torna o movimento fluido, econômico e ajuda a postura a se manter equilibrada.</p>
+
+<h2 id="padrao">Padronização da avaliação estática</h2>
+<div class="tri">
+<div class="box"><b class="t">Quatro fotos</b>Frente, perfil direito, perfil esquerdo e costas. Em pé (sentado em casos ocupacionais).</div>
+<div class="box"><b class="t">Roupa</b>Sunga/cueca; biquíni/calcinha e sutiã de alça fina — nada de top ou bermuda: é preciso ver escápulas, cristas ilíacas e pregas glúteas.</div>
+<div class="box"><b class="t">Cabelo</b>Preso em coque (não rabo de cavalo nem solto). Seja “chato” com o padrão: ele torna as reavaliações comparáveis.</div></div>
+
+<h2 id="prumo">Por onde passa a linha de prumo</h2>
+<div class="tri">
+<div class="box"><b class="t" style="color:#c62839">Frente</b>Ponta do nariz, meio do queixo, entre as clavículas/esterno, umbigo, sínfise púbica, entre os pés.</div>
+<div class="box"><b class="t" style="color:#ff6b1a">Perfil</b>Orelha, cabeça do úmero, região do trocânter maior/cabeça do fêmur, levemente à frente do joelho e do maléolo lateral.</div>
+<div class="box"><b class="t" style="color:#2f5fd0">Costas</b>Centro do crânio, toda a coluna até o fim da fenda glútea (centro na transição lombossacral).</div></div>
+<p>Exemplo da aula: de frente a pelve parecia alinhada; de costas apareceram desnível das pregas glúteas, inclinação e giro pélvico — por isso todas as vistas.</p>
+
+<h2 id="lab">Checklist de avaliação estática</h2>
+<div class="lab">
+<div class="pills" id="vw"></div>
+<div class="ck" id="ck"></div>
+<p id="pg"></p>
+</div>
+
+<h2 id="extra">O que mais observar</h2>
+<ul><li><b>Distribuição do peso</b> entre os pés e assimetrias de volume (um quadríceps ou panturrilha maior indica dominância).</li>
+<li>Na anamnese: mão dominante, perna de chute.</li>
+<li>Possíveis <b>encurtamentos</b>: ex.: reto femoral encurtado puxando a pelve em anteversão, com abdome fraco → mais lordose.</li>
+<li>A pessoa não precisa parar de treinar por ter escoliose, hiperlordose, hipercifose, valgo ou rotação interna de úmero — precisa de avaliação e prescrição adequadas.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Tônico trava, fásico apaga.”</b> E <b>“nariz-umbigo-púbis”</b> de frente; <b>“orelha-ombro-quadril-joelho-tornozelo”</b> de perfil.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, o tríceps recebe “excitação para relaxar” — o mecanismo é <b>inibição</b>. A divisão tônico × fásico vem do modelo clínico de Janda e é uma simplificação: a maioria dos músculos tem fibras mistas. Cocontração não “arrebenta” músculos — ela é normal e ajuda a estabilizar articulações. E a relação “flexor do quadril encurtado → hiperlordose” é fraca nos estudos; trate como hipótese a testar.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-06.html"><small>Anterior</small>Aula 6 — Avaliação postural (parte 1)</a><a href="aula-08.html"><small>Próxima</small>Aula 8 — Avaliação postural (parte 3)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var V={'Frente':['Altura dos olhos e das orelhas','Clavículas horizontais e altura dos ombros','Mamilos/seios na mesma altura','Umbigo centralizado','Espinhas ilíacas anterossuperiores niveladas','Patelas e alinhamento dos joelhos','Projeção e posição dos pés'],
+'Perfil (dos dois lados)':['Posição da cabeça (anteriorização)','Posição dos ombros (protração)','Curvaturas da coluna (lordose, cifose)','Rotação/inclinação da pelve (EIAS × EIPS)','Projeção do tronco','Posição dos joelhos (flexo, recurvato)'],
+'Costas':['Rotação e inclinação da cabeça','Ombros e braços','Escápulas (altura, afastamento, aladas)','Coluna (desvios laterais)','Inclinação e torção da pelve; pregas glúteas','Lateralidade do tronco','Rotação de joelhos e tíbias','Posição dos pés e calcanhares']};
+var vw=document.getElementById('vw'),ck=document.getElementById('ck'),cur;
+Object.keys(V).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){s(k)};vw.appendChild(b)});
+var st={};
+function s(k){cur=k;vw.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.textContent===k)});ck.innerHTML='';
+V[k].forEach(function(t,i){var id=k+i,l=document.createElement('label');l.innerHTML='<input type="checkbox"'+(st[id]?' checked':'')+'><span>'+t+'</span>';l.querySelector('input').onchange=function(e){st[id]=e.target.checked;p()};ck.appendChild(l)});p()}
+function p(){var n=V[cur].length,c=V[cur].filter(function(_,i){return st[cur+i]}).length;document.getElementById('pg').textContent='Vista "'+cur+'": '+c+' de '+n+' itens observados.'}
+s('Frente');
+})();
+window.FLASH=[
+["Músculos tônicos","Posturais, tipo I; tendem a encurtar e ficar hiperativos."],
+["Músculos fásicos","De movimento, tipo II; tendem a inibir e atrofiar."],
+["Inibição recíproca","Agonista ativa interneurônio que inibe o antagonista."],
+["Fotos da avaliação estática","Frente, perfil D, perfil E, costas."],
+["Roupa padrão","Sunga/cueca; biquíni/calcinha e sutiã de alça fina."],
+["Cabelo","Preso em coque."],
+["Prumo de frente","Nariz, queixo, esterno, umbigo, sínfise púbica, entre os pés."],
+["Prumo de perfil","Orelha, úmero, trocânter, à frente do joelho e do maléolo."],
+["Prumo de costas","Centro do crânio, coluna, fenda glútea."]];
+window.QUIZ=[
+{p:"Músculos tônicos, com desuso ou sobrecarga, tendem a…",o:["Atrofiar","Encurtar e ficar hiperativos","Desaparecer","Virar fásicos"],c:1,e:"Segundo o modelo de Janda."},
+{p:"Na flexão do cotovelo, o tríceps…",o:["É excitado","É inibido","Contrai ao máximo","Não participa"],c:1,e:"Inibição recíproca."},
+{p:"Por que a avaliada não pode usar top?",o:["Estética","Esconde as escápulas","Atrapalha a luz","Não há motivo"],c:1,e:"Sutiã de alça fina."},
+{p:"De perfil, a linha de prumo passa…",o:["Atrás do joelho","Levemente à frente do joelho e do maléolo","No calcanhar","No nariz"],c:1,e:"Referência sagital."},
+{p:"Na aula, o desnível pélvico só apareceu na vista…",o:["Frontal","Posterior","Superior","Nenhuma"],c:1,e:"Por isso todas as vistas."}];
+</script>
+<script src="app.js"></script>
+</body></html>

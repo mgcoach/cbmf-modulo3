@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 11 · Troca gasosa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.alt input[type=range]{width:100%;accent-color:#ff6b1a;height:44px}
+.alt .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+@media(max-width:560px){.alt .row{grid-template-columns:1fr}}
+.alt .k{font-size:13.5px;color:var(--mute)}.alt .v{font-family:Outfit;font-size:28px;font-weight:700;color:var(--or)}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 11 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Respiratório · Aula 11</div>
+<h1>Troca gasosa</h1>
+<p class="lead">O ar do ambiente até o alvéolo, a difusão para o capilar e do capilar para o músculo — e o que muda quando você leva um atleta para competir na altitude.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 420" role="img" aria-label="Pressões parciais de O2 e CO2 no ar, no alvéolo, no sangue arterial, no tecido e no sangue venoso">
+<g font-size="13" fill="currentColor" text-anchor="middle">
+<rect x="20" y="20" width="140" height="70" rx="12" fill="#ff6b1a" opacity=".15"/><text x="90" y="44" font-weight="700">Ar inspirado</text><text x="90" y="64">PO₂ 160 · PCO₂ 0,3</text>
+<rect x="190" y="20" width="140" height="70" rx="12" fill="#ff6b1a" opacity=".22"/><text x="260" y="44" font-weight="700">Traqueia (úmido)</text><text x="260" y="64">PO₂ ~150</text>
+<rect x="360" y="20" width="140" height="70" rx="12" fill="#ff6b1a" opacity=".32"/><text x="430" y="44" font-weight="700">Alvéolo</text><text x="430" y="64">PO₂ 100 · PCO₂ 40</text>
+<path d="M160 55h28M330 55h28" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<rect x="360" y="150" width="140" height="70" rx="12" fill="#c62839"/><text x="430" y="176" fill="#fff" font-weight="700">Sangue arterial</text><text x="430" y="196" fill="#fff">PO₂ 100 · PCO₂ 40</text>
+<rect x="190" y="290" width="140" height="80" rx="12" fill="#7a3cf0" opacity=".18"/><text x="260" y="316" font-weight="700">Tecido (músculo)</text><text x="260" y="336">PO₂ ≤ 40 · PCO₂ ≥ 46</text><text x="260" y="354" font-size="12">O₂ entra · CO₂ sai</text>
+<rect x="20" y="150" width="140" height="70" rx="12" fill="#2f5fd0"/><text x="90" y="176" fill="#fff" font-weight="700">Sangue venoso</text><text x="90" y="196" fill="#fff">PO₂ 40 · PCO₂ 46</text>
+<path d="M430 90 L430 148" stroke="#c62839" stroke-width="4"/><path d="M430 220 C 430 300, 360 330, 332 330" fill="none" stroke="#c62839" stroke-width="4"/>
+<path d="M188 330 C 120 330, 90 290, 90 222" fill="none" stroke="#2f5fd0" stroke-width="4"/><path d="M90 148 C 90 110, 300 110, 358 90" fill="none" stroke="#2f5fd0" stroke-width="4" stroke-dasharray="6 5"/>
+<text x="260" y="128" font-size="12">no alvéolo: O₂ 100 → 40 entra; CO₂ 46 → 40 sai</text>
+</g></svg>
+<figcaption>Valores em mmHg. Cada seta é um gás andando da pressão parcial maior para a menor.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#ar">O ar</a><a href="#difusao">Difusão</a><a href="#alveolo">Alvéolo</a><a href="#numeros">Os números</a><a href="#doencas">O que atrapalha</a><a href="#altitude">Altitude</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Troca gasosa é <b>difusão simples</b>: cada gás vai da <b>pressão parcial</b> maior para a menor. Ar ao nível do mar: 760 mmHg, PO₂ ~160. Umedecido no caminho, chega ao <b>alvéolo com ~100</b>. Sangue venoso chega com PO₂ 40 e PCO₂ 46 → O₂ entra no sangue, CO₂ sai. São <b>70–100 m²</b> de alvéolos. Na <b>altitude</b> a PO₂ do ar cai, a diferença diminui e o corpo precisa se <b>aclimatar</b> (mais ventilação, mais EPO e hemácias, mais capilares).</div>
+
+<h2 id="ar">O ar que respiramos</h2>
+<ul><li><b>~78% nitrogênio</b> (sem papel na produção de energia), <b>~21% oxigênio</b>, <b>~0,04% CO₂</b> e traços de outros gases.</li>
+<li>Cada gás exerce uma <b>pressão parcial</b>; a soma de todas é a <b>pressão atmosférica</b> (lei de Dalton): <b>760 mmHg</b> ao nível do mar.</li>
+<li>PO₂ = 21% × 760 ≈ <b>160 mmHg</b>; PCO₂ ≈ <b>0,3 mmHg</b>.</li></ul>
+<p style="font-size:14.5px;color:var(--mute)"><i>Correção:</i> na transcrição da aula aparece “hidrogênio” para os 78% — o gás majoritário do ar é o <b>nitrogênio</b>.</p>
+
+<h2 id="difusao">Difusão: a física por trás</h2>
+<p>Difusão simples = passagem por uma membrana permeável sem canal específico, a favor da diferença de pressão. Pense no ar sobre a água de um lago: primeiro o O₂ entra rápido na água; as pressões se aproximam; no equilíbrio, entra e sai na mesma taxa.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b>Gás é como <b>gente saindo de um ônibus lotado</b>: vai do lugar cheio (pressão alta) para o vazio (pressão baixa) até equilibrar.</div>
+
+<h2 id="alveolo">O alvéolo</h2>
+<p>Caminho final: bronquíolo terminal → respiratório → ducto alveolar → <b>saco alveolar</b> → <b>alvéolo</b>, cada um envolto por capilares. Um alvéolo é microscópico, mas todos juntos, abertos lado a lado, cobrem <b>70 a 100 m²</b> — quase uma quadra de vôlei de superfície de troca.</p>
+<ul><li>No fim da inspiração, a PO₂ no alvéolo precisa ser <b>maior</b> que no capilar.</li>
+<li>O treino aumenta a <b>densidade de capilares</b> em volta dos alvéolos: a barreira fica mais curta e a troca, mais fácil.</li>
+<li>No caminho até o alvéolo o ar é <b>umedecido</b>: o vapor d'água “toma” parte da pressão. PO₂ cai de 160 (ar) para ~150 (traqueia) e ~100 (alvéolo, misturado ao ar que já estava lá).</li></ul>
+<div class="box prof"><b class="t">O professor destacou</b>Em pé, a gravidade muda a distribuição de ar e sangue entre ápice e base do pulmão — nem toda região troca igual. <i>Precisão:</i> nos livros, a <b>base</b> recebe mais sangue e também mais ventilação que o ápice; o desequilíbrio maior está no <b>ápice</b>, com ar de sobra para pouco sangue. Sobre respirar pela boca, o argumento mais sólido continua sendo o da aula 8: perde-se o aquecimento e a filtração do nariz.</div>
+
+<h2 id="numeros">Os números que você precisa saber</h2>
+<div class="scroll"><table><tr><th>Local</th><th>PO₂ (mmHg)</th><th>PCO₂ (mmHg)</th><th>O que acontece</th></tr>
+<tr><td>Ar inspirado</td><td>160</td><td>0,3</td><td>—</td></tr>
+<tr><td>Alvéolo</td><td>~100</td><td>40</td><td>O₂ vai ao sangue; CO₂ vem do sangue</td></tr>
+<tr><td>Sangue arterial</td><td>~100</td><td>40</td><td>Mantém essas pressões até o capilar (≠ pressão arterial, que cai)</td></tr>
+<tr><td>Tecido</td><td>≤ 40</td><td>≥ 46</td><td>O₂ sai do sangue para o músculo; CO₂ sai do músculo para o sangue</td></tr>
+<tr><td>Sangue venoso</td><td>40</td><td>46</td><td>Volta ao pulmão ainda ~75% saturado</td></tr></table></div>
+
+<h2 id="doencas">O que atrapalha a troca</h2>
+<ul><li><b>Fibrose pulmonar</b> (sequela de covid grave, por exemplo): o tecido de troca vira cicatriz — menos área.</li>
+<li><b>DPOC</b> (doença pulmonar obstrutiva crônica): destruição progressiva dos sacos alveolares por inflamação.</li>
+<li><b>Pneumonia</b>: alvéolos cheios de secreção.</li>
+<li>Alvéolo mal ventilado = região sem troca.</li></ul>
+
+<h2 id="altitude">Altitude: levando o atleta para competir fora</h2>
+<div class="box alt">
+<label for="h" style="font-weight:600">Altitude: <span id="hv">0</span> m</label>
+<input id="h" type="range" min="0" max="8800" step="100" value="0" aria-describedby="hn">
+<div class="row"><div><div class="k">Pressão atmosférica</div><div class="v" id="patm">760</div></div><div><div class="k">PO₂ do ar</div><div class="v" id="po2">160</div></div><div><div class="k">Referência</div><div class="v" id="ref" style="font-size:18px">Nível do mar</div></div></div>
+<p id="hn" style="margin:8px 0 0;font-size:14px;color:var(--mute)">Estimativa aproximada (atmosfera padrão). Cidade do México ~2.240 m · La Paz ~3.640 m · topo do Everest ~8.850 m.</p>
+</div>
+<p>O ar continua tendo 21% de O₂, mas a <b>pressão atmosférica</b> cai — e com ela a PO₂. Menos diferença de pressão = troca mais difícil e saturação mais baixa. Acima de ~5.000 m (≈400 mmHg) não há residência permanente viável.</p>
+<h3>Sintomas antes de aclimatar</h3>
+<p>Tontura, dor de cabeça (neurônios com menos energia), insônia, náusea e vômito, falta de ar, distúrbios gastrointestinais, letargia, fraqueza — e, nos extremos, colapso.</p>
+<h3>Aclimatação (adaptações transitórias)</h3>
+<div class="scroll"><table><tr><th>Quando</th><th>Adaptação</th></tr>
+<tr><td>Imediato → semanas</td><td><b>Hiperventilação</b> (quimiorreceptores): elimina mais CO₂, o que ajuda a segurar o pH</td></tr>
+<tr><td>Dias</td><td>Rim elimina <b>bicarbonato</b> na urina → menos tampão: a mesma carga de treino gera <b>mais acidose</b></td></tr>
+<tr><td>Horas → semanas</td><td><b>EPO (eritropoetina)</b> sobe → medula produz mais hemácias e hemoglobina; sangue mais <b>viscoso</b> (atenção à PA e à hidratação)</td></tr>
+<tr><td>Semanas</td><td>Mais <b>capilares</b> no músculo, mais <b>2,3-BPG</b> (hemoglobina solta O₂ mais fácil), mitocôndrias maiores</td></tr>
+<tr><td>Primeiras semanas</td><td><b>FC de repouso e submáxima mais altas</b> (ex.: 70 vira 80–90): as zonas de treino mudam; mais noradrenalina</td></tr></table></div>
+<div class="box prof"><b class="t">Na prática do treinador</b>Vai levar o atleta para competir na Bolívia ou no México? <b>Conheça a altitude do local.</b> No dia da competição o fisiculturista já está com restrição de líquido e de nutrientes; somar a falta de aclimatação é má ideia. Se houver orçamento, chegar <b>2–3 semanas antes</b> é melhor que voar e subir ao palco no mesmo dia.</div>
+<p style="font-size:14.5px;color:var(--mute)"><i>Precisão:</i> o professor chama o treino em altitude de “doping fisiológico” — é uma estratégia <b>permitida</b>, diferente de usar EPO sintética, que é doping. O benefício ao voltar ao nível do mar dura algumas semanas e varia muito entre atletas.</p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-10.html"><small>Anterior</small>Aula 10 — Transporte de gases</a><a href="aula-12.html"><small>Próxima</small>Aula 12 — Volumes e capacidades pulmonares</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF, com correções de leitura crítica.</p>
+</main>
+<script>
+{
+const h=document.getElementById('h'),hv=document.getElementById('hv'),pa=document.getElementById('patm'),po=document.getElementById('po2'),rf=document.getElementById('ref');
+const R=[[0,'Nível do mar'],[2240,'Cidade do México'],[3640,'La Paz'],[5000,'Limite de moradia'],[8850,'Everest']];
+const upd=()=>{const m=+h.value;const p=760*Math.pow(1-2.25577e-5*m,5.25588);hv.textContent=m.toLocaleString('pt-BR');pa.textContent=Math.round(p);po.textContent=Math.round(p*0.2095);
+let r=R[0][1];R.forEach(([a,n])=>{if(m>=a-150)r=n});rf.textContent=r};
+h.addEventListener('input',upd);upd();
+}
+window.FLASH=[
+["Composição do ar","~78% nitrogênio, ~21% oxigênio, ~0,04% CO₂."],
+["Pressão atmosférica ao nível do mar","760 mmHg (lei de Dalton: soma das pressões parciais)."],
+["PO₂ do ar ao nível do mar","~160 mmHg."],
+["PO₂ no alvéolo","~100 mmHg (o ar é umedecido no caminho)."],
+["Sangue venoso que chega ao pulmão","PO₂ 40, PCO₂ 46."],
+["Área total dos alvéolos","70–100 m²."],
+["Troca gasosa é…","Difusão simples a favor da diferença de pressão parcial."],
+["3 doenças que atrapalham a troca","Fibrose, DPOC e pneumonia."],
+["Por que a altitude atrapalha?","A pressão atmosférica cai e, com ela, a PO₂ — menos diferença para a difusão."],
+["EPO","Hormônio que estimula a medula a produzir hemácias; sobe na altitude."],
+["Aclimatação no pH","Hiperventilação elimina CO₂; rim elimina bicarbonato (menos tampão)."]];
+window.QUIZ=[
+{p:"Qual o gás mais abundante no ar?",o:["Oxigênio","Nitrogênio","Hidrogênio","CO₂"],c:1,e:"~78% do ar é nitrogênio."},
+{p:"Por que a PO₂ cai de 160 no ar para ~100 no alvéolo?",o:["O O₂ é consumido na traqueia","Umidificação e mistura com o ar alveolar","O nitrogênio absorve O₂","Erro de medida"],c:1,e:"O vapor d'água e o ar residual diluem o O₂."},
+{p:"No capilar do músculo, o O₂…",o:["Fica no sangue","Vai para o tecido, pela menor PO₂ ali","Vira CO₂ no sangue","Vai para o alvéolo"],c:1,e:"Do sangue (100) para o tecido (≤40)."},
+{p:"Na altitude, a porcentagem de O₂ no ar…",o:["Cai pela metade","Continua ~21%, mas a pressão parcial cai","Sobe","Zera"],c:1,e:"O que cai é a pressão atmosférica total."},
+{p:"Qual adaptação aumenta as hemácias na altitude?",o:["Mais bicarbonato","Mais EPO","Menos ventilação","Menos 2,3-BPG"],c:1,e:"A eritropoetina estimula a medula."},
+{p:"Fisiculturista vai competir a 3.600 m. Melhor plano?",o:["Voar no dia","Chegar 2–3 semanas antes, se possível","Aumentar a restrição de água","Treinar mais pesado no dia"],c:1,e:"Aclimatação reduz sintomas e riscos."},
+{p:"Qual doença troca tecido de troca por cicatriz?",o:["Pneumonia","Fibrose pulmonar","Anemia","Asma leve"],c:1,e:"A fibrose reduz a área de difusão."}];
+</script>
+<script src="app.js"></script>
+</body></html>

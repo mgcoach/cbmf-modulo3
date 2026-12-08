@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 1 · Filosofia da ciência</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0}@media(max-width:560px){.bars{grid-template-columns:1fr}}
+.bars figure{margin:0}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 1 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 1</div>
+<h1>Filosofia da ciência</h1>
+<p class="lead">Antes de ler qualquer artigo: como o cientista pensa. Indução, dedução, o falseacionismo que move a ciência, como reconhecer pseudociência e falácias — e dois truques de gráfico que enganam muita gente.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 400" role="img" aria-label="Indução vai de observações para leis; dedução vai de leis para previsões; falseacionismo testa hipóteses tentando refutá-las">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<rect x="160" y="20" width="200" height="60" rx="14" fill="#7a3cf0" opacity=".16" stroke="#7a3cf0"/><text x="260" y="46" font-weight="700">Leis e teorias</text><text x="260" y="66" font-size="12">“toda vez que chove…”</text>
+<rect x="20" y="300" width="200" height="60" rx="14" fill="#2f5fd0" opacity=".14" stroke="#2f5fd0"/><text x="120" y="326" font-weight="700">Observações</text><text x="120" y="346" font-size="12">“choveu e caiu uma barata”</text>
+<rect x="300" y="300" width="200" height="60" rx="14" fill="#c62839" opacity=".12" stroke="#c62839"/><text x="400" y="326" font-weight="700">Previsões</text><text x="400" y="346" font-size="12">“vai chover → vai cair barata”</text>
+<path d="M130 298 C 120 200, 170 120, 200 84" fill="none" stroke="#2f5fd0" stroke-width="4"/><text x="92" y="190" fill="#2f5fd0" font-weight="700">Indução ↑</text>
+<path d="M320 84 C 350 120, 400 200, 392 298" fill="none" stroke="#c62839" stroke-width="4"/><text x="440" y="190" fill="#c62839" font-weight="700">Dedução ↓</text>
+<circle cx="260" cy="200" r="58" fill="#ff6b1a"/><text x="260" y="194" fill="#fff" font-weight="700">Falseacionismo</text><text x="260" y="214" fill="#fff" font-size="12">tentar derrubar</text><text x="260" y="230" fill="#fff" font-size="12">a hipótese</text>
+</g></svg>
+<figcaption>A ciência usa teorias passadas para formular hipóteses que <b>possam</b> ser derrubadas — e tenta derrubá-las.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#porque">Por que isso importa</a><a href="#graficos">Gráficos que enganam</a><a href="#ciencia">Ciência, método, estatística</a><a href="#inducao">Indução</a><a href="#deducao">Dedução</a><a href="#falseacionismo">Falseacionismo</a><a href="#pseudo">Pseudociência</a><a href="#falacia">Falácias</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Indução</b>: de muitas observações para uma lei (“todos os cisnes que vi são brancos → todos são brancos”) — útil para aprender, falha como ciência. <b>Dedução</b>: de premissas para uma conclusão — pode ser lógica e mesmo assim falsa se a premissa for falsa. <b>Falseacionismo</b> (Popper): hipóteses precisam poder ser <b>refutadas</b>, e a ciência avança tentando refutá-las. Ser falseável é o que separa ciência de <b>pseudociência</b>.</div>
+
+<h2 id="porque">Por que o treinador precisa de filosofia da ciência</h2>
+<p>Na escola aprendemos <b>o que</b> os cientistas descobriram, mas não <b>como</b> — nem as falhas dos métodos. Resultado: pessoas que acreditam em tudo que leem em rede social, revista ou até em artigo. O objetivo da disciplina é o contrário: <b>não acreditar em tudo</b>, ir às fontes, checar o método, o delineamento e os procedimentos.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b>“Publicado” não é sinônimo de “verdade”. Pergunte sempre: <b>como</b> chegaram a isso? Com que <b>método</b>? Quais as <b>limitações</b>? Isso vale para validade interna (qualidade do estudo) e externa (o quanto se aplica à sua prática).</div>
+<p>Esse pensamento crítico é o que sustenta a <b>prática baseada em evidências</b> — e o que diferencia o profissional que decide por crença ou observação própria.</p>
+
+<h2 id="graficos">Dois truques que você vai ver em gráficos</h2>
+<div class="bars">
+<figure class="fig"><svg viewBox="0 0 300 220" role="img" aria-label="Mesmos dados: com eixo truncado parece enorme, com eixo a partir de zero a diferença é pequena">
+<g font-size="12" fill="currentColor"><text x="10" y="18" font-weight="700">Eixo começando em 34%</text>
+<line x1="40" y1="190" x2="140" y2="190" stroke="currentColor" opacity=".3"/>
+<rect x="55" y="170" width="30" height="20" fill="#2f5fd0"/><rect x="100" y="40" width="30" height="150" fill="#c62839"/>
+<text x="70" y="164" text-anchor="middle">35</text><text x="115" y="34" text-anchor="middle">39,6</text>
+<text x="160" y="18" font-weight="700">Eixo começando em 0</text>
+<line x1="170" y1="190" x2="290" y2="190" stroke="currentColor" opacity=".3"/>
+<rect x="190" y="57" width="30" height="133" fill="#2f5fd0"/><rect x="240" y="40" width="30" height="150" fill="#c62839"/>
+<text x="205" y="51" text-anchor="middle">35</text><text x="255" y="34" text-anchor="middle">39,6</text></g></svg>
+<figcaption><b>Eixo truncado</b>: a mesma diferença de ~4,6 pontos parece gigante à esquerda.</figcaption></figure>
+<figure class="fig"><svg viewBox="0 0 300 220" role="img" aria-label="Consumo de margarina e taxa de divórcio caem juntos ao longo dos anos">
+<g font-size="12" fill="currentColor"><text x="10" y="18" font-weight="700">Margarina × divórcios: r = 0,99</text>
+<line x1="20" y1="190" x2="290" y2="190" stroke="currentColor" opacity=".3"/>
+<path d="M25 50 L60 62 L95 80 L130 96 L165 118 L200 132 L235 150 L270 166" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="M25 60 L60 70 L95 86 L130 100 L165 120 L200 138 L235 152 L270 170" fill="none" stroke="#c62839" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="25" y="210">anos →</text><text x="230" y="40" fill="#c62839">divórcios</text><text x="200" y="100">margarina</text></g></svg>
+<figcaption><b>Correlação espúria</b>: duas coisas caem juntas, correlação quase perfeita — e nenhuma relação de causa.</figcaption></figure>
+</div>
+<ul><li>Sempre olhe <b>os eixos</b> (onde começam, qual a escala) antes de olhar as barras.</li>
+<li>O <b>coeficiente de correlação (r)</b> vai de −1 a +1. Positivo: uma sobe, a outra sobe; negativo: uma sobe, a outra desce. Quanto mais perto de 1 (ou −1), mais forte a <b>associação</b> — mas <b>associação não é causa</b>.</li></ul>
+
+<h2 id="ciencia">Ciência, método e estatística</h2>
+<div class="scroll"><table><tr><th>Conceito</th><th>O que é</th></tr>
+<tr><td><b>Ciência</b></td><td>Ferramenta humana para compreender fenômenos da natureza: algo acontece ao acaso ou não? Há diferença entre condições? Uma intervenção (treino, suplemento) causa um efeito?</td></tr>
+<tr><td><b>Método científico</b></td><td>Procedimentos <b>sistematizados</b> para responder à pergunta de pesquisa, desenhados para <b>minimizar vieses</b>. Método ruim → resultado inválido, por melhor que seja a estatística.</td></tr>
+<tr><td><b>Estatística</b></td><td>Testes matemáticos que <b>sintetizam os dados</b> e investigam relações, causas e efeitos.</td></tr></table></div>
+
+<h2 id="inducao">Indução (indutivismo)</h2>
+<p>Generalizar uma <b>lei universal</b> a partir de uma lista finita de observações feitas pelos sentidos. Ex.: “todas as academias que vi têm piso de borracha → todas as academias têm piso de borracha”.</p>
+<h3>As 3 condições do indutivismo</h3>
+<ol><li><b>Muitas</b> observações.</li><li>Repetidas em <b>condições variadas</b> (lago, fazenda, floresta…).</li><li><b>Nenhuma</b> observação pode contradizer a lei.</li></ol>
+<div class="duo">
+<div class="box ex"><b class="t">Os cisnes</b>10 mil cisnes brancos em vários lugares → “todos os cisnes são brancos”. Basta <b>um cisne negro</b> para derrubar a lei. Número grande de observações aumenta a probabilidade, mas nunca dá certeza.</div>
+<div class="box ex"><b class="t">O peru indutivista</b>Alimentado todo dia às 9h, o peru “aprende” que às 9h vem comida. Na véspera de Natal, às 9h, vira ceia. Premissas verdadeiras, conclusão falsa.</div></div>
+<h3>Por que a indução não serve para fazer pesquisa</h3>
+<ul><li>Não dá para provar o futuro pela experiência do passado (lógica circular).</li>
+<li>Observar “sem teoria e sem preconceito” é impossível: <b>toda observação depende de teoria</b> (só faz sentido medir glicemia em diabéticos porque já sabemos que ela se relaciona com diabetes). E teorias podem estar erradas.</li>
+<li>Indução continua ótima para <b>aprender</b> (pôs a mão no forno, queimou) e funcionou para leis da óptica e dos planetas — mas não é o método da ciência.</li></ul>
+
+<h2 id="deducao">Dedução (dedutivismo)</h2>
+<p>Lógica que parte de <b>premissas</b> e chega a uma <b>conclusão</b>.</p>
+<div class="duo">
+<div class="box"><b class="t">Válido</b>1. Todas as aulas do Gustavo são legais.<br>2. Esta aula é do Gustavo.<br>3. Logo, esta aula é legal. ✓</div>
+<div class="box"><b class="t">Inválido</b>1. <b>Algumas</b> aulas do Gustavo são legais.<br>2. Esta aula é do Gustavo.<br>3. Logo, esta aula é legal. ✗ (não decorre)</div></div>
+<div class="box prof"><b class="t">O problema da dedução</b>Um argumento pode ser <b>perfeitamente lógico com uma premissa falsa</b>. “Leite causa inflamação em humanos; ele toma leite; logo ele terá inflamação” — a lógica funciona, a premissa não. Por isso não leia um artigo como verdade absoluta (“faça o que o estudo fez e terá o mesmo resultado”): pergunte como os dados foram analisados, quais os erros e em que circunstância a hipótese foi testada.</div>
+
+<h2 id="falseacionismo">Falseacionismo — o método da ciência</h2>
+<ul><li>A ciência avança formulando hipóteses <b>testáveis e potencialmente refutáveis</b> (falseáveis), usando o conhecimento anterior.</li>
+<li>Em seguida, faz tentativas exaustivas e deliberadas de <b>derrubá-las</b>. Conhecimento é sempre <b>provisório</b>: avança por tentativa e erro.</li>
+<li>Falsear não “prova” nada — mostra que estamos mais perto da resposta. Rejeitar uma hipótese também é aprender.</li>
+<li>Especular é bem-vindo, desde que a hipótese possa ser testada e seja abandonada quando se mostrar falsa.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b>Pergunta-teste para qualquer afirmação: <b>“Que resultado provaria que isso está errado?”</b> Se não existe nenhum, não é ciência.</div>
+
+<h2 id="pseudo">Pseudociência</h2>
+<p>Prática, crença ou afirmação que se diz científica mas é incompatível com o método científico. Sinais de alerta:</p>
+<ul><li>Resultados <b>não reprodutíveis</b> por outros grupos.</li>
+<li><b>Não falseável</b>: não existe teste capaz de mostrar que está errada.</li>
+<li>Falta de <b>parcimônia</b>: explicações complicadas quando há explicações simples.</li>
+<li>Sem controle de qualidade; linguagem obscura ou mística.</li>
+<li>Mostra só os dados favoráveis (infelizmente, alguns estudos bons também escondem dados contrários).</li>
+<li>Apresenta afirmações como fatos; apoia-se em <b>evidência anedótica</b> (“funcionou comigo”).</li></ul>
+<p>Exemplos citados em aula: astrologia, ufologia, parapsicologia, medicina alternativa e homeopatia. Relatos de caso têm valor para <b>gerar hipóteses</b>, não para confirmá-las.</p>
+
+<h2 id="falacia">Falácias</h2>
+<p>Raciocínios <b>errados com aparência de corretos</b>, por manipulação intencional ou erro involuntário. A mais comum: <b>ad hominem</b> — atacar a pessoa em vez do argumento (clássico em debate político: em vez de responder, o candidato ataca o adversário).</p>
+<div class="box ex"><b class="t">Na academia</b>“Esse estudo não vale porque o autor é magro” é ad hominem. Critique o <b>método</b>, a <b>amostra</b>, a <b>análise</b> — não a pessoa.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="index.html"><small>Voltar</small>Índice da matéria</a><a href="aula-02.html"><small>Próxima</small>Aula 2 — Tipos de estudos I</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo). O trecho final do áudio desta aula ficou ilegível na transcrição.</p>
+</main>
+<script>
+window.FLASH=[
+["Indução","Generalizar uma lei a partir de observações individuais."],
+["3 condições do indutivismo","Muitas observações, em condições variadas, sem nenhuma contradição."],
+["Problema do cisne","Um único cisne negro derruba “todos os cisnes são brancos”."],
+["Peru indutivista","Premissas verdadeiras levando a conclusão falsa."],
+["Dedução","De premissas para uma conclusão; pode ser lógica com premissa falsa."],
+["Falseacionismo","Hipóteses refutáveis + tentativas de refutá-las: o método da ciência."],
+["Critério de demarcação","Ser falseável separa ciência de pseudociência."],
+["Eixo truncado","Gráfico que começa acima de zero e exagera diferenças."],
+["Correlação espúria","Associação forte sem relação causal (margarina × divórcios)."],
+["Coeficiente r","Vai de −1 a +1; mede associação, não causa."],
+["Ad hominem","Atacar a pessoa em vez do argumento."],
+["Sinais de pseudociência","Não reprodutível, não falseável, anedótica, linguagem obscura, dados escolhidos."]];
+window.QUIZ=[
+{p:"“Todos os alunos que treinaram em jejum que conheço emagreceram; logo, treinar em jejum emagrece todo mundo.” Isso é…",o:["Dedução válida","Indução","Falseacionismo","Meta-análise"],c:1,e:"Generalização a partir de observações individuais."},
+{p:"Qual o maior problema da dedução?",o:["Não usa lógica","Pode ser lógica e ainda assim falsa se a premissa for falsa","Precisa de muitos dados","Só serve em física"],c:1,e:"Lógica impecável não salva uma premissa errada."},
+{p:"Segundo o falseacionismo, uma boa hipótese é…",o:["Impossível de refutar","Testável e potencialmente refutável","Baseada em relatos","Sempre confirmada"],c:1,e:"Se nada pode derrubá-la, não é científica."},
+{p:"Correlação de 0,99 entre duas variáveis prova…",o:["Causa e efeito","Uma associação forte, não necessariamente causal","Que o estudo é falso","Nada"],c:1,e:"Margarina não causa divórcio."},
+{p:"Um gráfico com eixo começando em 34% serve para…",o:["Mostrar a diferença real","Exagerar visualmente uma diferença pequena","Mostrar correlação","Mostrar desvio padrão"],c:1,e:"Olhe sempre onde o eixo começa."},
+{p:"Qual NÃO é sinal de pseudociência?",o:["Resultados não reprodutíveis","Hipótese falseável testada por vários grupos","Evidência anedótica","Linguagem mística"],c:1,e:"Falseabilidade e reprodução são marcas da ciência."},
+{p:"“Esse estudo não vale porque o autor é de outra linha de treino.” Isso é…",o:["Crítica metodológica","Ad hominem","Indução","Dedução válida"],c:1,e:"Ataca a pessoa, não o método."}];
+</script>
+<script src="app.js"></script>
+</body></html>

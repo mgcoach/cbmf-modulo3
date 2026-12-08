@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 9 · Título, resultados, discussão e conclusão</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:700px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff6ef;border:1.5px dashed var(--or);border-radius:12px;padding:12px;word-break:break-word}
+.f b{color:var(--or)}
+.sort{display:grid;gap:8px;margin:10px 0}
+.sort .it{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px;border:1.5px solid #e4e4e4;border-radius:12px}
+.sort .it span{flex:1 1 240px}
+.sort select{font:inherit;padding:6px;border-radius:8px}
+.ok{color:#1a8a3a;font-weight:700}.no{color:#c62839;font-weight:700}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 9 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 9</div>
+<h1>Título, resultados, discussão e conclusão</h1>
+<p class="lead">O que cada seção final de um artigo deve entregar — e os erros que denunciam um estudo mal escrito. Exemplo do começo ao fim: o estudo do grupo comparando rest-pause, drop-set e treino tradicional.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 320" role="img" aria-label="A hipótese da introdução é respondida pelos resultados, explicada na discussão e fechada na conclusão">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<rect x="10" y="20" width="150" height="70" rx="14" fill="#ff6b1a"/><text x="85" y="50" fill="#fff" font-weight="700">Introdução</text><text x="85" y="72" fill="#fff" font-size="12">hipótese e objetivo</text>
+<rect x="185" y="20" width="150" height="70" rx="14" fill="#c62839"/><text x="260" y="50" fill="#fff" font-weight="700">Métodos</text><text x="260" y="72" fill="#fff" font-size="12">como testar</text>
+<rect x="360" y="20" width="150" height="70" rx="14" fill="#2f5fd0"/><text x="435" y="50" fill="#fff" font-weight="700">Resultados</text><text x="435" y="72" fill="#fff" font-size="12">o que se viu (sem opinião)</text>
+<path d="M162 55h20M337 55h20" stroke="currentColor" stroke-width="3"/>
+<rect x="185" y="130" width="150" height="70" rx="14" fill="#7a3cf0"/><text x="260" y="160" fill="#fff" font-weight="700">Discussão</text><text x="260" y="182" fill="#fff" font-size="12">por que e o que muda</text>
+<path d="M435 92 C 435 160, 380 165, 338 165" fill="none" stroke="currentColor" stroke-width="3"/>
+<rect x="185" y="240" width="150" height="60" rx="14" fill="#222"/><text x="260" y="266" fill="#fff" font-weight="700">Conclusão</text><text x="260" y="286" fill="#fff" font-size="12">responde a hipótese</text>
+<path d="M260 202v34" stroke="currentColor" stroke-width="3"/>
+<path d="M85 92 C 85 270, 120 270, 182 270" fill="none" stroke="#ff6b1a" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="70" y="250" fill="#ff6b1a" font-size="12">fecha o ciclo</text>
+</g></svg>
+<figcaption>A conclusão responde à pergunta que a introdução fez. O título é escrito por último.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#resultados">Resultados</a><a href="#estat">Reportar estatística</a><a href="#exemplo">Exemplo</a><a href="#discussao">Discussão</a><a href="#limitacoes">Limitações</a><a href="#conclusao">Conclusão</a><a href="#titulo">Título</a><a href="#jogo">Em que seção?</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Resultados</b>: só fatos, sem comentário, na mesma ordem e nomes da introdução, desfecho primário primeiro, figuras/tabelas para os dados principais, estatística bem reportada. <b>Discussão</b>: síntese dos achados no 1º parágrafo, um parágrafo por variável comparando com a literatura e explicando <b>os próprios resultados</b>, e no fim limitações e aplicação prática. <b>Conclusão</b>: responde objetivo e hipótese sem repetir resultados nem discutir. <b>Título</b>: específico — variáveis, população, desenho e, se quiser, o achado.</div>
+
+<h2 id="resultados">Resultados</h2>
+<ul><li>Respondem à hipótese da introdução: <b>confirmam ou rejeitam</b>. Se o método foi ruim (ex.: hipertrofia medida com fita métrica em vez de ultrassom, biópsia, DEXA ou ressonância), a resposta é limitada.</li>
+<li><b>Sem comentários nem especulação</b> — isso é da discussão.</li>
+<li>Mesma <b>ordem</b> e mesma <b>nomenclatura</b> da introdução e dos métodos.</li>
+<li><b>Desfecho primário em primeiro</b> (se o principal é hipertrofia, ela vem antes).</li>
+<li>Dados principais em <b>figuras</b> (mostram padrões e relações) ou <b>tabelas</b> (quando os valores exatos importam: média, DP, IC 95%, mín./máx.); secundários no texto.</li>
+<li><b>Não repetir</b> no texto o que já está na tabela/figura; não exagerar no número de figuras.</li>
+<li>Tendência central (média ou mediana, conforme a distribuição) + variabilidade (DP, IC 95%, intervalo interquartil). Dizer a <b>direção</b> (maior/menor), não só “houve diferença”.</li>
+<li>Duas casas decimais.</li></ul>
+
+<h2 id="estat">Como reportar uma ANOVA</h2>
+<div class="f"><b>F</b>(<b>gl do efeito</b>, <b>gl do resíduo</b>) = valor; <b>p</b> = valor; tamanho de efeito<br>ex.: F(2, 24) = 9,81; p = 0,001</div>
+<p>A ANOVA só diz que <b>existe</b> diferença; quem diz <b>onde</b> ela está é o teste <b>post hoc</b> (comparações múltiplas) — que precisa ser reportado.</p>
+
+<h2 id="exemplo">O exemplo do grupo</h2>
+<div class="duo">
+<div class="box"><b class="t">Hipótese</b>Com volume equalizado, rest-pause e drop-set gerariam mais força e hipertrofia que o tradicional, em homens treinados (8 semanas).</div>
+<div class="box"><b class="t">Resultados (força)</b>Todos melhoraram o 1RM do agachamento pré → pós (figura com cada participante como uma linha e a diferença média em kg). Post hoc: rest-pause &gt; tradicional; rest-pause = drop-set; drop-set = tradicional. Tamanho de efeito grande para o rest-pause.</div>
+<div class="box"><b class="t">Conclusão</b>Rest-pause pode gerar mais força que o tradicional com volume igual; na espessura muscular, só tendência no ponto distal da coxa, de magnitude modesta. Sugestão: estudar os sistemas <b>sem</b> equalizar volume, que é a característica deles na prática.</div></div>
+
+<h2 id="discussao">Discussão</h2>
+<p>Objetivos: <b>explicar</b> os achados, <b>interpretar</b> seu significado à luz do que já se sabia, convencer sobre o avanço e mostrar o que há de novo — “mais um tijolinho na parede do conhecimento”.</p>
+<ol><li><b>1º parágrafo</b>: síntese e destaque dos principais achados, conectando objetivo → hipótese → resultado. Ex.: “Até onde sabemos, este é o primeiro estudo a comparar… Os achados sugerem que o rest-pause…”.</li>
+<li><b>Parágrafos seguintes</b> (≈ 4–5, às vezes com subtítulos): um por variável dependente. Começa relembrando o achado (sem números), compara com estudos anteriores (concordam? discordam?) e <b>explica</b>. Ex.: a pausa do rest-pause permitiria manter carga maior por mais tempo → mais tensão mecânica → mais força — assumido como <b>especulativo</b>.</li>
+<li><b>Últimos parágrafos</b>: limitações e aplicação prática.</li></ol>
+<div class="box prof"><b class="t">Erro comum</b>Discutir os resultados <b>dos outros</b> em vez dos próprios. Citar a literatura serve para explicar o que <b>o seu</b> estudo encontrou (e por que pode ter divergido).</div>
+
+<h2 id="limitacoes">Limitações e aplicação prática</h2>
+<p>Dizer o que o estudo <b>não permite concluir</b> e por quê. No exemplo:</p>
+<ul><li>Achados válidos para <b>homens treinados</b> — não para mulheres ou idosos.</li>
+<li>Força medida em teste <b>dinâmico</b> (1RM), não isométrico ou isocinético.</li>
+<li>Hipertrofia medida em <b>um músculo</b> (vasto lateral).</li>
+<li>Dieta por <b>recordatório autorrelatado</b>, que pode diferir do consumo real; a randomização ajuda a diluir confusões.</li></ul>
+<p>Estudos bem escritos evitam <b>clichês</b> (“a amostra foi pequena, novos estudos são necessários”) e não usam falha de método como desculpa. Sejam simples: o estudo não salva o mundo, adiciona um tijolinho prático.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<ul><li>Responde às perguntas da introdução (objetivo e hipótese).</li>
+<li><b>Não repete</b> os resultados e <b>não discute</b>.</li>
+<li>Pode ser seção própria ou o último parágrafo da discussão, conforme a revista.</li></ul>
+
+<h2 id="titulo">Título</h2>
+<p>Escrito por último. Um bom título traz as <b>variáveis</b> (independente e dependente), a <b>população</b>, o <b>desenho</b> (randomizado, duplo-cego…) e, opcionalmente, o achado principal. Pode ser:</p>
+<div class="scroll"><table><tr><th>Forma</th><th>Exemplo</th></tr>
+<tr><td>Afirmativo</td><td>Exercícios com cargas mais leves produzem maior fadiga aguda e prolongada em membros superiores</td></tr>
+<tr><td>Negativo</td><td>Exercícios com cargas mais leves não produzem maior fadiga…</td></tr>
+<tr><td>Interrogativo</td><td>Exercícios com cargas mais leves produzem maior fadiga…?</td></tr></table></div>
+<p>Títulos específicos aumentam leituras e facilitam a indexação; curtos e genéricos não refletem o conteúdo.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>R</b>esultados = <b>R</b>elatar. <b>D</b>iscussão = <b>D</b>ar o porquê. <b>C</b>onclusão = <b>C</b> responder a pergunta (e calar).</div>
+
+<h2 id="jogo">Em que seção isso deveria estar?</h2>
+<div class="sort" id="sort"></div>
+<p id="ponto"></p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-08.html"><small>Anterior</small>Aula 8 — Resumo, introdução e métodos</a><a href="aula-10.html"><small>Próxima</small>Aula 10 — Interpretação de gráficos</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda). Exemplo: Enes et al. (2021), Applied Physiology, Nutrition, and Metabolism.</p>
+</main>
+<script>
+(function(){
+var S=['Resultados','Discussão','Conclusão'];
+var I=[["“O 1RM aumentou de 142,2 para 162,8 kg no grupo drop-set; F(2, 24) = 9,81; p = 0,001.”",0],["“Talvez a pausa permita manter carga maior por mais tempo, aumentando a tensão mecânica.”",1],["“O rest-pause pode gerar mais força que o tradicional quando o volume é igual.”",2],["“Nossos achados concordam com estudos brasileiros que não viram diferença entre drop-set e tradicional.”",1],["“Os achados valem para homens treinados e não podem ser extrapolados para idosos.”",1],["Figura com a diferença média pós − pré de cada grupo.",0]];
+var w=document.getElementById('sort'),p=document.getElementById('ponto');
+function sc(){var n=0;[].forEach.call(w.querySelectorAll('select'),function(s,i){if(+s.value===I[i][1])n++});p.innerHTML='Acertos: <b>'+n+' de '+I.length+'</b>'}
+I.forEach(function(x){var r=document.createElement('div');r.className='it';var t=document.createElement('span');t.textContent=x[0];var s=document.createElement('select');s.innerHTML='<option value="-1">seção…</option>'+S.map(function(o,i){return '<option value="'+i+'">'+o+'</option>'}).join('');var f=document.createElement('b');s.onchange=function(){var ok=+s.value===x[1];f.className=ok?'ok':'no';f.textContent=ok?'✓':'✗ '+S[x[1]];sc()};r.appendChild(t);r.appendChild(s);r.appendChild(f);w.appendChild(r)});sc();
+})();
+window.FLASH=[
+["Resultados","Relatam o que se encontrou, sem comentário."],
+["Ordem dos resultados","A mesma da introdução; desfecho primário primeiro."],
+["Figura × tabela","Figura mostra padrão; tabela quando os valores exatos importam."],
+["Reportar ANOVA","F(gl efeito, gl resíduo) = x; p = y; tamanho de efeito."],
+["Post hoc","Mostra onde estão as diferenças que a ANOVA detectou."],
+["1º parágrafo da discussão","Síntese dos principais achados ligada à hipótese."],
+["Erro na discussão","Discutir os resultados dos outros em vez dos próprios."],
+["Fim da discussão","Limitações e aplicação prática."],
+["Clichê a evitar","“Amostra pequena, mais estudos são necessários.”"],
+["Conclusão","Responde objetivo e hipótese; não repete resultados nem discute."],
+["Bom título","Variáveis, população, desenho e (opcional) o achado."],
+["Formas de título","Afirmativo, negativo ou interrogativo."]];
+window.QUIZ=[
+{p:"“Acreditamos que isso ocorreu por maior tensão mecânica” deve estar em…",o:["Resultados","Discussão","Métodos","Título"],c:1,e:"Explicações e especulação vão na discussão."},
+{p:"A ANOVA deu p = 0,001. O que falta reportar?",o:["Nada","O post hoc mostrando entre quais grupos está a diferença","O título","O resumo"],c:1,e:"A ANOVA só diz que existe diferença."},
+{p:"O que NÃO deve aparecer na conclusão?",o:["Resposta à hipótese","Repetição dos valores dos resultados","Aplicação prática breve","Resposta ao objetivo"],c:1,e:"Conclusão não repete resultados nem discute."},
+{p:"Qual título é mais específico?",o:["Treino e músculo","Efeitos do rest-pause e drop-set na força e hipertrofia de homens treinados: ensaio randomizado","Musculação","Um estudo sobre força"],c:1,e:"Traz variáveis, população e desenho."},
+{p:"Medir força só com 1RM dinâmico limita a conclusão porque…",o:["1RM não vale nada","Não se sabe se o ganho seria igual em testes isométricos/isocinéticos","É caro","Não tem estatística"],c:1,e:"Limitação de generalização da medida."},
+{p:"Nos resultados, os dados principais geralmente aparecem…",o:["Só no resumo","Em figuras e tabelas","Na discussão","Nas referências"],c:1,e:"Secundários vão no texto."}];
+</script>
+<script src="app.js"></script>
+</body></html>

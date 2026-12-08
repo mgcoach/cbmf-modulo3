@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 13 · Quadríceps e panturrilha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab select,.lab input[type=number]{font:inherit;font-weight:700;padding:7px 12px;border-radius:10px;border:1.5px solid #ffd2b5;background:#fff;max-width:100%}
+.lab label{display:block;margin:8px 0 4px;font-weight:700}
+.lab input[type=range]{width:100%;accent-color:#ff6b1a}
+.out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}@media(max-width:560px){.out{grid-template-columns:1fr}}
+.out div{background:#fff;border:1.5px solid #ffe0cc;border-radius:12px;padding:10px}.out b{display:block;font-size:1.25rem;color:#ff6b1a}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:700;font-size:.85rem;color:#fff}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 13 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 13</div>
+<h1>Quadríceps e panturrilha</h1>
+<p class="lead">Anatomia funcional, variações anatômicas que tornam cada aluno único, braços de momento e o que os estudos de hipertrofia mostram para reto femoral, vastos, gastrocnêmios e sóleo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Coxa e perna com reto femoral, vastos, gastrocnêmio e sóleo">
+<g font-size="12">
+<path d="M130 30 Q100 140 140 230 L200 230 Q215 140 190 30 Z" fill="#f0a030" opacity=".55"/>
+<path d="M150 40 Q140 140 165 225 L180 225 Q195 140 175 40 Z" fill="#ff6b1a"/>
+<path d="M192 160 Q215 200 200 232 L185 232 Z" fill="#c62839" opacity=".8"/>
+<path d="M108 120 Q100 180 140 230 L150 230 Q120 180 120 120 Z" fill="#2f5fd0" opacity=".7"/>
+<circle cx="170" cy="242" r="12" fill="#ddd" stroke="#bbb"/>
+<path d="M340 40 Q300 110 330 170 L360 250 L375 250 Q395 160 380 100 Q378 60 360 40 Z" fill="#1a8a3a" opacity=".45"/>
+<path d="M340 50 Q315 100 335 150 L355 150 Q372 100 360 50 Z" fill="#c62839" opacity=".85"/>
+<path d="M352 50 Q385 95 372 150 L360 150 Q362 100 352 50 Z" fill="#ff6b1a" opacity=".85"/>
+<line x1="365" y1="250" x2="365" y2="268" stroke="#999" stroke-width="5"/>
+<g font-weight="700"><text x="20" y="30" fill="#ff6b1a">Reto femoral</text><text x="20" y="46" fill="currentColor" font-weight="400">biarticular</text>
+<text x="20" y="100" fill="#2f5fd0">Vasto lateral</text><text x="222" y="200" fill="#c62839">Vasto medial</text><text x="222" y="120" fill="#f0a030">Vastos</text>
+<text x="400" y="70" fill="#ff6b1a">Gastrocnêmio</text><text x="400" y="86" fill="currentColor" font-weight="400">medial e lateral</text>
+<text x="400" y="190" fill="#1a8a3a">Sóleo</text><text x="400" y="206" fill="currentColor" font-weight="400">monoarticular</text>
+<text x="380" y="266" fill="currentColor" font-weight="400">tendão do calcâneo</text></g>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#quad">Quadríceps</a><a href="#variacoes">Variações anatômicas</a><a href="#inervacao">Inervação</a><a href="#braco">Braço de momento e pinação</a><a href="#rf">Reto femoral</a><a href="#lab">Laboratório</a><a href="#torque">Torque no agachamento</a><a href="#pant">Panturrilha</a><a href="#estudos">Estudos de panturrilha</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Os três <b>vastos</b> só estendem o joelho; o <b>reto femoral</b> também flexiona o quadril. Se o quadril estende junto com o joelho (agachamento), o reto femoral quase não muda de comprimento — e cresceu pouco no estudo clássico. Na panturrilha, o <b>gastrocnêmio</b> é biarticular e o <b>sóleo</b> não: com o joelho flexionado o gastrocnêmio entra em insuficiência ativa. Treinar a panturrilha mais alongada e girar os pés podem mudar a hipertrofia. E as pessoas variam muito por dentro.</div>
+
+<h2 id="quad">Quadríceps: quatro cabeças, duas funções</h2>
+<div class="duo">
+<div class="box"><b class="t">Vastos (monoarticulares)</b><b>Lateral</b>: trocânter maior/linha intertrocantérica e lábio lateral da linha áspera. <b>Medial</b>: linha intertrocantérica e lábio medial da linha áspera. <b>Intermédio</b>: dois terços superiores da face anterior do fêmur (mais profundo). Todos inserem na patela → ligamento da patela → tuberosidade da tíbia. Função: <b>extensão do joelho</b>.</div>
+<div class="box"><b class="t">Reto femoral (biarticular)</b>Origem na espinha ilíaca anterior inferior e acima do acetábulo; mesma inserção dos vastos. Funções: <b>flexão do quadril</b>, <b>extensão do joelho</b> e anteversão da pelve. Por cruzar duas articulações, pode entrar em insuficiência ativa ou mal mudar de comprimento (paradoxo de Lombard).</div></div>
+
+<h2 id="variacoes">Variações anatômicas: cada aluno é um</h2>
+<ul><li>Dissecção de 40 membros (20 cadáveres): disposição em três camadas — reto femoral superficial, vastos lateral e medial intermediários, intermédio profundo.</li>
+<li>Vasto lateral e vasto medial às vezes se dividem em porções <b>longa</b> e <b>oblíqua</b>; o vasto lateral oblíquo estava separado por tecido fibroadiposo em 35% dos casos.</li>
+<li>Fusões entre os vastos, inserções variáveis na patela e até um cordão fibroso ligando o vasto medial oblíquo ao adutor magno.</li>
+<li>“Quinta cabeça” (tensor do vasto intermédio): quatro fascículos entre vasto lateral e intermédio, inseridos na borda lateral do tendão do quadríceps.</li>
+<li>Relato de 2022 com três cabeças adicionais; estudos antigos citam até oito.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Quadríceps, quíntuplo, sêxtuplo…”</b> — o livro mostra o padrão, o aluno pode ser a exceção. Não extrapole um resultado para todo mundo.</div>
+
+<h2 id="inervacao">Inervação</h2>
+<p>Nervo femoral, raízes <b>L2–L4</b>, com <b>L3 predominante</b>. L2 contribui mais para o reto femoral; L4 também participa (no vasto medial apareceu em ~21% dos casos). Útil para entender reflexo patelar e quadros clínicos.</p>
+
+<h2 id="braco">Braço de momento e pinação</h2>
+<ul><li>O braço de momento do <b>ligamento da patela</b> sobe nos primeiros graus e depois <b>cai</b> com o aumento da flexão do joelho; reto femoral e vastos seguem a mesma tendência.</li>
+<li>Braço de momento não é tudo: capacidade de torque também depende de fatores fisiológicos (comprimento-tensão, área).</li>
+<li>Quadríceps é muito <b>peniforme</b> e grande em área: músculo “de força”. O ângulo de penação tende a ser maior em treinados.</li>
+<li>A curva força × ângulo do joelho é parabólica (pico no meio da amplitude).</li>
+<li>Com o <b>quadril estendido</b>, o torque extensor do joelho foi menor — mas desvantagem mecânica não significa menos hipertrofia.</li></ul>
+
+<h2 id="rf">Reto femoral: quando ele cresce?</h2>
+<div class="tri">
+<div class="box"><b class="t">Agachamento</b>Quadril e joelho estendem juntos: alonga de um lado e encurta do outro. Kubo e colaboradores (2019): sem hipertrofia significativa do reto femoral.</div>
+<div class="box"><b class="t">Cadeira extensora</b>Quadril parado: o comprimento muda só pelo joelho. Reclinar o encosto (quadril mais estendido) deixa o reto femoral mais alongado.</div>
+<div class="box"><b class="t">Larsen e colaboradores (2024)</b>Cadeira com quadril mais estendido: tendência de hipertrofia um pouco maior. Efeito pequeno e estudo com limitações — não extrapolar.</div></div>
+<p>Outros exercícios com quadril parado: sissy squat e extensão nórdica reversa. No búlgaro, a <b>perna de trás</b> fica com o quadril estendido e o joelho flexionando (parecido com o sissy). Flexores do quadril, como o reto femoral, também trabalham no abdominal com os pés presos se a coluna não flexiona.</p>
+
+<h2 id="lab">Laboratório: o que muda em cada exercício</h2>
+<div class="lab">
+<select id="ex"></select>
+<div class="out"><div>Comprimento do reto femoral / gastrocnêmio<b id="o1"></b></div><div>Ênfase provável<b id="o2"></b></div><div>Evidência<b id="o3"></b></div></div>
+<p id="o4"></p>
+</div>
+
+<h2 id="torque">Torque no joelho no agachamento</h2>
+<p>Torque = força × braço de momento. A linha da resistência desce sobre o meio do pé; o braço de momento do joelho é a distância horizontal do joelho até essa linha. Tronco mais ereto, joelho mais à frente ou calço no calcanhar aumentam essa distância → <b>mais quadríceps</b>.</p>
+<div class="lab">
+<label>Carga total (barra + corpo acima do joelho): <span id="kg"></span> kg</label><input type="range" id="m" min="40" max="200" value="100">
+<label>Distância joelho → linha da resistência: <span id="cm"></span> cm</label><input type="range" id="d" min="0" max="25" value="10">
+<svg viewBox="0 0 520 170" id="sq"></svg>
+<div class="out"><div>Torque no joelho<b id="tq"></b></div><div>Leitura<b id="lv"></b></div><div>Como aumentar<b style="font-size:1rem">calço no calcanhar, tronco ereto</b></div></div>
+</div>
+
+<h2 id="pant">Panturrilha (tríceps sural)</h2>
+<div class="duo">
+<div class="box"><b class="t">Gastrocnêmio (biarticular)</b>Cabeças medial e lateral nos côndilos femorais (face posterior) → tendão do calcâneo. Faz <b>flexão plantar</b> e <b>flexão do joelho</b>. Mais ligado à produção de força.</div>
+<div class="box"><b class="t">Sóleo (monoarticular)</b>Cabeça da fíbula e linha do sóleo da tíbia → calcâneo. Só <b>flexão plantar</b>. Muito grande, mais oxidativo e resistente à fadiga; empurra a panturrilha para trás.</div></div>
+<p>Joelho <b>flexionado</b> (panturrilha sentado): gastrocnêmio já encurtado no joelho → ramo ascendente da curva comprimento-tensão (<b>insuficiência ativa</b>), sem tensão passiva.</p>
+
+<h2 id="estudos">Estudos de panturrilha</h2>
+<div class="tri">
+<div class="box"><b class="t">Kassiano e colaboradores (2023)</b>Amplitude completa × parcial alongada × parcial encurtada: a <b>parcial alongada</b> deu mais hipertrofia dos dois gastrocnêmios.</div>
+<div class="box"><b class="t">Kinoshita e colaboradores (2023)</b>Em pé × sentado: mais hipertrofia do gastrocnêmio em pé; o <b>sóleo cresceu de forma parecida</b> nos dois — isolar mais não garantiu crescer mais.</div>
+<div class="box"><b class="t">Nunes e colaboradores (2020)</b>Pés para <b>dentro</b> → mais gastrocnêmio <b>lateral</b>; pés para <b>fora</b> → mais <b>medial</b>. Confirmou uma prática empírica do fisiculturismo.</div></div>
+
+<div class="box prof"><b class="t">Leitura crítica</b>Na transcrição o vasto medial aparece como camada mais profunda; o profundo é o <b>vasto intermédio</b>. O fenômeno do reto femoral no agachamento é chamado de <b>paradoxo de Lombard</b>. E “desvantagem mecânica” (menor capacidade de torque) não é sinônimo de pior estímulo: cada estudo é um recorte, com amostra e método próprios.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-12.html"><small>Anterior</small>Aula 12 — Dorsal</a><a href="aula-14.html"><small>Próxima</small>Aula 14 — Bíceps e tríceps</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var E=[
+{n:'Cadeira extensora (sentado ~90°)',a:'Muda só pelo joelho',b:'Quadríceps todo',c:'Boa',t:'Quadril parado: o reto femoral trabalha de verdade, mas já encurtado no quadril.'},
+{n:'Cadeira extensora reclinada',a:'Mais alongado',b:'Reto femoral',c:'Tendência',t:'Quadril mais estendido: menos torque, porém reto femoral mais longo; Larsen e colaboradores (2024) viram tendência de mais hipertrofia.'},
+{n:'Sissy squat / nórdica reversa',a:'Alongado e variando',b:'Reto femoral + vastos',c:'Plausível',t:'Quadril estendido e parado, joelho flexionando e estendendo.'},
+{n:'Agachamento livre',a:'Quase não muda',b:'Vastos',c:'Boa',t:'Quadril e joelho estendem juntos. Kubo e colaboradores (2019): reto femoral sem hipertrofia significativa.'},
+{n:'Búlgaro — perna de trás',a:'Alongado',b:'Reto femoral',c:'Plausível',t:'Quadril parado em extensão e joelho flexionando. Cuidado: a falha costuma vir pela perna da frente.'},
+{n:'Abdominal com pés presos',a:'Encurta (flexão de quadril)',b:'Flexores do quadril',c:'Plausível',t:'Cadeia fechada: a pelve gira sobre o fêmur. Para o abdome, peça flexão da coluna.'},
+{n:'Panturrilha em pé (joelho estendido)',a:'Gastrocnêmio alongado',b:'Gastrocnêmios + sóleo',c:'Boa',t:'Mais hipertrofia do gastrocnêmio que sentado (Kinoshita e colaboradores, 2023).'},
+{n:'Panturrilha sentado (joelho flexionado)',a:'Gastrocnêmio encurtado',b:'Sóleo',c:'Boa',t:'Insuficiência ativa do gastrocnêmio. Mas o sóleo cresceu parecido em pé e sentado.'},
+{n:'Panturrilha parcial na parte alongada',a:'Alongado',b:'Gastrocnêmios',c:'Boa',t:'Kassiano e colaboradores (2023): mais hipertrofia que a amplitude completa.'},
+{n:'Panturrilha com pés para dentro',a:'—',b:'Gastrocnêmio lateral',c:'Boa',t:'Nunes e colaboradores (2020). Pés para fora: mais medial.'}];
+var s=$('ex');E.forEach(function(e,i){var o=document.createElement('option');o.value=i;o.textContent=e.n;s.appendChild(o)});
+var C={'Boa':'#1a8a3a','Tendência':'#f0a030','Plausível':'#2f5fd0'};
+function u(){var e=E[+s.value];$('o1').textContent=e.a;$('o2').textContent=e.b;$('o3').innerHTML='<span class="tag" style="background:'+C[e.c]+'">'+e.c+'</span>';$('o4').textContent=e.t}
+s.onchange=u;u();
+var m=$('m'),d=$('d');
+function q(){var M=+m.value,D=+d.value,T=M*9.81*D/100;$('kg').textContent=M;$('cm').textContent=D;$('tq').textContent=Math.round(T)+' N·m';
+$('lv').textContent=D<4?'Quase zero no joelho':D<12?'Moderado':'Alto: mais quadríceps';
+var kx=200+D*8,h='<line x1="40" y1="150" x2="480" y2="150" stroke="#bbb" stroke-width="3"/><rect x="180" y="140" width="60" height="10" rx="3" fill="#999"/>';
+h+='<line x1="210" y1="20" x2="210" y2="150" stroke="#2f5fd0" stroke-width="2" stroke-dasharray="6 5"/><text x="216" y="30" font-size="12" fill="#2f5fd0" font-weight="700">linha da resistência</text>';
+h+='<line x1="200" y1="145" x2="'+kx+'" y2="95" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><circle cx="'+kx+'" cy="95" r="9" fill="#ff6b1a"/>';
+h+='<line x1="'+kx+'" y1="95" x2="'+(kx-90)+'" y2="70" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>';
+h+='<line x1="210" y1="95" x2="'+kx+'" y2="95" stroke="#c62839" stroke-width="3"/><text x="'+((210+kx)/2)+'" y="88" text-anchor="middle" font-size="12" fill="#c62839" font-weight="700">'+D+' cm</text><text x="'+(kx+14)+'" y="100" font-size="12" fill="#ff6b1a" font-weight="700">joelho</text>';
+$('sq').innerHTML=h}
+m.oninput=q;d.oninput=q;q();
+})();
+window.FLASH=[
+["Vastos","Monoarticulares: só extensão do joelho."],
+["Reto femoral","Biarticular: flexão do quadril, extensão do joelho, anteversão pélvica."],
+["Camadas do quadríceps","Reto femoral superficial; vastos lateral e medial no meio; intermédio profundo."],
+["Quinta cabeça","Tensor do vasto intermédio, entre vasto lateral e intermédio."],
+["Inervação do quadríceps","Nervo femoral, L2–L4, L3 predominante."],
+["Braço de momento do ligamento da patela","Sobe nos primeiros graus e cai com mais flexão."],
+["Kubo 2019","Agachamento: reto femoral sem hipertrofia significativa."],
+["Larsen 2024","Cadeira com quadril mais estendido: tendência de mais hipertrofia."],
+["Gastrocnêmio","Flexão plantar e flexão do joelho (biarticular)."],
+["Sóleo","Só flexão plantar; mais oxidativo."],
+["Kassiano 2023","Parcial alongada > completa para gastrocnêmios."],
+["Kinoshita 2023","Em pé > sentado para gastrocnêmio; sóleo parecido."],
+["Nunes 2020","Pés para dentro → lateral; para fora → medial."]];
+window.QUIZ=[
+{p:"Por que o reto femoral cresce pouco no agachamento?",o:["Não é ativado","Quadril e joelho estendem juntos e o comprimento quase não muda","Ele é monoarticular","Por causa da carga baixa"],c:1,e:"Paradoxo de Lombard; Kubo e colaboradores, 2019."},
+{p:"Qual ajuste aumenta o torque no joelho no agachamento?",o:["Inclinar mais o tronco","Calço no calcanhar e tronco ereto","Barra mais baixa nas costas","Pés mais abertos"],c:1,e:"O joelho vai à frente da linha da resistência."},
+{p:"Na panturrilha sentado, o gastrocnêmio…",o:["Está alongado","Entra em insuficiência ativa","Não existe","Faz extensão do joelho"],c:1,e:"Encurtado no joelho, ramo ascendente da curva."},
+{p:"Kinoshita e colaboradores mostraram que o sóleo…",o:["Só cresceu sentado","Cresceu parecido em pé e sentado","Não cresceu","Atrofiou em pé"],c:1,e:"Isolar mais não garantiu crescer mais."},
+{p:"Pés para dentro na flexão plantar enfatizam…",o:["Gastrocnêmio medial","Gastrocnêmio lateral","Sóleo","Tibial anterior"],c:1,e:"Nunes e colaboradores, 2020."},
+{p:"Qual vasto é o mais profundo?",o:["Lateral","Medial","Intermédio","Reto femoral"],c:2,e:"Fica sob o reto femoral."}];
+</script>
+<script src="app.js"></script>
+</body></html>

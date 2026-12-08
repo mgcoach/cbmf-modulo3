@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 5 · Torque e ângulos de resistência (parte 2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab select{font:inherit;font-weight:700;padding:8px 12px;border-radius:10px;border:1.5px solid #ffd2b5;background:#fff;max-width:100%}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:.9em;margin:6px 0}
+.leg i{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.tri div{border:1.5px solid #e4e4e4;border-radius:14px;padding:10px;text-align:center;font-size:.9em}.tri b{display:block;margin-top:4px;color:var(--or)}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 5 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 5</div>
+<h1>Torque e ângulos de resistência — parte 2</h1>
+<p class="lead">Máquinas, cames e elásticos; força-ângulo × torque-ângulo; e a ideia central da aula: comparar a <b>demanda</b> do exercício com a <b>capacidade</b> do músculo de produzir torque em cada ângulo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Capacidade de produzir torque versus demanda do exercício ao longo da amplitude">
+<g font-size="13">
+<line x1="50" y1="230" x2="490" y2="230" stroke="#999"/><line x1="50" y1="30" x2="50" y2="230" stroke="#999"/>
+<path d="M50 70 Q270 90 490 200" fill="none" stroke="#1a8a3a" stroke-width="4"/>
+<path d="M50 225 Q300 210 490 60" fill="none" stroke="#c62839" stroke-width="4"/>
+<text x="60" y="60" fill="#1a8a3a" font-weight="700">Capacidade (abdutores do ombro)</text>
+<text x="300" y="52" fill="#c62839" font-weight="700">Demanda (elevação lateral)</text>
+<text x="270" y="258" text-anchor="middle" fill="currentColor">Abdução do ombro: 0° → 90°</text>
+<text x="380" y="150" fill="currentColor" font-weight="700">difícil aqui</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#maquinas">Máquinas</a><a href="#forca">Força × torque</a><a href="#variacoes">Mesmo movimento, outra curva</a><a href="#magnitude">Formato × magnitude</a><a href="#capacidade">Capacidade × demanda</a><a href="#cuidados">Cuidados</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Máquinas com polia de raio fixo dão <b>torque constante</b>; cames (raio variável) e máquinas com anilha no braço criam <b>curvas</b>. A curva de força na mão não é a curva de torque na articulação. O mesmo movimento pode ter pico no início, no meio ou no fim, conforme a origem da força. E o mais útil: comparar a curva do exercício com a <b>capacidade</b> do músculo naquele ângulo — elevação lateral exige mais justamente onde o ombro é mais fraco. Sem regras rígidas: fadiga, técnica e antropometria mudam tudo.</div>
+
+<h2 id="maquinas">Máquinas: constante ou variável?</h2>
+<div class="tri">
+<div>Polia de raio fixo<b>Torque constante</b>Força tangencial ao arco (sempre perpendicular à alavanca) e de mesma magnitude.</div>
+<div>Came (polia de raio variável)<b>Torque varia pela força</b>A distância é a mesma; o que muda é a magnitude da força que chega à alavanca.</div>
+<div>Alavanca com anilha (articulada)<b>U invertido</b>O peso no braço da máquina muda de distância ao eixo da máquina.</div></div>
+<ul><li><b>Cadeira extensora articulada com anilhas</b>: a alavanca da máquina começa inclinada (já com torque), fica horizontal no meio (pico) e se aproxima do eixo no fim → menor força na canela no final da concêntrica.</li>
+<li><b>Cadeira flexora com came</b> (exemplo da aula): força aumenta no início da flexão e cai no fim → U invertido. Parecida com a curva de capacidade dos flexores do joelho.</li>
+<li>Não generalize “cadeira extensora = torque constante”: depende da <b>máquina</b>.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Raio fixo = reta. Came = a força desenha a curva. Anilha no braço = sino.</b></div>
+
+<h2 id="forca">Força-ângulo não é torque-ângulo</h2>
+<p>Na remada cavalinho, a força na mão cai com a inclinação da barra (curva de força descendente), mas a distância da mão ao ombro cresce: o <b>torque no ombro é praticamente ascendente</b>. Para o torque, sempre multiplique a força pela distância à articulação (veja a <a href="aula-01.html#remada">aula 1</a>).</p>
+
+<h2 id="variacoes">Mesmo movimento, picos diferentes</h2>
+<p>Abdução do ombro com três origens de força:</p>
+<div class="tri">
+<div>Peso livre (halter)<b>Pico no fim</b>Braço horizontal a 90° de abdução.</div>
+<div>Cabo horizontal (polia na altura da mão)<b>Pico no início</b>Braço ao lado do corpo já perpendicular ao cabo.</div>
+<div>Cabo intermediário<b>Pico no meio</b>A perpendicular acontece no meio (~60°).</div></div>
+<p>Variar o ângulo de maior exigência pode distribuir a fadiga, mudar o recrutamento e enfatizar o músculo em comprimentos diferentes. É uma <b>estratégia</b>, não uma regra de “melhor” ou “pior”.</p>
+
+<h2 id="magnitude">Formato e magnitude da variação</h2>
+<div class="duo">
+<div class="box"><b class="t">Abdução de quadril com elástico (miniband)</b>Ascendente e com <b>grande variação</b>: a tensão do elástico cresce muito ao esticar, enquanto a alavanca da perna quase não muda.</div>
+<div class="box"><b class="t">Abdução de quadril deitada com caneleira</b>Curva quase descendente, mas com <b>pouca variação</b>: a perna fica perto da horizontal durante quase todo o movimento.</div></div>
+<p>Além do formato (ascendente, descendente…), olhe <b>quanto</b> o torque varia.</p>
+
+<h2 id="capacidade">Capacidade × demanda</h2>
+<ul><li><b>Força potente</b>: o músculo tem braço de momento bem menor que a resistência (o “cabo de guerra” perdido). Precisa de muita força para pouco torque.</li>
+<li>A <b>linha de ação</b> pesa: no deltoide com o braço abaixo de 90°, boa parte da força vira <b>coaptação</b> (comprime a articulação) e só uma parte gira o úmero.</li>
+<li>Os modelos da literatura estimam a <b>capacidade de produzir torque</b> em cada ângulo (braço de momento + relação força-comprimento + arquitetura).</li></ul>
+<div class="lab">
+<select id="sel"></select>
+<div class="leg"><span><i style="background:#1a8a3a"></i>Capacidade do músculo (ilustrativa)</span><span><i style="background:#c62839"></i>Demanda do exercício</span></div>
+<svg viewBox="0 0 520 250" id="cap" role="img" aria-label="Curvas de capacidade e demanda"></svg>
+<p id="capt"></p>
+</div>
+<p class="src">Curvas qualitativas para estudo, baseadas nos formatos descritos na aula. Os modelos reais variam entre estudos e entre pessoas.</p>
+
+<h2 id="cuidados">Cuidado com regras</h2>
+<ul><li><b>Fadiga</b>: a aceleração cai ao longo da série (F = m·g + m·a), mudando a força real e a curva de repetição para repetição.</li>
+<li><b>Técnica</b>: agachamento com tronco inclinado → mais momento no quadril e menos no joelho; tronco ereto e joelho à frente → o contrário. Não existe “a curva do agachamento”; existe a curva <b>daquela execução</b>.</li>
+<li><b>Antropometria</b>: tamanho dos segmentos, mobilidade do tornozelo, braço de força e área de secção transversa (músculo maior = braço maior).</li>
+<li><b>Variabilidade</b>: mesmo nos poucos modelos de extensão de quadril, uns têm pico de capacidade com o quadril mais flexionado e outros mais estendido. Imagine na vida real.</li></ul>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-04.html"><small>Anterior</small>Aula 4 — Torque e ângulos de resistência (parte 1)</a><a href="aula-06.html"><small>Próxima</small>Aula 6 — Biomecânica muscular</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function bell(x,c,w){return Math.exp(-Math.pow((x-c)/w,2))}
+var C=[
+{n:'Flexão do cotovelo × rosca direta',ax:'Flexão do cotovelo: 0° → 130°',cap:function(x){return .35+.65*bell(x,.58,.45)},dem:function(x){return Math.abs(Math.sin(x*130*Math.PI/180))},t:'Boa combinação: a capacidade dos flexores tem pico perto de 70–80° e a rosca com peso livre tem pico em 90°. Tensão considerável em quase toda a amplitude.'},
+{n:'Extensão do cotovelo × máquina de raio fixo',ax:'Extensão do cotovelo ao longo da amplitude',cap:function(x){return .78+.12*Math.sin(x*Math.PI)},dem:function(){return .75},t:'A capacidade dos extensores é mais linear; uma máquina de torque constante acompanha bem esse perfil.'},
+{n:'Abdução do ombro × elevação lateral',ax:'Abdução do ombro: 0° → 90°',cap:function(x){return 1-.65*x},dem:function(x){return Math.sin(x*Math.PI/2)},t:'Descompasso: a demanda cresce justamente onde a capacidade cai. Ajuda a explicar por que a elevação lateral é tão difícil no topo. Não é ruim — é uma característica.'},
+{n:'Extensão do ombro × barra fixa / puxada',ax:'Do ombro flexionado (acima da cabeça) até o tronco',cap:function(x){return 1-.6*x},dem:function(x){return .2+.8*bell(x,.45,.3)},t:'O pico da resistência (~90° de flexão) cai numa região de boa capacidade dos extensores.'},
+{n:'Extensão do ombro × remada com peso livre',ax:'Do braço à frente/abaixo até a extensão máxima',cap:function(x){return 1-.6*x},dem:function(x){return .15+.85*x},t:'O pico de torque vem no fim, com o ombro estendido, onde a capacidade é menor. Bom cenário para deltoide posterior e retratores da escápula.'}];
+var s=$('sel');C.forEach(function(c,i){var o=document.createElement('option');o.value=i;o.textContent=c.n;s.appendChild(o)});
+function draw(){var c=C[+s.value],L=50,R=495,T=20,B=200,h='<line x1="'+L+'" y1="'+B+'" x2="'+R+'" y2="'+B+'" stroke="#999"/><line x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+B+'" stroke="#999"/>';
+function pl(fn,col){var p=[];for(var k=0;k<=100;k++){var x=k/100;p.push((L+(R-L)*x)+','+(B-(B-T)*Math.max(0,Math.min(1,fn(x)))))}return '<polyline fill="none" stroke="'+col+'" stroke-width="4" points="'+p.join(' ')+'"/>'}
+h+=pl(c.cap,'#1a8a3a')+pl(c.dem,'#c62839');
+h+='<text x="'+((L+R)/2)+'" y="'+(B+24)+'" text-anchor="middle" font-size="12" fill="currentColor">'+c.ax+'</text><text x="'+(L+4)+'" y="'+(T-4)+'" font-size="12" fill="currentColor">Torque relativo</text>';
+$('cap').innerHTML=h;$('capt').textContent=c.t}
+s.onchange=draw;draw();
+})();
+window.FLASH=[
+["Polia de raio fixo","Força perpendicular e constante: torque constante."],
+["Came","Muda a força que chega à alavanca."],
+["Extensora com anilha no braço","U invertido; pico com a alavanca da máquina horizontal."],
+["Força-ângulo × torque-ângulo","Torque = força × distância à articulação."],
+["Abdução com halter","Pico no fim (90°)."],
+["Abdução com cabo horizontal","Pico no início."],
+["Miniband na abdução de quadril","Ascendente, com grande variação."],
+["Capacidade dos abdutores do ombro","Cai com a abdução."],
+["Capacidade dos flexores do cotovelo","U invertido, pico ~70–80°."],
+["Remada com peso livre","Pico na extensão máxima do ombro, onde a capacidade é menor."],
+["O que muda a curva além do equipamento","Fadiga, técnica e antropometria."]];
+window.QUIZ=[
+{p:"Máquina com polia de raio fixo e força sempre perpendicular à alavanca gera torque…",o:["Ascendente","Descendente","Constante","Em U invertido"],c:2,e:"Mesma força e mesma distância."},
+{p:"Numa máquina com came, o torque muda principalmente porque…",o:["A distância à alavanca muda","A magnitude da força na alavanca muda","A gravidade muda","O aluno acelera"],c:1,e:"A força continua perpendicular."},
+{p:"Elevação lateral com halter: demanda alta quando…",o:["Os abdutores estão mais fortes","Os abdutores estão mais fracos (perto de 90°)","O braço está ao lado do corpo","Nunca"],c:1,e:"Descompasso entre capacidade e demanda."},
+{p:"Abdução do ombro com cabo na altura da mão tem pico de torque…",o:["No início","No meio","No fim","Nenhum"],c:0,e:"Braço perpendicular ao cabo logo no início."},
+{p:"Por que o deltoide precisa de muita força perto de 0° de abdução?",o:["Está alongado demais","Boa parte da força vira coaptação na articulação","Não tem braço de momento","Por causa da gravidade"],c:1,e:"Linha de ação desfavorável."},
+{p:"Agachamento com tronco mais inclinado…",o:["Aumenta o momento no joelho","Aumenta o momento no quadril e diminui no joelho","Não muda nada","Zera o torque no quadril"],c:1,e:"A técnica muda a curva."}];
+</script>
+<script src="app.js"></script>
+</body></html>

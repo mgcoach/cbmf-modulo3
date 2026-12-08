@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 13 · Lendo artigos em inglês</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.glos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:12px 0}
+.glos button{font:inherit;text-align:left;border:1.5px solid #e4e4e4;border-radius:12px;padding:12px;background:#fff;cursor:pointer;min-height:76px;color:inherit}
+.glos button b{display:block;font-family:Outfit,sans-serif;font-size:1.05em}
+.glos button span{display:none;color:var(--or);font-weight:600}
+.glos button.on{border-color:var(--or);background:#fff6ef}
+.glos button.on span{display:block}
+.glos button.on i{display:none}
+.glos i{color:#999;font-size:.85em}
+.trad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.trad{grid-template-columns:1fr}}
+.trad div{border-radius:12px;padding:12px;border:1.5px solid #e4e4e4}
+.trad small{display:block;font-weight:700;margin-bottom:4px}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 13 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 13</div>
+<h1>Lendo artigos em inglês</h1>
+<p class="lead">O idioma não pode ser a barreira entre você e a boa evidência. Onde achar artigos em português, como traduzir um PDF inteiro sem cair nas armadilhas do “pé da letra”, a Cochrane em português e o glossário que você vai encontrar em todo artigo de treino.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 300" role="img" aria-label="Caminho: buscar em português (SciELO, LILACS, Cochrane), traduzir o PDF com DeepL ou Google mantendo o original ao lado, e montar um glossário">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<rect x="10" y="40" width="150" height="110" rx="16" fill="#2f5fd0" opacity=".15" stroke="#2f5fd0"/><text x="85" y="72" font-weight="700" fill="#2f5fd0">1 · Buscar</text><text x="85" y="96" font-size="12">SciELO · LILACS</text><text x="85" y="114" font-size="12">Cochrane (PT)</text><text x="85" y="132" font-size="12">PubMed se faltar</text>
+<rect x="185" y="40" width="150" height="110" rx="16" fill="#ff6b1a" opacity=".18" stroke="#ff6b1a"/><text x="260" y="72" font-weight="700" fill="#ff6b1a">2 · Traduzir</text><text x="260" y="96" font-size="12">PDF inteiro no DeepL</text><text x="260" y="114" font-size="12">ou Google Tradutor</text><text x="260" y="132" font-size="12">original ao lado</text>
+<rect x="360" y="40" width="150" height="110" rx="16" fill="#c62839" opacity=".13" stroke="#c62839"/><text x="435" y="72" font-weight="700" fill="#c62839">3 · Aprender</text><text x="435" y="96" font-size="12">glossário da área</text><text x="435" y="114" font-size="12">séries e podcasts</text><text x="435" y="132" font-size="12">com legenda</text>
+<path d="M162 95h20M337 95h20" stroke="currentColor" stroke-width="3"/>
+<text x="260" y="200" font-weight="700">O que vale é o rigor do estudo,</text><text x="260" y="222" font-weight="700">não o idioma nem só a revista.</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#portugues">Artigos em português</a><a href="#qualidade">Nacional × internacional</a><a href="#tradutor">Traduzindo o PDF</a><a href="#armadilhas">Armadilhas</a><a href="#cochrane">Cochrane</a><a href="#glossario">Glossário</a><a href="#dicas">Dicas finais</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Não é preciso dominar inglês para ler ciência. Comece pelas bases com artigos em português (<b>SciELO</b>, <b>LILACS</b>, <b>Cochrane</b> com revisões traduzidas); se não achar, vá ao PubMed e <b>traduza o PDF inteiro</b> (DeepL costuma ser melhor que o Google; IA também ajuda) — sempre com o <b>original ao lado</b>, porque o tradutor erra termos técnicos e bagunça tabelas. Monte um <b>glossário</b> da área e consuma conteúdo em inglês para ganhar vocabulário.</div>
+
+<h2 id="portugues">Onde achar artigos em português</h2>
+<div class="duo">
+<div class="box"><b class="t">SciELO</b>Revistas por área (Ciências da Saúde, Biológicas…), por idioma e por periódico. Busca com descritores em português, mas o operador em inglês: <code>treinamento resistido AND hipertrofia</code> (12 resultados no exemplo). Muitos artigos têm resumo, texto e PDF em português <b>e</b> inglês — você escolhe.</div>
+<div class="box"><b class="t">LILACS</b>Literatura Latino-Americana e do Caribe em Ciências da Saúde: artigos, teses e dissertações em português, espanhol e inglês (segundo a aula, mais de 900 periódicos e cerca de 1 milhão de registros).</div></div>
+
+<h2 id="qualidade">Revista nacional × internacional</h2>
+<p>As melhores revistas, em geral, são internacionais — mas há revistas brasileiras com bom rigor, e certas evidências só fazem sentido em revista nacional. Lembre: <b>quem faz a qualidade é o rigor metodológico do estudo</b>, não apenas a revista.</p>
+
+<h2 id="tradutor">Traduzindo o artigo inteiro</h2>
+<ol><li>Baixe o PDF do artigo.</li>
+<li>Abra o tradutor na aba de <b>documentos</b>; defina o idioma de origem (<b>inglês</b>) e de destino (<b>português do Brasil</b>) em vez de “detectar”.</li>
+<li>Arraste o PDF ou clique em “procurar arquivo” → <b>Traduzir</b> (artigos com figuras demoram mais) → baixe a versão traduzida.</li>
+<li>Leia com o <b>original ao lado</b>.</li></ol>
+<div class="trad">
+<div><small>Original</small>Resistance Training Volume Enhances Muscle Hypertrophy but Not Strength in Trained Men</div>
+<div style="border-color:#c62839"><small style="color:#c62839">Google (pé da letra)</small>O volume do treinamento de resistência melhora os músculos Hipertrofia, mas não força em homens treinados</div>
+<div style="border-color:#1a8a3a"><small style="color:#1a8a3a">DeepL (melhor)</small>O volume de treinamento de resistência aumenta a hipertrofia muscular, mas não a força em homens treinados — só falta trocar por “treinamento resistido”</div></div>
+<p>O professor prefere o <b>DeepL</b>: tradução mais natural e menos desconfiguração do layout. Pode pedir conta ou ter limite de uso. Ferramentas de <b>IA</b> também traduzem e explicam PDFs — com o mesmo cuidado de conferir.</p>
+
+<h2 id="armadilhas">Armadilhas da tradução automática</h2>
+<ul><li><b>Pé da letra</b>: <i>resistance training</i> vira “treinamento de resistência” (o certo é treinamento resistido/de força).</li>
+<li><b>Layout desconfigurado</b>, principalmente em <b>tabelas e resultados</b> — justamente a parte mais importante. Confira no original.</li>
+<li>Trecho confuso? Copie o parágrafo original e traduza só ele.</li>
+<li>Conhecer a área ajuda a perceber quando a tradução não faz sentido.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Traduziu? Confira números e tabelas no original.</b> Texto pode sair torto; número errado muda a conclusão.</div>
+
+<h2 id="cochrane">Cochrane Library</h2>
+<ul><li>Biblioteca de <b>revisões sistemáticas com metanálise</b> de alto rigor.</li>
+<li>Dá para mudar o idioma do site para português; em “Cochrane Reviews → Browse” há busca por área e filtro de <b>idioma</b> (a aula cita mais de 10 mil revisões, cerca de 2 mil em português).</li>
+<li>Os títulos aparecem em inglês, mas ao abrir a revisão você escolhe ler o resumo em português.</li></ul>
+
+<h2 id="glossario">Glossário do treino (toque para ver a tradução)</h2>
+<div class="glos" id="glos"></div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, <i>resistance training</i> aparece como o treino de 8–12 repetições e <i>strength training</i> como o de cargas altas e poucas repetições. Na literatura os dois termos são usados, na maior parte das vezes, como <b>sinônimos</b> — para saber a faixa de repetições, olhe sempre os métodos.</div>
+
+<h2 id="dicas">Dicas finais</h2>
+<ul><li>Leia no seu idioma quando houver boa evidência nele — sem culpa.</li>
+<li>Traduza PDFs, mas mantenha o original ao lado.</li>
+<li>Use a Cochrane para revisões em português.</li>
+<li>Faça sua <b>lista de termos</b> (eles se repetem muito) e consulte até decorar sem perceber.</li>
+<li>Consuma inglês: séries e filmes com legenda, podcasts; voltou numa palavra desconhecida? Pesquise.</li></ul>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-12.html"><small>Anterior</small>Aula 12 — Estatística 2</a><a href="aula-14.html"><small>Próxima</small>Aula 14 — Lendo um artigo do zero</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda). Exemplo: Schoenfeld et al. (2019), Medicine &amp; Science in Sports &amp; Exercise.</p>
+</main>
+<script>
+(function(){
+var G=[["Resistance training","treinamento resistido"],["Strength training","treinamento de força"],["Muscle thickness","espessura muscular (ultrassom)"],["Cross-sectional area (CSA)","área de secção transversa"],["Load","carga (kg); no ciclismo, potência"],["Rest interval","intervalo de recuperação"],["Sets","séries"],["Repetitions (reps)","repetições"],["Trained / untrained","treinados / destreinados"],["Increase","aumento, aumentar"],["Decrease","redução, diminuir"],["Moreover","além disso"],["In addition","adicionalmente"],["However","no entanto"],["Outcome","desfecho"],["Baseline","linha de base (pré)"],["Effect size","tamanho de efeito"],["Randomized controlled trial","ensaio clínico randomizado e controlado"]];
+var g=document.getElementById('glos');
+G.forEach(function(x){var b=document.createElement('button');b.innerHTML='<b>'+x[0]+'</b><i>toque para traduzir</i><span>'+x[1]+'</span>';b.onclick=function(){b.classList.toggle('on')};g.appendChild(b)});
+})();
+window.FLASH=[
+["SciELO","Base com revistas latino-americanas; muitos artigos em PT e EN."],
+["LILACS","Literatura latino-americana em saúde: artigos, teses e dissertações."],
+["Cochrane Library","Revisões sistemáticas de alto rigor; várias em português."],
+["DeepL","Tradutor preferido do professor: mais natural e menos desconfiguração."],
+["Pé da letra","Resistance training → “treinamento de resistência” (errado)."],
+["Onde a tradução mais erra","Tabelas e resultados — confira no original."],
+["Operador na SciELO","Descritor em português, operador em inglês (AND)."],
+["Muscle thickness","Espessura muscular."],
+["Cross-sectional area","Área de secção transversa — referência para hipertrofia."],
+["Rest interval","Intervalo de recuperação."],
+["Moreover / In addition","Além disso / adicionalmente."],
+["Qualidade do estudo","Vem do rigor metodológico, não do idioma."]];
+window.QUIZ=[
+{p:"Qual o maior cuidado ao ler um PDF traduzido automaticamente?",o:["Nenhum","Conferir termos técnicos e tabelas no original","Imprimir colorido","Ler só o resumo"],c:1,e:"O tradutor erra termos e bagunça os resultados."},
+{p:"“Resistance training” deve ser traduzido como…",o:["Treinamento de resistência aeróbia","Treinamento resistido / de força","Treino de flexibilidade","Corrida"],c:1,e:"Tradução técnica da área."},
+{p:"Onde procurar revisões sistemáticas, inclusive em português?",o:["Wikipédia","Cochrane Library","Instagram","Google Imagens"],c:1,e:"Biblioteca de revisões de alto rigor."},
+{p:"Na SciELO, o operador booleano deve ser escrito…",o:["Em português (E)","Em inglês (AND)","Em espanhol (Y)","Não existe"],c:1,e:"Descritores podem ser em português; operador em inglês."},
+{p:"Um artigo em revista brasileira é automaticamente inferior?",o:["Sim","Não: o rigor metodológico é o que define a qualidade","Só se for em português","Só se for antigo"],c:1,e:"Revista é indício, não sentença."},
+{p:"Por que montar um glossário da área?",o:["Para decorar o dicionário","Os mesmos termos se repetem muito; com o tempo você os aprende","Para traduzir tudo à mão","Não serve"],c:1,e:"Aprendizado progressivo e prático."}];
+</script>
+<script src="app.js"></script>
+</body></html>

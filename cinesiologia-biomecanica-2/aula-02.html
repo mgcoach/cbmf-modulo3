@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 2 · Relação força-comprimento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.sim{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.sim input[type=range]{width:100%;accent-color:var(--or)}
+.sim .lab{display:flex;justify-content:space-between;font-weight:700;margin-bottom:6px}
+.zona{font-weight:700;color:var(--or)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}
+.flow b{background:#fff6ef;border:1.5px solid #ffd2b5;border-radius:12px;padding:7px 11px;font-size:.92em}
+.flow i{color:var(--or);font-style:normal;font-weight:700}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 2 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 2</div>
+<h1>Relação força-comprimento</h1>
+<p class="lead">Do sarcômero ao exercício: por que um músculo produz mais ou menos força conforme o comprimento, o que são insuficiência ativa e passiva, e o que os estudos mostram sobre quais trechos da curva cada músculo realmente usa.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Curva comprimento-tensão do sarcômero: força máxima entre 2,0 e 2,2 micrômetros, caindo para comprimentos menores por sobreposição e para maiores por afastamento dos filamentos">
+<g font-size="12">
+<line x1="50" y1="230" x2="490" y2="230" stroke="#999"/><line x1="50" y1="30" x2="50" y2="230" stroke="#999"/>
+<text x="270" y="262" text-anchor="middle" fill="currentColor">Comprimento do sarcômero (µm)</text>
+<text x="20" y="130" fill="currentColor" transform="rotate(-90 20 130)" text-anchor="middle">Tensão ativa</text>
+<rect x="190" y="30" width="44" height="200" fill="#ff6b1a" opacity=".12"/>
+<polyline fill="none" stroke="#ff6b1a" stroke-width="4" points="72,230 135,96 190,50 234,50 490,230"/>
+<g fill="currentColor" text-anchor="middle"><text x="72" y="246">1,3</text><text x="135" y="246">1,7</text><text x="212" y="246">2,0–2,2</text><text x="320" y="246">2,8</text><text x="480" y="246">3,6</text></g>
+<text x="212" y="22" text-anchor="middle" fill="#ff6b1a" font-weight="700">Platô (ótimo)</text>
+<text x="95" y="160" fill="#c62839" font-weight="700">Sobreposição</text>
+<text x="380" y="120" fill="#2f5fd0" font-weight="700">Afastamento</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#estrutura">Do músculo ao sarcômero</a><a href="#contracao">Contração</a><a href="#arquitetura">Arquitetura</a><a href="#excursao">Excursão funcional</a><a href="#curva">Curva comprimento-tensão</a><a href="#insuf">Insuficiências</a><a href="#passiva">Tensão passiva</a><a href="#estudos">O que os estudos mostram</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O sarcômero gera mais força ativa entre ~<b>2,0 e 2,2 µm</b>: muito curto, os filamentos se sobrepõem; muito longo, se afastam. Mas um músculo <b>não percorre a curva toda</b>: cada um trabalha em uma faixa própria, que depende da arquitetura (fusiforme × peniforme) e de cruzar uma ou duas articulações. Músculos biarticulares sofrem <b>insuficiência ativa</b> (encurtados nas duas pontas) e <b>passiva</b> (alongados nas duas). E alongado não é sinônimo de fraco para hipertrofia: a <b>tensão passiva</b> também sinaliza.</div>
+
+<h2 id="estrutura">Do músculo ao sarcômero</h2>
+<div class="flow"><b>Músculo</b><i>→</i><b>Fascículo</b><i>→</i><b>Fibra (= célula)</b><i>→</i><b>Miofibrila</b><i>→</i><b>Sarcômero</b></div>
+<ul><li>A <b>fibra muscular é uma célula</b> multinucleada. “Dá para ver a fibra do cara” não existe: só no microscópio.</li>
+<li>Sarcômero: bandas A e I, delimitado pelas <b>linhas Z</b>. Em série e em paralelo, formam a miofibrila.</li>
+<li>A tensão diminui do macro para o micro (músculo &gt; fascículo &gt; feixe &gt; fibra). Cuidado ao extrapolar o que acontece em um sarcômero para o músculo inteiro: tendões, fáscias e outros componentes também participam.</li></ul>
+
+<h2 id="contracao">Como a contração acontece</h2>
+<div class="flow"><b>Acetilcolina na placa motora</b><i>→</i><b>Potencial de ação na membrana</b><i>→</i><b>Túbulos T (receptor di-hidropiridina)</b><i>→</i><b>Rianodina libera Ca²⁺ do retículo sarcoplasmático</b><i>→</i><b>Ca²⁺ liga na troponina</b><i>→</i><b>Tropomiosina libera a actina</b><i>→</i><b>Pontes cruzadas (ATP)</b><i>→</i><b>Linhas Z se aproximam</b></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Cálcio tira a tampa da actina.”</b> Sem Ca²⁺ na troponina, a tropomiosina cobre os sítios e a miosina não engata. É a teoria dos <b>filamentos deslizantes</b>: os filamentos deslizam uns sobre os outros, não encurtam.</div>
+
+<h2 id="arquitetura">Arquitetura: o que define a força do músculo</h2>
+<div class="duo">
+<div class="box"><b class="t">Sarcômeros em série</b>Mais sarcômeros em série → maior <b>excursão</b> (variação de comprimento) e velocidade de encurtamento.</div>
+<div class="box"><b class="t">Fibras em paralelo</b>Mais fibras lado a lado → mais <b>força</b>, com excursão parecida.</div></div>
+<ul><li><b>Área de secção transversa</b> (o “corte” do músculo): mais área = mais material contrátil.</li>
+<li><b>Linha de ação</b>: fibras alinhadas com origem-inserção transmitem melhor a força.</li>
+<li><b>Fusiformes</b> (ex.: bíceps braquial): fibras alinhadas, contração mais rápida, grande variação de comprimento.</li>
+<li><b>Peniformes</b> (ex.: tríceps, gastrocnêmio, quadríceps): cada fibra perde força pelo ângulo de penação, mas há muito mais fibras em paralelo → grande força total, menor variação de comprimento.</li>
+<li><b>Braço de momento</b> interno: distância da linha de ação ao eixo. Músculos maiores tendem a ter braços maiores.</li></ul>
+
+<h2 id="excursao">Excursão funcional</h2>
+<p>É o quanto o músculo consegue encurtar a partir do seu alongamento máximo.</p>
+<div class="duo">
+<div class="box ex"><b class="t">Monoarticular</b>Cruza uma articulação: o movimento dela percorre <b>toda</b> a excursão. Ex.: cabeça curta do bíceps femoral (só joelho).</div>
+<div class="box ex"><b class="t">Biarticular</b>Excursão total só movendo as <b>duas</b> articulações. Ex.: cabeça longa do bíceps femoral (quadril e joelho): flexionar só o joelho não a leva ao extremo.</div></div>
+
+<h2 id="curva">Curva comprimento-tensão (interativa)</h2>
+<div class="sim">
+<div class="lab"><span>Comprimento do sarcômero: <span id="lv">2,1</span> µm</span><span class="zona" id="zn">Platô</span></div>
+<input type="range" id="sl" min="1.3" max="3.8" step="0.05" value="2.1">
+<svg viewBox="0 0 520 150" id="sarc" role="img" aria-label="Esquema do sarcômero mostrando a sobreposição entre actina e miosina"></svg>
+<div class="lab"><span>Tensão ativa relativa</span><span id="tv">100%</span></div>
+<div style="height:14px;background:#eee;border-radius:8px;overflow:hidden"><div id="tb" style="height:100%;background:var(--or);width:100%"></div></div>
+</div>
+<ul><li><b>Platô (≈ 2,0–2,2 µm)</b>: o máximo de cabeças de miosina alcança actina.</li>
+<li><b>Ramo ascendente (curto)</b>: actinas se cruzam e a miosina encosta nas linhas Z. A sobreposição atrapalha as pontes cruzadas.</li>
+<li><b>Ramo descendente (longo, até ~3,6 µm)</b>: os filamentos se afastam e sobram poucas pontes; a força ativa cai.</li>
+<li>Um músculo tem sarcômeros de comprimentos variados ao mesmo tempo. O que importa é a <b>faixa</b> da curva em que ele trabalha.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>Os valores clássicos vêm de fibras isoladas (Gordon, Huxley e Julian, 1966, em rã: platô ~2,0–2,25 µm e força zero ~3,65 µm). Em humanos o platô fica um pouco mais longo (~2,6–2,8 µm, porque os filamentos de actina são maiores), mas o formato da curva e a lógica são os mesmos.</div>
+
+<h2 id="insuf">Insuficiência ativa e passiva</h2>
+<p>Só acontecem em músculos que cruzam <b>duas ou mais articulações</b>.</p>
+<div class="duo">
+<div class="box"><b class="t">Insuficiência ativa</b>Encurtado nas duas articulações → sobreposição → pouca força ativa. Ex.: <b>tríceps coice</b> com o ombro estendido: a cabeça longa já começa encurtada pela extensão do ombro e ainda precisa estender o cotovelo.</div>
+<div class="box"><b class="t">Insuficiência passiva</b>Alongado nas duas articulações → chega ao limite e trava a amplitude. Ex.: <b>stiff</b> com joelho travado: os isquiotibiais chegam ao máximo e, para a barra continuar descendo, a <b>coluna flexiona</b>.</div></div>
+
+<h2 id="passiva">Tensão passiva também conta</h2>
+<ul><li>Alongando o sarcômero, cai a força ativa, mas sobe a tensão em componentes elásticos, como a <b>titina</b> (e fáscias, tendões).</li>
+<li>Componentes ativos e passivos disparam sinalização para hipertrofia. Mesmo em desvantagem mecânica, um músculo alongado sob carga pode ter bom estímulo.</li>
+<li>Já a insuficiência ativa tira as duas coisas: pouca força ativa e quase nenhuma tensão passiva.</li>
+<li>Teoria em estudo: a titina se ligaria à actina, “encurtando” a mola e aumentando a tensão passiva. Isso explicaria o aumento de força residual e a maior força na fase excêntrica. É hipótese, ainda não consolidada.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Curto nas duas pontas = fraco; longo nas duas = travado.</b> Longo sob carga ≠ inútil: a tensão passiva trabalha.</div>
+
+<h2 id="estudos">O que os estudos mostram</h2>
+<h3>Flexores do cotovelo (Murray e colaboradores)</h3>
+<ul><li><b>Braquiorradial</b> e <b>cabeça longa do bíceps</b>: do cotovelo estendido à flexão, vão do platô ao ramo curto. Não chegam ao ramo longo.</li>
+<li><b>Cabeça curta do bíceps</b>: não chega tão fundo no ramo curto.</li>
+<li><b>Tríceps</b> (peniforme): varia pouco e fica perto do platô com o braço ao lado do corpo.</li></ul>
+<h3>Isquiotibiais: mesa × cadeira flexora (Maeo e colaboradores, 2021)</h3>
+<ul><li>Os <b>biarticulares</b> (semimembranoso, semitendíneo, cabeça longa do bíceps femoral) mudam de faixa conforme o quadril. <b>Sentado</b> (quadril flexionado) trabalham mais alongados; <b>deitado</b> (quadril estendido), mais curtos.</li>
+<li>A <b>cabeça curta do bíceps femoral</b> (monoarticular) fica na mesma faixa nos dois.</li>
+<li>Título do estudo: maior hipertrofia de isquiotibiais treinando em comprimento longo (cadeira) do que curto (mesa), com proteção ao dano semelhante.</li></ul>
+<div class="box ex"><b class="t">Na prática</b>Para isquiotibiais biarticulares, a cadeira flexora tende a dar o estímulo em comprimento mais longo. Para a cabeça curta, tanto faz. É o porquê biomecânico por trás da escolha.</div>
+
+<h2>Resumo: capacidade de gerar momento depende de…</h2>
+<ul><li>Comprimento ótimo do fascículo (força ativa e passiva);</li><li>Área de secção transversa fisiológica;</li><li>Braço de momento (que também cresce com o tamanho do músculo);</li><li>Tendão (espessura, comprimento, ângulo);</li><li>Faixa operacional na curva comprimento-tensão.</li></ul>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-01.html"><small>Anterior</small>Aula 1 — Mecânica básica</a><a href="aula-03.html"><small>Próxima</small>Aula 3 — Diagrama de corpo livre</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function tens(L){if(L<=1.3)return 0;if(L<1.7)return .85*(L-1.3)/.4;if(L<2.0)return .85+.15*(L-1.7)/.3;if(L<=2.2)return 1;if(L<3.6)return 1-(L-2.2)/1.4;return 0}
+function draw(){var L=+$('sl').value,t=tens(L),c=260,half=L/2*70,s='';
+$('lv').textContent=L.toFixed(2).replace('.',',');$('tv').textContent=Math.round(t*100)+'%';$('tb').style.width=(t*100)+'%';
+$('zn').textContent=L<2.0?'Ramo ascendente: sobreposição':L<=2.2?'Platô: força máxima':L<3.6?'Ramo descendente: afastamento':'Sem sobreposição: força ativa ≈ 0';
+var zl=c-half,zr=c+half,act=1.0*70,my=1.6*70;
+s+='<line x1="'+zl+'" y1="15" x2="'+zl+'" y2="135" stroke="#555" stroke-width="5"/><line x1="'+zr+'" y1="15" x2="'+zr+'" y2="135" stroke="#555" stroke-width="5"/>';
+s+='<text x="'+zl+'" y="12" text-anchor="middle" font-size="11" fill="currentColor">Z</text><text x="'+zr+'" y="12" text-anchor="middle" font-size="11" fill="currentColor">Z</text>';
+[35,75,115].forEach(function(y){s+='<line x1="'+zl+'" y1="'+y+'" x2="'+(zl+act)+'" y2="'+y+'" stroke="#2f5fd0" stroke-width="4"/><line x1="'+zr+'" y1="'+y+'" x2="'+(zr-act)+'" y2="'+y+'" stroke="#2f5fd0" stroke-width="4"/>'});
+[55,95].forEach(function(y){s+='<line x1="'+(c-my/2)+'" y1="'+y+'" x2="'+(c+my/2)+'" y2="'+y+'" stroke="#c62839" stroke-width="10" stroke-linecap="round"/>'});
+s+='<text x="20" y="40" font-size="12" fill="#2f5fd0" font-weight="700">Actina</text><text x="20" y="100" font-size="12" fill="#c62839" font-weight="700">Miosina</text>';
+$('sarc').innerHTML=s}
+$('sl').oninput=draw;draw();
+})();
+window.FLASH=[
+["Fibra muscular","É a célula muscular, multinucleada."],
+["Delimita o sarcômero","Linhas Z."],
+["Quem libera o Ca²⁺","Retículo sarcoplasmático, via receptor de rianodina."],
+["Papel do Ca²⁺","Liga na troponina, que desloca a tropomiosina e expõe a actina."],
+["Comprimento ótimo (aula)","≈ 2,0–2,2 µm."],
+["Sarcômeros em série","Mais excursão e velocidade."],
+["Fibras em paralelo","Mais força."],
+["Peniforme","Menos força por fibra, mais fibras, muita força total."],
+["Insuficiência ativa","Biarticular encurtado nas duas articulações."],
+["Insuficiência passiva","Biarticular alongado nas duas; limita a amplitude."],
+["Titina","Componente elástico: tensão passiva no alongamento."],
+["Maeo 2021","Cadeira flexora (quadril flexionado) > mesa para hipertrofia dos isquiotibiais."]];
+window.QUIZ=[
+{p:"Por que a força ativa cai com o sarcômero muito encurtado?",o:["Falta de cálcio","Sobreposição dos filamentos","Excesso de titina","Fadiga"],c:1,e:"Questão espacial: as pontes cruzadas ficam prejudicadas."},
+{p:"Tríceps coice com o ombro estendido é exemplo de…",o:["Insuficiência passiva","Insuficiência ativa da cabeça longa","Vantagem mecânica","Músculo monoarticular"],c:1,e:"Encurtada no ombro e no cotovelo."},
+{p:"No stiff com joelho travado, a coluna flexiona no fim porque…",o:["Os isquiotibiais chegam à insuficiência passiva","O glúteo relaxa","O quadríceps contrai","A barra fica mais leve"],c:0,e:"Chegam ao limite de alongamento."},
+{p:"Qual porção dos isquiotibiais NÃO muda de faixa entre mesa e cadeira flexora?",o:["Semitendíneo","Semimembranoso","Cabeça longa do bíceps femoral","Cabeça curta do bíceps femoral"],c:3,e:"Monoarticular: não cruza o quadril."},
+{p:"Músculo fusiforme, comparado ao peniforme, tende a ter…",o:["Mais força e menos excursão","Mais velocidade e mais excursão","Mais fibras em paralelo","Maior ângulo de penação"],c:1,e:"Fibras alinhadas e longas."},
+{p:"A excursão total de um biarticular só é atingida…",o:["Movendo uma articulação","Movendo as duas articulações","Em isometria","Com carga máxima"],c:1,e:"Ele cruza duas articulações."}];
+</script>
+<script src="app.js"></script>
+</body></html>

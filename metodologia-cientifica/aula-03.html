@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 3 · Tipos de estudos II</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.chk{display:grid;gap:8px;margin:10px 0}
+.chk label{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid #e4e4e4;border-radius:12px;cursor:pointer;font-weight:600}
+.chk input{width:20px;height:20px;accent-color:var(--or)}
+#veredito{font-size:1.05em}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 3 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 3</div>
+<h1>Tipos de estudos II</h1>
+<p class="lead">Levantamento, estudo de caso, caso-controle, coorte e ex post facto — e o coração da pesquisa em treino: o experimento verdadeiro (ensaio randomizado, crossover) contra os quase-experimentos.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 360" role="img" aria-label="Três desenhos: ensaio randomizado com grupo controle; crossover com troca após washout; quase-experimento com grupo único pré e pós">
+<g font-size="13" fill="currentColor">
+<text x="10" y="24" font-weight="700" fill="#ff6b1a">Ensaio clínico randomizado</text>
+<circle cx="30" cy="62" r="16" fill="#ff6b1a"/><text x="30" y="67" text-anchor="middle" fill="#fff" font-weight="700">R</text>
+<path d="M48 54 L90 40 M48 70 L90 84" stroke="currentColor" stroke-width="2"/>
+<rect x="92" y="28" width="60" height="24" rx="6" fill="#2f5fd0" opacity=".18"/><text x="122" y="45" text-anchor="middle">Pré</text>
+<rect x="160" y="28" width="190" height="24" rx="6" fill="#ff6b1a" opacity=".25"/><text x="255" y="45" text-anchor="middle">Intervenção</text>
+<rect x="358" y="28" width="60" height="24" rx="6" fill="#2f5fd0" opacity=".18"/><text x="388" y="45" text-anchor="middle">Pós</text>
+<rect x="92" y="72" width="60" height="24" rx="6" fill="#2f5fd0" opacity=".18"/><text x="122" y="89" text-anchor="middle">Pré</text>
+<rect x="160" y="72" width="190" height="24" rx="6" fill="#888" opacity=".18"/><text x="255" y="89" text-anchor="middle">Controle</text>
+<rect x="358" y="72" width="60" height="24" rx="6" fill="#2f5fd0" opacity=".18"/><text x="388" y="89" text-anchor="middle">Pós</text>
+<text x="10" y="140" font-weight="700" fill="#7a3cf0">Crossover</text>
+<circle cx="30" cy="178" r="16" fill="#7a3cf0"/><text x="30" y="183" text-anchor="middle" fill="#fff" font-weight="700">R</text>
+<path d="M48 170 L90 158 M48 186 L90 198" stroke="currentColor" stroke-width="2"/>
+<rect x="92" y="146" width="120" height="24" rx="6" fill="#ff6b1a" opacity=".25"/><text x="152" y="163" text-anchor="middle">Cafeína</text>
+<rect x="220" y="146" width="90" height="24" rx="6" fill="#ddd"/><text x="265" y="163" text-anchor="middle">washout</text>
+<rect x="318" y="146" width="120" height="24" rx="6" fill="#888" opacity=".18"/><text x="378" y="163" text-anchor="middle">Placebo</text>
+<rect x="92" y="188" width="120" height="24" rx="6" fill="#888" opacity=".18"/><text x="152" y="205" text-anchor="middle">Placebo</text>
+<rect x="220" y="188" width="90" height="24" rx="6" fill="#ddd"/><text x="265" y="205" text-anchor="middle">washout</text>
+<rect x="318" y="188" width="120" height="24" rx="6" fill="#ff6b1a" opacity=".25"/><text x="378" y="205" text-anchor="middle">Cafeína</text>
+<text x="10" y="262" font-weight="700" fill="#c62839">Quase-experimento (grupo único)</text>
+<rect x="92" y="280" width="60" height="24" rx="6" fill="#2f5fd0" opacity=".18"/><text x="122" y="297" text-anchor="middle">Pré</text>
+<rect x="160" y="280" width="190" height="24" rx="6" fill="#ff6b1a" opacity=".25"/><text x="255" y="297" text-anchor="middle">Pré-temporada</text>
+<rect x="358" y="280" width="60" height="24" rx="6" fill="#2f5fd0" opacity=".18"/><text x="388" y="297" text-anchor="middle">Pós</text>
+<text x="92" y="330" font-size="12">sem sorteio, sem grupo controle → melhorou por causa do treino ou por outra coisa?</text>
+</g></svg>
+<figcaption>R = randomização (sorteio). Quanto mais sorteio e controle, mais dá para falar em causa.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#mapa">Mapa</a><a href="#survey">Levantamento</a><a href="#caso">Estudo de caso</a><a href="#casocontrole">Caso-controle</a><a href="#coorte">Coorte</a><a href="#expost">Ex post facto</a><a href="#validade">Validade</a><a href="#experimental">Experimental</a><a href="#crossover">Crossover</a><a href="#quase">Quase-experimental</a><a href="#teste">Teste o desenho</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Descritivas</b> observam sem intervir: levantamento (questionários), estudo de caso, inter-relação (caso-controle, coorte) e ex post facto. <b>Experimentais verdadeiras</b> têm <b>grupo controle + randomização</b> (ensaio clínico randomizado, crossover). <b>Pré/quase-experimentais</b> perdem um desses dois: grupo único pré-pós, ou dois grupos sorteados sem controle. Menos controle = menos certeza de causa.</div>
+
+<h2 id="mapa">Mapa das pesquisas</h2>
+<div class="scroll"><table><tr><th>Família</th><th>Tipos</th><th>Intervém?</th></tr>
+<tr><td><b>Descritiva</b></td><td>Transversal · Longitudinal · Diagnóstico (levantamento/survey) · Estudo de caso · Inter-relação (caso-controle, coorte)</td><td>Não</td></tr>
+<tr><td><b>Ex post facto</b></td><td>Analisa um fato que já aconteceu e suas causas</td><td>Não</td></tr>
+<tr><td><b>Pré/quase-experimental</b></td><td>Grupo único pré-pós · Randomizado sem controle</td><td>Sim, com controle parcial</td></tr>
+<tr><td><b>Experimental</b></td><td>Ensaio clínico randomizado e controlado · Crossover</td><td>Sim, controle alto</td></tr></table></div>
+
+<h2 id="survey">Pesquisa de diagnóstico (levantamento, <i>survey</i>)</h2>
+<p>Descrição objetiva e completa das condições existentes, o mais próximo possível do real, geralmente com <b>questionários e escalas estruturados</b>. Ex. da aula: uma escala que mede a relação <b>afetiva</b> com o exercício — prazer e satisfação ao praticar.</p>
+
+<h2 id="caso">Estudo de caso</h2>
+<p>Um caso (ou uma série de casos) estudado <b>em profundidade</b> para entender casos parecidos. Muito rico em detalhes, mas não é a melhor evidência: serve para <b>gerar hipóteses</b>.</p>
+<div class="box ex"><b class="t">Exemplo da aula</b>Um fisiculturista natural acompanhado mensalmente por um ano de preparação: espessura muscular, taxa metabólica basal/de repouso, pressão arterial, força, potência, comportamento alimentar e todas as sessões de treino detalhadas. Metabolismo, hormônios, potência e aspectos psicológicos da alimentação pioraram no pré-contest e se recuperaram depois da competição; a carga de carboidratos aumentou agudamente a espessura muscular.</div>
+
+<h2 id="casocontrole">Caso-controle</h2>
+<ul><li>Observacional e <b>retrospectivo</b>: parte de quem <b>já tem o desfecho</b> (casos) e compara com quem não tem (controles), da mesma população.</li>
+<li>Olha para o passado de ambos para achar <b>exposições/fatores de risco</b> mais frequentes nos casos; o resultado costuma ser uma <b>razão de chances</b> (<i>odds ratio</i>).</li>
+<li>Ex.: obesos (casos) × não obesos (controles), questionários de atividade física e sedentarismo → chance de obesidade conforme o nível de atividade.</li>
+<li>Ponto fraco: <b>viés de memória</b> — o participante precisa lembrar do passado.</li></ul>
+
+<h2 id="coorte">Coorte</h2>
+<ul><li>Longitudinal: classifica as pessoas em <b>expostas</b> e <b>não expostas</b> a um fator e acompanha quem desenvolve o desfecho (<b>incidência</b>).</li>
+<li>A exposição é medida <b>antes</b> da doença aparecer, então não sofre viés de memória.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Caso-controle</b> começa pelo <b>desfecho</b> e volta no tempo. <b>Coorte</b> começa pela <b>exposição</b> e anda para a frente. Desfecho → causa = caso-controle; causa → desfecho = coorte.</div>
+
+<h2 id="expost">Ex post facto</h2>
+<p>Estuda um fato que <b>já aconteceu</b> e o que o desencadeou; os dados são coletados depois do evento. Muito comum em ciências do esporte. Exemplos: lesões na adolescência afetam o desempenho na vida adulta? Uma característica genética influencia a resposta de performance?</p>
+
+<h2 id="validade">Validade interna × externa</h2>
+<div class="duo">
+<div class="box"><b class="t">Validade interna</b>Controle experimental suficiente para afirmar que a diferença veio <b>do tratamento</b>. Estudos muito controlados — às vezes pouco parecidos com a vida real.</div>
+<div class="box"><b class="t">Validade externa</b>Quanto o resultado <b>se generaliza</b>: para outras populações, variáveis e situações. Menos controle, mais próximo da prática.</div></div>
+<p>É o grau de controle dessas duas validades que define se a pesquisa é experimental, quase ou pré-experimental.</p>
+
+<h2 id="experimental">Experimental verdadeira: o ensaio clínico randomizado</h2>
+<ul><li><b>Grupo controle</b> + <b>randomização</b> (sorteio, por software) dos participantes.</li>
+<li>Intervenção só no grupo experimental; tudo o mais controlado nos dois grupos.</li>
+<li>É o desenho com <b>maior rigor</b> metodológico entre os estudos primários.</li></ul>
+<div class="box ex"><b class="t">Exemplo</b>Oliveira et al. (2020): 23 hipertensos sorteados para treino concorrente (aeróbio + força, 8 semanas) ou controle; avaliações hemodinâmicas, cardiorrespiratórias e de força antes e depois.</div>
+
+<h2 id="crossover">Crossover</h2>
+<ol><li>Sorteio da ordem: metade começa na intervenção, metade no controle/placebo.</li>
+<li>Testes pré e pós.</li>
+<li><b>Washout</b>: período de “limpeza” do efeito (o tamanho depende do que está sendo testado).</li>
+<li>Os grupos <b>trocam de condição</b> e repetem pré e pós.</li></ol>
+<p>Vantagem: cada pessoa é <b>controle de si mesma</b>, o que reduz a variação entre indivíduos. Muito usado em suplementação (recursos ergogênicos).</p>
+<div class="duo">
+<div class="box ex"><b class="t">Cafeína no judô</b>Atletas sorteados para cafeína ou placebo, medidas fisiológicas e neuromusculares nas lutas; após recuperação, invertem.</div>
+<div class="box ex"><b class="t">A experiência do professor (UFSC)</b>3 períodos sorteados: 6 semanas de intervalado no cicloergômetro → 6 de washout → 6 de contínuo (~1h40 de pedal) → 6 de washout → 6 de controle (sem pedalar). Teste com máscara de gases antes e depois de cada fase: VO₂máx, limiares e potência.</div></div>
+
+<h2 id="quase">Pré ou quase-experimental</h2>
+<p>Não têm todas as características de um experimento verdadeiro: falta <b>grupo controle</b> ou falta <b>randomização</b>. São mais “permissivos” e falham em parte da validade.</p>
+<div class="scroll"><table><tr><th>Desenho</th><th>Como é</th><th>Exemplo</th></tr>
+<tr><td><b>Grupo único pré-pós</b></td><td>Um grupo, teste antes e depois, sem controle. Controle das variáveis estranhas é deficiente.</td><td>Testes físicos antes e depois da pré-temporada de jogadores de futebol.</td></tr>
+<tr><td><b>Randomizado sem controle</b></td><td>Dois grupos sorteados, <b>ambos</b> recebem tratamento; compara pré-pós e entre grupos.</td><td>Delevatti et al. (2018): 35 pessoas com diabetes tipo 2 sorteadas para aeróbio na água ou em terra, 12 semanas; qualidade de vida, sintomas depressivos e sono.</td></tr></table></div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na gravação, o professor diz que o grupo único pré-pós tem rigor “muito melhor” — pelo contexto (controle “totalmente deficiente”), o certo é <b>muito menor</b>. Também: ele chama transversais de “agudos, com uma sessão de intervenção”; transversal é um recorte de observação. Um estudo de <b>efeito agudo</b> (uma sessão) é outra coisa.</div>
+
+<h2 id="teste">Teste o desenho</h2>
+<p>Marque o que o estudo tem e veja a classificação.</p>
+<div class="chk">
+<label><input type="checkbox" id="k1"> Há intervenção aplicada pelo pesquisador</label>
+<label><input type="checkbox" id="k2"> Há grupo controle (ou condição placebo)</label>
+<label><input type="checkbox" id="k3"> Os participantes foram sorteados (randomização)</label>
+<label><input type="checkbox" id="k4"> Os mesmos participantes passam por todas as condições, com washout</label>
+</div>
+<div class="box" id="veredito"></div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-02.html"><small>Anterior</small>Aula 2 — Tipos de estudos I</a><a href="aula-04.html"><small>Próxima</small>Aula 4 — Graus de evidência e revisões</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda).</p>
+</main>
+<script>
+(function(){
+var ids=['k1','k2','k3','k4'],v=document.getElementById('veredito');
+function up(){var a=ids.map(function(i){return document.getElementById(i).checked});var t;
+if(!a[0])t='<b>Observacional</b> (descritivo, caso-controle, coorte ou ex post facto): sem intervenção, não prova causa.';
+else if(a[1]&&a[2]&&a[3])t='<b>Experimental crossover</b>: randomizado, com controle, cada pessoa é controle de si mesma.';
+else if(a[1]&&a[2])t='<b>Experimental verdadeiro — ensaio clínico randomizado e controlado</b>.';
+else if(a[2])t='<b>Quase-experimental randomizado sem controle</b>: compara tratamentos, mas não com “nada”.';
+else if(a[1])t='<b>Quase-experimental</b>: tem controle, mas sem sorteio — os grupos podem ser diferentes desde o início.';
+else t='<b>Pré-experimental de grupo único pré-pós</b>: o menor controle entre os de intervenção.';
+v.innerHTML=t}
+ids.forEach(function(i){document.getElementById(i).onchange=up});up();
+})();
+window.FLASH=[
+["Survey / levantamento","Descrição das condições reais, em geral por questionários estruturados."],
+["Estudo de caso","Um caso em profundidade; gera hipóteses, não confirma."],
+["Caso-controle","Parte do desfecho e investiga exposições passadas; sofre viés de memória."],
+["Coorte","Parte da exposição e acompanha a incidência do desfecho."],
+["Ex post facto","Analisa um fato já ocorrido e suas causas."],
+["Validade interna","Certeza de que o efeito veio do tratamento."],
+["Validade externa","Quanto o resultado se generaliza para a prática."],
+["ECR","Ensaio clínico randomizado e controlado: o experimento verdadeiro."],
+["Crossover","Todos passam por todas as condições, em ordem sorteada, com washout."],
+["Washout","Período entre condições para o efeito anterior sumir."],
+["Grupo único pré-pós","Quase-experimento sem controle e sem sorteio."],
+["Randomizado sem controle","Dois tratamentos sorteados, nenhum grupo sem intervenção."]];
+window.QUIZ=[
+{p:"Comparar ex-atletas com e sem lesão no joelho, perguntando sobre treinos de anos atrás, é um estudo…",o:["Coorte prospectiva","Caso-controle","Ensaio randomizado","Crossover"],c:1,e:"Parte do desfecho e investiga exposições passadas."},
+{p:"O que define um experimento verdadeiro?",o:["Muitos participantes","Grupo controle + randomização","Questionário validado","Duração longa"],c:1,e:"Sem os dois, é pré ou quase-experimental."},
+{p:"No crossover, o washout serve para…",o:["Sortear os grupos","Eliminar o efeito da condição anterior","Medir o VO₂máx","Aumentar a amostra"],c:1,e:"Sem washout, o efeito da primeira condição contamina a segunda."},
+{p:"Testar jogadores antes e depois da pré-temporada, sem controle, é…",o:["ECR","Quase/pré-experimental de grupo único","Caso-controle","Coorte"],c:1,e:"Sem controle, a melhora pode ter outras causas."},
+{p:"Viés de memória é um problema típico de…",o:["Coorte prospectiva","Caso-controle","ECR","Crossover"],c:1,e:"Depende de lembrar exposições passadas."},
+{p:"Um estudo muito controlado em laboratório tende a ter…",o:["Alta validade externa e baixa interna","Alta validade interna, às vezes menor validade externa","As duas baixas","Nenhuma validade"],c:1,e:"Controle protege a causa, mas pode afastar da prática."},
+{p:"Água × terra em diabéticos, sorteados, ambos treinando, sem grupo sem exercício:",o:["ECR controlado","Randomizado sem controle (quase-experimental)","Ex post facto","Estudo de caso"],c:1,e:"Há sorteio, mas não há grupo controle."}];
+</script>
+<script src="app.js"></script>
+</body></html>

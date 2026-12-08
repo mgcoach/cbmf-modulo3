@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinesiologia e Biomecânica 2 · CBMF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lista{display:grid;gap:10px;margin:20px 0}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none}
+a.item:hover{border-color:var(--or)}
+.item .n{font-family:Outfit;font-weight:700;font-size:26px;color:var(--or);text-align:center}
+.item .t{font-weight:600}.item .d{display:block;color:var(--mute);font-size:15px;font-weight:400}
+.tag{font-size:13px;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ok{background:color-mix(in srgb,var(--or) 16%,var(--bg));color:var(--or)}.wait{background:var(--soft);color:var(--mute)}
+div.item{opacity:.7}
+.bloco{font-family:Outfit;font-weight:600;color:var(--mute);margin-top:28px}
+</style></head><body>
+<div class="top"><div class="in"><a href="../">← Módulo 3 · CBMF</a></div></div>
+<header class="hero">
+<div><div class="kick">CBMF · Módulo 3 · Saúde e Gestão</div>
+<h1>Cinesiologia e Biomecânica 2</h1>
+<p class="lead">A física por trás de cada exercício: forças, torque, braço de momento, curvas de resistência e relação força-comprimento — e depois a aplicação músculo a músculo (peitoral, deltoides, glúteos, posteriores, dorsal, quadríceps, panturrilha, bíceps e tríceps).</p></div>
+<figure class="fig"><svg viewBox="0 0 520 300" role="img" aria-label="Torque: força vezes braço de momento em torno do cotovelo">
+<g font-family="Outfit" font-weight="600" text-anchor="middle">
+<circle cx="130" cy="210" r="16" fill="#222"/><text x="130" y="250" font-size="13" fill="currentColor">eixo (cotovelo)</text>
+<line x1="130" y1="210" x2="420" y2="150" stroke="#888" stroke-width="14" stroke-linecap="round"/>
+<line x1="420" y1="150" x2="420" y2="270" stroke="#c62839" stroke-width="5"/><text x="455" y="270" font-size="14" fill="#c62839">peso</text>
+<line x1="130" y1="275" x2="420" y2="275" stroke="#ff6b1a" stroke-width="4" stroke-dasharray="8 5"/><text x="275" y="295" font-size="13" fill="#ff6b1a">braço de momento</text>
+<text x="275" y="60" font-size="26" fill="#ff6b1a">Torque = Força × Braço</text>
+</g></svg></figure></header>
+<main>
+<div class="bloco">Fundamentos de biomecânica</div>
+<div class="lista" id="l1"></div>
+<div class="bloco">Aplicação: músculo a músculo</div>
+<div class="lista" id="l2"></div>
+<p class="src">Material de estudo pessoal a partir das aulas do curso CBMF. Status atualizado conforme cada aula é transcrita e montada.</p>
+</main>
+<script>
+{
+const A=[
+[1,"Mecânica básica","Grandezas, forças e leis de Newton aplicadas ao treino"],
+[2,"Relação força-comprimento","Como o comprimento do músculo muda a força"],
+[3,"Diagrama de corpo livre","Desenhar as forças que agem no sistema"],
+[4,"Torque e ângulos de resistência (parte 1)","Braço de momento e curva de resistência"],
+[5,"Torque e ângulos de resistência (parte 2)","Polias, cabos, máquinas e pesos livres"],
+[6,"Biomecânica muscular","Arquitetura, linha de ação e vantagem mecânica"],
+[7,"Peitoral maior","Porções, funções e exercícios"],
+[8,"Deltoides","Porções, funções e exercícios"],
+[9,"Glúteos (parte 1)","Anatomia e funções"],
+[10,"Glúteos (parte 2)","Exercícios e curvas de resistência"],
+[11,"Posterior de coxa","Biarticulares e exercícios"],
+[12,"Dorsal","Latíssimo do dorso e puxadas"],
+[13,"Quadríceps e panturrilha","Funções e exercícios"],
+[14,"Bíceps e tríceps","Funções e exercícios"]];
+const pronto=[1,2,3,4,5,6,7,8,9,10,11,12,13,14];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const row=([n,t,d])=>{const ok=pronto.includes(n);const nn=String(n).padStart(2,'0');
+return ok?`<a class="item" href="aula-${nn}.html"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag ok">Pronto</span></a>`
+:`<div class="item"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag wait">Em produção</span></div>`};
+document.getElementById('l1').innerHTML=A.filter(a=>a[0]<=6).map(row).join('');
+document.getElementById('l2').innerHTML=A.filter(a=>a[0]>6).map(row).join('');
+}
+</script>
+</body></html>

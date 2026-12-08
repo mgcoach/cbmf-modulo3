@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 15 · Padrões alterados de movimento (parte 6)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab select{font:inherit;font-weight:700;padding:7px 12px;border-radius:10px;border:1.5px solid #ffd2b5;background:#fff;max-width:100%}
+.grid2{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:14px;align-items:center}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.big{font-family:Outfit,sans-serif;font-size:2rem;font-weight:700;color:#ff6b1a}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 15 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 15</div>
+<h1>Padrões alterados: ombros e braços</h1>
+<p class="lead">Articulação glenoumeral, amplitudes normais de ombro, cotovelo e antebraço, hipertrofia e amplitude, e os desvios: rotação interna do úmero, deslizamento anterior, cúbito varo e valgo, hiperextensão do cotovelo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Ritmo escapuloumeral: 120 graus na glenoumeral e 60 graus na escápula">
+<g font-size="13" font-weight="700">
+<circle cx="200" cy="200" r="10" fill="#bfb2a8"/>
+<path d="M200 200 L330 200 A130 130 0 0 0 200 70 Z" fill="#ff6b1a" opacity=".2"/>
+<path d="M200 200 L200 70 A130 130 0 0 0 135 87 Z" fill="#2f5fd0" opacity=".25"/>
+<line x1="200" y1="200" x2="200" y2="60" stroke="#999" stroke-width="10" stroke-linecap="round"/>
+<line x1="200" y1="200" x2="340" y2="200" stroke="#ddd" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 8"/>
+<text x="300" y="120" fill="#ff6b1a">120° glenoumeral</text><text x="70" y="90" fill="#2f5fd0">60° escápula</text>
+<text x="210" y="50" fill="currentColor">180° de abdução</text><text x="360" y="205" fill="currentColor" font-weight="400">braço ao lado do corpo</text>
+<text x="40" y="250" fill="currentColor" font-weight="400">Ritmo escapuloumeral ≈ 2:1 (escápula entra após ~30°)</text></g>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#gu">Glenoumeral</a><a href="#adm">Amplitudes</a><a href="#lab">Laboratório</a><a href="#hiper">Hipertrofia e amplitude</a><a href="#ref">Referência</a><a href="#alt">Alterações</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O ombro é muito móvel e pouco estável: a cabeça do úmero é bem maior que a cavidade glenoidal e depende de lábio, cápsula, ligamentos, bursas e músculos. Abdução de 180° = ~120° glenoumeral + ~60° escápula. Desvios: <b>rotação interna do úmero</b> (com protração), <b>deslizamento anterior</b> da cabeça do úmero, <b>cúbito varo/valgo</b> e <b>hiperextensão do cotovelo</b>.</div>
+
+<h2 id="gu">Articulação glenoumeral</h2>
+<p>Sinovial esferóide entre a cabeça do úmero e a cavidade glenoidal. Grande mobilidade, pouca estabilidade intrínseca: lábio glenoidal, cápsula, ligamentos e bursas ajudam. Ao mesmo tempo forte (transmite muita força) e frágil — desarranjos repetidos cobram com o tempo.</p>
+
+<h2 id="adm">Amplitudes de referência (aula)</h2>
+<div class="tri">
+<div class="box"><b class="t">Ombro</b>Flexão até 180°; extensão 50–60°; abdução até 180° (escápula entra após ~30°); rotação interna 70–90°; rotação externa ~90° com o braço abduzido (menor com o braço ao lado).</div>
+<div class="box"><b class="t">Cotovelo</b>Flexão 145–160°; extensão até 0° (alguns hiperestendem).</div>
+<div class="box"><b class="t">Antebraço</b>Pronação ~75–90°; supinação ~80–90° (literatura: ~85° cada).</div></div>
+
+<h2 id="lab">Laboratório: amplitudes</h2>
+<div class="lab">
+<select id="mv"></select>
+<div class="grid2"><svg viewBox="0 0 260 220" id="am"></svg><div><div class="big" id="av"></div><p id="at"></p></div></div>
+</div>
+
+<h2 id="hiper">Hipertrofia e amplitude</h2>
+<p>Muito volume muscular pode limitar a amplitude final por contato entre segmentos (o calcanhar não chega ao glúteo, a mão não chega ao ombro). Por isso a aula recomenda manter trabalho de mobilidade e flexibilidade junto com a hipertrofia.</p>
+
+<h2 id="ref">Referência de braços</h2>
+<ul><li>Perfil: prumo pela região do acrômio, descendo pela linha do cotovelo.</li>
+<li>Frente: palmas voltadas para as coxas e fossas cubitais (dobra do cotovelo) visíveis, levemente rodadas.</li>
+<li>Costas: olécranos visíveis, sem apontar totalmente para trás.</li></ul>
+
+<h2 id="alt">Alterações</h2>
+<div class="duo">
+<div class="box"><b class="t" style="color:#2f5fd0">Rotação interna do úmero</b>Perfil: olécrano para fora, úmero escondendo a clavícula; frente: polegares para as coxas e dorso das mãos visível. Associada à protração. Tensos: peitorais e bíceps; fracos: rotadores externos e deltoide posterior. Na aula: rotação externa, elevação em “T” com retração, crucifixo inverso.</div>
+<div class="box"><b class="t" style="color:#c62839">Deslizamento anterior do úmero</b>Perfil: mais de metade (~3/4) da cabeça do úmero à frente do prumo; cabeça anterior, cotovelo atrás. Tensos: deltoide posterior, infraespinal, redondo menor (empurram a cabeça para frente). Pode vir com inclinação anterior/depressão da escápula. Na aula: alongar peitoral, suspensão, flexão total, serrátil com protração e retração completas.</div>
+<div class="box"><b class="t" style="color:#f0a030">Cúbito varo</b>Antebraço desviado em direção à linha média. Estrutural; difícil de corrigir com exercício.</div>
+<div class="box"><b class="t" style="color:#1a8a3a">Cúbito valgo</b>Ângulo de carregamento exagerado (o fisiológico é ~10–15°). Pode favorecer epicondilites e sobrecarga em puxadas e remadas.</div></div>
+<div class="box"><b class="t" style="color:#7a4bd0">Hiperextensão do cotovelo</b>Cotovelo passa de 0° (visível com o braço apoiado). Associada a hipermobilidade articular. Na aula: fortalecer bíceps e evitar travar o cotovelo em extensão total, com atenção às excêntricas.</div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Polegar para dentro = úmero para dentro.”</b> E <b>“2 para 1”</b>: a cada 3° de abdução, 2° vêm da glenoumeral e 1° da escápula.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na <b>síndrome de Ehlers-Danlos</b> o problema é um <b>defeito</b> na estrutura do colágeno, não “mais colágeno”. O cúbito varo clássico (“em coronha de fuzil”) vem sobretudo de <b>fratura supracondiliana</b> mal consolidada; o “cotovelo de babá” (subluxação da cabeça do rádio) costuma se resolver sem deformidade. “80% cirúrgico” é estimativa sem base. E dizer que a hiperextensão do cotovelo se corrige “só com bíceps” é otimista: em quem tem frouxidão ligamentar, o objetivo é controle, não eliminar o desvio.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-14.html"><small>Anterior</small>Aula 14 — Padrões alterados (parte 5)</a><a href="aula-16.html"><small>Próxima</small>Aula 16 — Aula prática (parte 1)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var M=[['Flexão do ombro',180,-90,1,'Até 180° com ajuda da escápula.'],['Extensão do ombro',55,-90,-1,'Cerca de 50–60°.'],['Abdução do ombro',180,-90,1,'≈120° glenoumeral + 60° escapular.'],['Flexão do cotovelo',150,0,-1,'145–160°: o volume muscular pode limitar o fim.'],['Rotação externa (braço abduzido)',90,0,-1,'~90°; menor com o braço ao lado do corpo.'],['Rotação interna',80,0,1,'70–90°, depende da posição do braço.'],['Pronação',85,-90,1,'~75–90°.'],['Supinação',85,-90,-1,'~80–90°.']];
+var s=document.getElementById('mv');M.forEach(function(m,i){var o=document.createElement('option');o.value=i;o.textContent=m[0];s.appendChild(o)});
+var anim;
+function u(){var m=M[+s.value],max=m[1],st=m[2],dir=m[3],cx=130,cy=150,R=95,a=0;cancelAnimationFrame(anim);
+function arc(deg){var p=[],n=40;for(var i=0;i<=n;i++){var t=(st+dir*deg*i/n)*Math.PI/180;p.push((cx+R*Math.cos(t)).toFixed(1)+','+(cy+R*Math.sin(t)).toFixed(1))}return 'M'+cx+' '+cy+' L'+p.join(' L')+' Z'}
+function f(){a=Math.min(max,a+3);var t=(st+dir*a)*Math.PI/180,st0=st*Math.PI/180;
+var h='<path d="'+arc(max)+'" fill="#ff6b1a" opacity=".12"/><path d="'+arc(a)+'" fill="#ff6b1a" opacity=".35"/>';
+h+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+R*Math.cos(st0))+'" y2="'+(cy+R*Math.sin(st0))+'" stroke="#ddd" stroke-width="10" stroke-linecap="round"/>';
+h+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+R*Math.cos(t))+'" y2="'+(cy+R*Math.sin(t))+'" stroke="#2f5fd0" stroke-width="10" stroke-linecap="round"/><circle cx="'+cx+'" cy="'+cy+'" r="9" fill="#c62839"/>';
+document.getElementById('am').innerHTML=h;document.getElementById('av').textContent=a+'°';if(a<max)anim=requestAnimationFrame(f)}
+document.getElementById('at').textContent=m[4];f()}
+s.onchange=u;u();
+})();
+window.FLASH=[
+["Glenoumeral","Esferóide: muito móvel, pouco estável."],
+["Ritmo escapuloumeral","~120° glenoumeral + ~60° escápula na abdução."],
+["Extensão do ombro","~50–60°."],
+["Flexão do cotovelo","145–160°."],
+["Pronação/supinação","~85–90° cada."],
+["Rotação interna do úmero","Polegares para dentro, dorso da mão visível; com protração."],
+["Deslizamento anterior","Cabeça do úmero à frente; posteriores do ombro tensos."],
+["Cúbito valgo","Ângulo de carregamento exagerado (normal ~10–15°)."],
+["Hiperextensão do cotovelo","Passa de 0°; hipermobilidade."]];
+window.QUIZ=[
+{p:"Na abdução completa, quanto vem da escápula?",o:["~10°","~60°","~120°","180°"],c:1,e:"Razão 2:1."},
+{p:"Dorso das mãos visível de frente e polegares para as coxas sugerem…",o:["Rotação externa do úmero","Rotação interna do úmero","Cúbito valgo","Normal"],c:1,e:"Geralmente com protração."},
+{p:"Quais músculos tensos podem empurrar a cabeça do úmero para frente?",o:["Peitoral maior e bíceps","Infraespinal, redondo menor, deltoide posterior","Tríceps","Trapézio superior"],c:1,e:"Deslizamento anterior."},
+{p:"Causa clássica de cúbito varo:",o:["Excesso de rosca","Fratura supracondiliana mal consolidada","Hipertrofia","Cotovelo de babá sempre"],c:1,e:"Deformidade “em coronha”."},
+{p:"Na síndrome de Ehlers-Danlos o colágeno é…",o:["Produzido em excesso","Estruturalmente defeituoso","Normal","Ausente"],c:1,e:"Gera frouxidão."}];
+</script>
+<script src="app.js"></script>
+</body></html>

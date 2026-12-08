@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 14 · Bíceps e tríceps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab select{font:inherit;font-weight:700;padding:7px 12px;border-radius:10px;border:1.5px solid #ffd2b5;background:#fff;max-width:100%}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.bar{height:16px;border-radius:999px;background:#f1e6de;overflow:hidden;margin:4px 0 10px}.bar i{display:block;height:100%;border-radius:999px;transition:width .3s}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 14 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 14</div>
+<h1>Bíceps e tríceps</h1>
+<p class="lead">O complexo do cotovelo além dos “dois famosos”, o efeito da pegada, curvas de torque, a cabeça longa do tríceps e os estudos de hipertrofia com tríceps acima da cabeça e com exercício isolado.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Braço com bíceps, braquial, braquiorradial e tríceps">
+<g font-size="12">
+<rect x="60" y="120" width="250" height="30" rx="15" fill="#e8ddd5"/>
+<rect x="300" y="130" width="190" height="22" rx="11" fill="#e8ddd5" transform="rotate(-35 305 140)"/>
+<path d="M80 115 Q190 60 300 118 Z" fill="#ff6b1a"/>
+<path d="M170 122 Q240 100 300 125 Z" fill="#c62839" opacity=".85"/>
+<path d="M270 128 Q330 95 400 60 L410 72 Q340 115 290 140 Z" fill="#f0a030"/>
+<path d="M70 155 Q190 215 310 152 Z" fill="#2f5fd0" opacity=".8"/>
+<circle cx="305" cy="140" r="10" fill="#fff" stroke="#999" stroke-width="2"/>
+<g font-weight="700"><text x="120" y="70" fill="#ff6b1a">Bíceps braquial</text><text x="170" y="250" fill="#2f5fd0">Tríceps braquial</text>
+<text x="200" y="100" fill="#c62839">Braquial</text><text x="400" y="50" fill="#f0a030">Braquiorradial</text><text x="320" y="170" fill="currentColor" font-weight="400">cotovelo</text></g>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#complexo">Complexo do cotovelo</a><a href="#biceps">Bíceps</a><a href="#triceps">Tríceps</a><a href="#variacoes">Variações</a><a href="#pegada">Pegada e braço de momento</a><a href="#curvas">Curvas de torque</a><a href="#exercicios">Exercícios</a><a href="#estudos">Estudos</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Flexão do cotovelo = <b>bíceps + braquial + braquiorradial</b> (e pronador redondo). Supinar aumenta o braço de momento do bíceps; a pegada neutra alinha o braquiorradial. No tríceps, a pegada <b>não muda nada</b> (insere na ulna); o que muda é o <b>ombro</b>, por causa da cabeça longa. Tríceps acima da cabeça deu ~1,5× mais hipertrofia da cabeça longa e ~1,4× das outras. E a rosca isolada hipertrofiou o bíceps mais que o dobro da remada.</div>
+
+<h2 id="complexo">O complexo do cotovelo</h2>
+<div class="tri">
+<div class="box"><b class="t">Braquial</b>Metade distal da face anterior do úmero → processo coronoide e tuberosidade da ulna. Monoarticular, profundo e <b>forte flexor</b> em qualquer pegada.</div>
+<div class="box"><b class="t">Braquiorradial</b>Crista supracondilar lateral do úmero → processo estiloide do rádio. Flexor, mais eficiente na pegada <b>neutra</b>.</div>
+<div class="box"><b class="t">Pronador redondo e ancôneo</b>Pronador: epicôndilo medial e coronoide → meio da face lateral do rádio (prona e ajuda a flexão). Ancôneo: pequeno extensor, do epicôndilo lateral ao olécrano.</div></div>
+
+<h2 id="biceps">Bíceps braquial</h2>
+<ul><li><b>Cabeça longa</b>: tubérculo supraglenoidal. <b>Cabeça curta</b>: processo coracoide. Inserção na tuberosidade do rádio (e aponeurose bicipital).</li>
+<li>Cruza ombro, cotovelo e radioulnar: <b>flexão do cotovelo</b> (principal), <b>supinação</b>, ajuda na flexão e abdução do ombro.</li>
+<li>Nervo musculocutâneo (C5–C6).</li>
+<li>Músculo de fibras <b>paralelas</b> (fusiforme): mais excursão e velocidade.</li></ul>
+
+<h2 id="triceps">Tríceps braquial</h2>
+<ul><li><b>Longa</b>: tubérculo infraglenoidal da escápula → cruza o ombro (extensão e adução do ombro).</li>
+<li><b>Lateral</b>: metade superior da face posterior do úmero. <b>Medial</b>: face posterior abaixo do sulco do nervo radial. Ambas monoarticulares.</li>
+<li>As três inserem no <b>olécrano da ulna</b>: pronar ou supinar não altera o tríceps — pegada no tríceps na polia é questão de conforto.</li>
+<li>Nervo radial (C6–C8). Músculo <b>peniforme</b>, o maior do braço em volume — não é um “músculo pequeno”.</li>
+<li>Ângulo de penação: ~10° em destreinados (quase fusiforme), aumenta com o treino.</li></ul>
+
+<h2 id="variacoes">Variações anatômicas</h2>
+<p>Estudo com 60 membros superiores (30 cadáveres): variações em cerca de 15% dos casos. <b>Terceira cabeça do bíceps</b> em 13,3% — da cápsula do ombro (3,3%), do úmero (8,3%) ou do braquial (1,6%). Em 3,5% havia comunicação entre os nervos musculocutâneo e mediano, e em 1,6% o bíceps era inervado só pelo mediano. No tríceps as variações são mais raras (cabeça lateral duplicada, ancôneo epitroclear) e podem comprimir o nervo radial.</p>
+
+<h2 id="pegada">Pegada e braço de momento</h2>
+<div class="lab">
+<div class="pills" id="pg"><button data-i="0">Pronada</button><button data-i="1" class="on">Neutra</button><button data-i="2">Supinada</button></div>
+<div>Braço de momento do bíceps</div><div class="bar"><i id="b1" style="background:#ff6b1a"></i></div>
+<div>Alinhamento do braquiorradial</div><div class="bar"><i id="b2" style="background:#f0a030"></i></div>
+<div>Braquial</div><div class="bar"><i id="b3" style="background:#c62839"></i></div>
+<p id="pt"></p>
+</div>
+<p class="src">Barras qualitativas: a supinação afasta o tendão do bíceps do eixo do cotovelo; o braquial não depende da pegada.</p>
+
+<h2 id="curvas">Curvas de torque: capacidade × resistência</h2>
+<div class="lab">
+<select id="cv"></select>
+<svg viewBox="0 0 520 220" id="gr" role="img" aria-label="Curvas de torque do cotovelo"></svg>
+<p id="ct"></p>
+</div>
+<ul><li><b>Flexores</b>: curva em “U invertido”, pico perto de 90°.</li>
+<li><b>Extensores</b>: curva mais <b>linear</b> — máquinas com polia de raio constante podem acompanhar bem.</li>
+<li>Bíceps e braquiorradial têm as maiores forças normalizadas; a cabeça longa do tríceps rende mais com o cotovelo mais estendido (comprimentos longos).</li>
+<li>Curvas variam entre pessoas — os modelos vêm de poucos dados.</li></ul>
+
+<h2 id="exercicios">Exercícios</h2>
+<div class="duo">
+<div class="box"><b class="t">Bíceps</b><b>Rosca direta</b>: resistência acompanha a capacidade (pico a 90°). <b>Scott/máquina</b>: perfil mais contínuo. <b>Rosca bayesiana</b> (polia atrás, ombro estendido): torque alto com o bíceps alongado. <b>Martelo na polia</b>: braquiorradial e braquial. Braços elevados (ombro flexionado/abduzido): bíceps mais encurtado.</div>
+<div class="box"><b class="t">Tríceps</b><b>Tríceps na polia</b>: ombro estendido → cabeça longa encurtada (possível insuficiência ativa). <b>Paralela e supino fechado</b>: extensão do cotovelo + flexão do ombro → cabeça longa quase não muda; enfatiza lateral e medial. <b>Testa e francês acima da cabeça</b>: cabeça longa muito alongada.</div></div>
+<div class="lab">
+<select id="tx"></select>
+<div>Comprimento da cabeça longa</div><div class="bar"><i id="t1" style="background:#2f5fd0"></i></div>
+<p id="tt"></p>
+</div>
+
+<h2 id="estudos">Estudos</h2>
+<div class="duo">
+<div class="box"><b class="t">Maeo e colaboradores (2023)</b>21 adultos, 12 semanas, extensão de cotovelo no cabo: um braço acima da cabeça, outro em posição neutra (5 séries de 10, 2×/semana). Hipertrofia <b>~1,5× maior na cabeça longa</b> e <b>~1,4× nas cabeças lateral e medial</b> acima da cabeça — mesmo as monoarticulares, cujo comprimento não muda com o ombro. Carga absoluta menor acima da cabeça.</div>
+<div class="box"><b class="t">Mannarino e colaboradores (2021)</b>Não treinados, um braço com rosca, outro com remada, 8 RM até a falha, 2×/semana. Força aumentou de forma específica a cada exercício; hipertrofia do bíceps <b>11,06% na rosca × 5,16% na remada</b>. Para hipertrofia de um músculo-alvo, o isolado tem lugar.</div></div>
+
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, a extensão do ombro foi associada à cabeça inserida no coracoide; quem mais alonga com o ombro estendido é a <b>cabeça longa</b> (supraglenoidal), que passa sobre a cabeça do úmero — as duas cabeças cruzam o ombro. O estudo de Maeo durou <b>12 semanas</b> (não 2). E o achado das cabeças monoarticulares mostra o limite do raciocínio só por comprimento: a hipótese do sóleo (aula 13) não se repetiu aqui.</div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Bíceps gira com a mão; tríceps gira com o ombro.”</b> A pegada muda o bíceps; o ombro muda a cabeça longa do tríceps.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-13.html"><small>Anterior</small>Aula 13 — Quadríceps e panturrilha</a><a href="index.html"><small>Fim da disciplina</small>Voltar ao índice</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var P=[[45,35,80,'Pronada: tendão do bíceps se enrola no rádio e o braço de momento cai; o braquial segue igual.'],[70,90,80,'Neutra (martelo): braquiorradial bem alinhado; bíceps intermediário.'],[95,55,80,'Supinada: maior braço de momento do bíceps.']];
+var bs=document.querySelectorAll('#pg button');
+function p(i){bs.forEach(function(b){b.classList.toggle('on',+b.dataset.i===i)});var v=P[i];$('b1').style.width=v[0]+'%';$('b2').style.width=v[1]+'%';$('b3').style.width=v[2]+'%';$('pt').textContent=v[3]}
+bs.forEach(function(b){b.onclick=function(){p(+b.dataset.i)}});p(1);
+var L=50,R=490,T=15,B=180;function x(a){return L+(R-L)*a/140}function y(v){return B-(B-T)*v}
+function cap(a){return Math.max(.15,Math.sin(Math.PI*a/180)*.85+.15)}
+var C=[{n:'Rosca direta (halter/barra)',f:function(a){return Math.sin(Math.PI*a/180)},t:'A resistência tem pico a 90° e cai nas pontas — parecida com a capacidade dos flexores.'},
+{n:'Rosca bayesiana (polia atrás)',f:function(a){return Math.max(.1,Math.cos(Math.PI*Math.max(0,a-10)/220))},t:'Torque alto com o cotovelo estendido e o bíceps alongado (ombro estendido); cai no fim da flexão.'},
+{n:'Rosca Scott',f:function(a){return Math.max(.1,Math.cos(Math.PI*(a-45)/200))},t:'Pico no começo da flexão (bíceps mais alongado), fácil no topo.'}];
+var s=$('cv');C.forEach(function(c,i){var o=document.createElement('option');o.value=i;o.textContent=c.n;s.appendChild(o)});
+function line(f,col,dash){var p=[];for(var a=0;a<=140;a+=2)p.push(x(a)+','+y(f(a)));return '<polyline fill="none" stroke="'+col+'" stroke-width="3"'+(dash?' stroke-dasharray="7 5"':'')+' points="'+p.join(' ')+'"/>'}
+function g(){var c=C[+s.value],h='<line x1="'+L+'" y1="'+B+'" x2="'+R+'" y2="'+B+'" stroke="#999"/>';
+[0,30,60,90,120,140].forEach(function(a){h+='<text x="'+x(a)+'" y="'+(B+16)+'" text-anchor="middle" font-size="11" fill="currentColor">'+a+'°</text>'});
+h+='<text x="'+((L+R)/2)+'" y="'+(B+34)+'" text-anchor="middle" font-size="12" fill="currentColor">Flexão do cotovelo</text>';
+h+=line(cap,'#2f5fd0',true)+line(c.f,'#ff6b1a');
+h+='<text x="'+(L+6)+'" y="'+(T+10)+'" font-size="12" fill="#2f5fd0" font-weight="700">capacidade dos flexores</text><text x="'+(L+6)+'" y="'+(T+26)+'" font-size="12" fill="#ff6b1a" font-weight="700">torque da resistência</text>';
+$('gr').innerHTML=h;$('ct').textContent=c.t}
+s.onchange=g;g();
+var X=[['Tríceps na polia (ombro estendido)',30,'Cabeça longa encurtada no ombro: pode entrar em insuficiência ativa; útil para lateral e medial ou com fadiga acumulada.'],
+['Paralela / supino fechado',55,'Extensão do cotovelo + flexão do ombro: a cabeça longa quase não muda de comprimento (paradoxo de Lombard).'],
+['Tríceps testa',75,'Ombro flexionado: cabeça longa mais alongada; pico de torque com o cotovelo flexionado.'],
+['Francês / acima da cabeça',100,'Cabeça longa no máximo alongamento; Maeo e colaboradores (2023): mais hipertrofia.']];
+var t=$('tx');X.forEach(function(e,i){var o=document.createElement('option');o.value=i;o.textContent=e[0];t.appendChild(o)});
+function tx(){var e=X[+t.value];$('t1').style.width=e[1]+'%';$('tt').textContent=e[2]}t.onchange=tx;tx();
+})();
+window.FLASH=[
+["Flexores do cotovelo","Bíceps, braquial, braquiorradial (e pronador redondo)."],
+["Braquial","Úmero distal → coronoide da ulna; forte flexor em qualquer pegada."],
+["Braquiorradial","Mais eficiente na pegada neutra."],
+["Origens do bíceps","Longa: supraglenoidal. Curta: coracoide."],
+["Inserção do bíceps","Tuberosidade do rádio: por isso supina."],
+["Supinação e bíceps","Aumenta o braço de momento do bíceps."],
+["Inserção do tríceps","Olécrano da ulna: pegada não muda o tríceps."],
+["Cabeça longa do tríceps","Infraglenoidal; cruza o ombro."],
+["Inervações","Bíceps: musculocutâneo C5–C6. Tríceps: radial."],
+["Curva dos flexores","U invertido, pico perto de 90°."],
+["Curva dos extensores","Mais linear."],
+["Maeo 2023","Acima da cabeça: ~1,5× cabeça longa, ~1,4× lateral e medial."],
+["Mannarino 2021","Bíceps: rosca 11% × remada 5%."]];
+window.QUIZ=[
+{p:"Mudar a pegada (pronada/neutra/supinada) no tríceps na polia…",o:["Muda a cabeça longa","Não altera o tríceps, só o conforto","Muda a cabeça lateral","Transforma em bíceps"],c:1,e:"O tríceps insere no olécrano, não no rádio."},
+{p:"Qual pegada dá maior braço de momento ao bíceps?",o:["Pronada","Neutra","Supinada","Tanto faz"],c:2,e:"O tendão se afasta do eixo do cotovelo."},
+{p:"Por que a paralela enfatiza cabeças lateral e medial?",o:["Pela pegada","A cabeça longa quase não muda de comprimento","Porque não usa o cotovelo","Porque alonga a cabeça longa"],c:1,e:"Extensão do cotovelo + flexão do ombro."},
+{p:"No estudo de Maeo, as cabeças lateral e medial…",o:["Cresceram igual nas duas posições","Cresceram ~1,4× mais acima da cabeça","Não cresceram","Cresceram mais em neutro"],c:1,e:"Mesmo sendo monoarticulares."},
+{p:"A curva de capacidade dos flexores do cotovelo é…",o:["Linear","U invertido, pico ~90°","Crescente","Decrescente"],c:1,e:"A rosca direta acompanha essa curva."},
+{p:"Mannarino e colaboradores mostraram que…",o:["Remada hipertrofia mais o bíceps","Rosca deu mais que o dobro de hipertrofia do bíceps","Os dois foram iguais","Nenhum hipertrofiou"],c:1,e:"11,06% × 5,16%."}];
+</script>
+<script src="app.js"></script>
+</body></html>

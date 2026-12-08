@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 2 · Posturologia (parte 1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.tg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tg label{display:flex;align-items:center;gap:6px;font-weight:700;background:#fff;border:1.5px solid #ffd2b5;border-radius:999px;padding:6px 12px;cursor:pointer}
+.tg input{accent-color:#ff6b1a;width:18px;height:18px}
+.bar{height:18px;border-radius:999px;background:#f1e6de;overflow:hidden;margin:6px 0 10px}.bar i{display:block;height:100%;border-radius:999px;transition:width .3s,background .3s}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 2 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 2</div>
+<h1>Posturologia: equilíbrio e sistemas sensoriais</h1>
+<p class="lead">O que é posturologia, por que ficar de pé é um feito, os três sistemas sensoriais do controle postural e as avaliações global e segmentar.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Os três sistemas sensoriais convergindo para o sistema nervoso central">
+<g font-size="13" font-weight="700">
+<circle cx="260" cy="150" r="58" fill="#ff6b1a"/><text x="260" y="146" text-anchor="middle" fill="#fff">Sistema nervoso</text><text x="260" y="164" text-anchor="middle" fill="#fff">central</text>
+<circle cx="90" cy="60" r="44" fill="#2f5fd0"/><text x="90" y="64" text-anchor="middle" fill="#fff">Visual</text>
+<circle cx="430" cy="60" r="44" fill="#1a8a3a"/><text x="430" y="64" text-anchor="middle" fill="#fff">Vestibular</text>
+<circle cx="260" cy="250" r="26" fill="none"/>
+<circle cx="90" cy="235" r="44" fill="#c62839"/><text x="90" y="239" text-anchor="middle" fill="#fff">Proprioceptivo</text>
+<line x1="125" y1="85" x2="210" y2="125" stroke="#2f5fd0" stroke-width="4"/><line x1="395" y1="85" x2="310" y2="125" stroke="#1a8a3a" stroke-width="4"/><line x1="125" y1="215" x2="210" y2="180" stroke="#c62839" stroke-width="4"/>
+<text x="350" y="225" fill="currentColor">→ postura e equilíbrio</text>
+<text x="350" y="245" fill="currentColor" font-weight="400">(e prevenção de quedas)</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#def">Definição</a><a href="#desafio">O desafio de ficar de pé</a><a href="#saude">Postura e saúde</a><a href="#sistemas">Sistemas sensoriais</a><a href="#lab">Laboratório</a><a href="#global">Global × segmentar</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Posturologia estuda os <b>mecanismos de controle da postura</b>, parada ou em movimento, integrando sistemas sensoriais e motores. Três entradas sustentam o equilíbrio: <b>visual</b>, <b>vestibular</b> e <b>proprioceptiva</b>. A avaliação começa na anamnese e tem duas etapas: <b>global</b> (corpo todo) e <b>segmentar</b> (cada região). Ferramentas ajudam, mas “o olho só vê o que o cérebro treinado conhece”.</div>
+
+<h2 id="def">Definição</h2>
+<p>Ciência que estuda os mecanismos de controle da postura do corpo humano: como ele mantém o equilíbrio em situações estáticas e dinâmicas, integrando vários sistemas sensoriais e motores — desde a passagem do quadrúpede para o bípede até os desequilíbrios que atrapalham alunos comuns e atletas.</p>
+
+<h2 id="desafio">O desafio de ficar de pé</h2>
+<ul><li>Uma pessoa de 1,75 m e 80 kg se equilibra sobre uma base de ~25–30 cm de pé.</li>
+<li>Marcel Bienfait: o equilíbrio humano é uma <b>sucessão de desequilíbrios controlados</b> pela musculatura tônica.</li>
+<li>Andar é projetar o corpo à frente (desequilíbrio) e reestabilizar a cada passo.</li></ul>
+
+<h2 id="saude">Postura e saúde</h2>
+<p>Desequilíbrios posturais geram compensações musculares → sobrecargas articulares → desgaste com o tempo. O exemplo citado foi um fisiculturista campeão com várias cirurgias de coluna: talvez os danos pudessem ser <b>minimizados</b> (não evitados) — a lógica de <b>redução de danos</b> e de pensar a longo prazo desde o início do aluno.</p>
+
+<h2 id="sistemas">Os três sistemas sensoriais</h2>
+<div class="tri">
+<div class="box"><b class="t" style="color:#2f5fd0">Visual</b>Olhos, nervos ópticos e cérebro. Os olhos (córnea, íris, cristalino, retina, esclera, coroide, corpo ciliar) transformam luz em sinais neurais; o cérebro monta o “mapa” do ambiente. Deficiência visual pode gerar desvios posturais.</div>
+<div class="box"><b class="t" style="color:#1a8a3a">Vestibular</b>O “GPS” da cabeça. Aparelho vestibular (ouvido interno: posição e movimento da cabeça), cerebelo (coordenação, equilíbrio, tônus, postura) e núcleos vestibulares (reflexos vestíbulo-oculares, vestibuloespinais e vestibulocerebelares). Labirintite e enjoo no barco são exemplos de perturbação.</div>
+<div class="box"><b class="t" style="color:#c62839">Proprioceptivo</b>Receptores em músculos, tendões e articulações informam posição dos segmentos, carga e variação do comprimento das fibras. Contraturas e pontos dolorosos também alteram essa informação.</div></div>
+
+<h2 id="lab">Laboratório: tire um sistema</h2>
+<div class="lab">
+<div class="tg"><label><input type="checkbox" id="v" checked> Visual</label><label><input type="checkbox" id="e" checked> Vestibular</label><label><input type="checkbox" id="p" checked> Proprioceptivo</label></div>
+<div>Estabilidade postural estimada</div><div class="bar"><i id="st"></i></div>
+<p id="tx"></p>
+</div>
+<p class="src">Ilustrativo: o sistema nervoso compensa a perda de uma entrada aumentando o peso das outras; perder duas compromete muito o equilíbrio — base da avaliação de risco de queda em idosos.</p>
+
+<h2 id="global">Avaliação global × segmentar</h2>
+<div class="duo">
+<div class="box"><b class="t">Global</b>Corpo como um todo: distribuição de peso, ombros, curvaturas da coluna, cabeça, pés e como uma região compensa outra. “O que acontece no pé que chega à cabeça.”</div>
+<div class="box"><b class="t">Segmentar (regional)</b>Cada parte isolada — pé, joelho, pelve, coluna, ombros — para descobrir <b>quais segmentos</b> geram o desalinhamento global.</div></div>
+<ul><li>Começa na <b>anamnese</b>: doenças, síndromes, cirurgias, queixas.</li>
+<li>Pode ser estática (de pé, sentado) ou dinâmica, inclusive com gestos específicos do esporte.</li>
+<li>Ferramentas: fotos, vídeos, goniômetro, simetrógrafo, softwares. Mas “os olhos só veem o que o cérebro treinado conhece” (Shirley Sahrmann).</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Olho, ouvido, corpo”</b> — visual, vestibular, proprioceptivo. E <b>“do pé à cabeça”</b> na avaliação global.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>A aula afirma que, se o pé causa a escoliose, “resolvendo o pé resolvemos a escoliose”. Isso vale no máximo para desvios <b>funcionais</b> (ex.: pelve inclinada por apoio assimétrico). A escoliose <b>estrutural</b> (idiopática, com rotação vertebral) não é causada pelo pé nem corrigida por ele — é caso de acompanhamento médico. Também é especulação atribuir cirurgias de um atleta à postura sem dados.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-01.html"><small>Anterior</small>Aula 1 — Apresentação</a><a href="aula-03.html"><small>Próxima</small>Aula 3 — Posturologia (parte 2)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var v=document.getElementById('v'),e=document.getElementById('e'),p=document.getElementById('p');
+function u(){var n=[v.checked,e.checked,p.checked],k=n.filter(Boolean).length,s=[10,40,75,100][k];
+var b=document.getElementById('st');b.style.width=s+'%';b.style.background=s>80?'#1a8a3a':s>50?'#f0a030':'#c62839';
+var t={3:'Os três sistemas integrados: postura estável.',0:'Sem entradas sensoriais não há controle postural.'}[k];
+if(!t){var m=[];if(!n[0])m.push('sem a visão (olhos fechados, baixa visão), o corpo depende mais do vestibular e da propriocepção');if(!n[1])m.push('com o vestibular alterado (labirintite) surgem tontura e desorientação');if(!n[2])m.push('com a propriocepção reduzida (neuropatia, lesão articular) o corpo perde a noção de posição dos segmentos');t=m.join('; ')+'.';t=t.charAt(0).toUpperCase()+t.slice(1)}
+document.getElementById('tx').textContent=t}
+[v,e,p].forEach(function(x){x.onchange=u});u();
+})();
+window.FLASH=[
+["Posturologia","Ciência dos mecanismos de controle da postura, estática e dinâmica."],
+["Frase de Bienfait","Equilíbrio = sucessão de desequilíbrios controlados."],
+["Sistemas sensoriais","Visual, vestibular e proprioceptivo."],
+["Sistema visual","Olhos, nervos ópticos e cérebro."],
+["Sistema vestibular","Aparelho vestibular, cerebelo e núcleos vestibulares — o “GPS” da cabeça."],
+["Propriocepção","Receptores em músculos, tendões e articulações: posição, carga e comprimento."],
+["Avaliação global","Corpo todo; compensações entre regiões."],
+["Avaliação segmentar","Cada região isolada; descobre a origem do desalinhamento."],
+["Primeiro passo","Anamnese."]];
+window.QUIZ=[
+{p:"Qual sistema funciona como “GPS” da cabeça?",o:["Visual","Vestibular","Proprioceptivo","Digestório"],c:1,e:"Detecta posição e movimento da cabeça."},
+{p:"Receptores que informam o comprimento das fibras e a carga pertencem ao sistema…",o:["Visual","Vestibular","Proprioceptivo","Auditivo"],c:2,e:"Estão em músculos, tendões e articulações."},
+{p:"A avaliação que busca qual segmento causa o desalinhamento é a…",o:["Global","Segmentar","Bioquímica","Cardiorrespiratória"],c:1,e:"Também chamada de regional."},
+{p:"“Resolvendo o pé, resolve-se a escoliose” vale para…",o:["Toda escoliose","No máximo desvios funcionais","Escoliose idiopática","Nenhum caso"],c:1,e:"A estrutural não depende do pé."},
+{p:"O que vem antes da avaliação postural?",o:["Teste de 1RM","Anamnese","Bioimpedância","Prescrição"],c:1,e:"Histórico de saúde torna a avaliação mais fidedigna."}];
+</script>
+<script src="app.js"></script>
+</body></html>

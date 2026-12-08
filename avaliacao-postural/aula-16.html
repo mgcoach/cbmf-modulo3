@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 16 · Aula prática (parte 1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.grid2{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:14px;align-items:center}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+details.t{background:#fff;border:1.5px solid #ffe0cc;border-radius:12px;padding:10px 14px;margin:8px 0}
+details.t summary{font-weight:700;cursor:pointer}
+details.t[open] summary{color:#ff6b1a}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 16 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 16 · Prática</div>
+<h1>Bateria de testes rápidos para o primeiro dia</h1>
+<p class="lead">Quando não dá para fazer uma avaliação completa na academia: Trendelenburg, agachamento, teste de Thomas, joelhos ao peito, sentar e alcançar, tensão dos dorsais e testes de escápula.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Teste de Trendelenburg: apoio em uma perna, pelve nivelada ou caindo">
+<g font-size="13" font-weight="700">
+<g fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2"><circle cx="130" cy="40" r="18"/><rect x="108" y="62" width="44" height="80" rx="14"/><rect x="110" y="152" width="18" height="110" rx="8"/></g>
+<rect x="104" y="140" width="52" height="16" rx="6" fill="#1a8a3a"/><path d="M150 152 L176 160 L176 215" stroke="#bfb2a8" stroke-width="16" fill="none" stroke-linecap="round"/>
+<line x1="80" y1="148" x2="190" y2="148" stroke="#1a8a3a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="130" y="276" text-anchor="middle" fill="#1a8a3a">Negativo: pelve nivelada</text>
+<g fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2"><circle cx="370" cy="40" r="18"/><rect x="348" y="62" width="44" height="80" rx="14"/><rect x="350" y="152" width="18" height="110" rx="8"/></g>
+<rect x="344" y="140" width="52" height="16" rx="6" fill="#c62839" transform="rotate(14 360 148)"/><path d="M392 162 L414 174 L414 228" stroke="#bfb2a8" stroke-width="16" fill="none" stroke-linecap="round"/>
+<line x1="320" y1="148" x2="430" y2="148" stroke="#c62839" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="370" y="276" text-anchor="middle" fill="#c62839">Positivo: lado sem apoio cai</text>
+<text x="250" y="100" text-anchor="middle" fill="currentColor" font-weight="400">vista de costas</text></g>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#porque">Por que testes rápidos</a><a href="#bateria">Bateria</a><a href="#lab">Teste de Thomas</a><a href="#decisao">Da observação ao exercício</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Na academia, o aluno chega e nem sempre dá para avaliar tudo. Alguns testes simples mostram padrões e orientam a <b>primeira escolha de exercícios</b> com segurança. Faça sempre dos dois lados, e repita ao longo das semanas para ver a evolução (dia 1, dia 31, dia 61…).</div>
+
+<h2 id="porque">Por que testes rápidos</h2>
+<p>A aula foi gravada com um fisioterapeuta e professor de pilates como modelo (ele simulou os desvios). Ideia central: a avaliação completa continua sendo o ideal, mas uma triagem prática já evita erros na primeira prescrição.</p>
+
+<h2 id="bateria">A bateria (clique para abrir)</h2>
+<details class="t" open><summary>1. Teste de Trendelenburg</summary><p><b>Como:</b> de costas para você, braços relaxados, flexionar quadril e joelho de uma perna e ficar em um pé. Os dois lados.</p><p><b>Positivo:</b> a pelve cai do lado sem apoio → fraqueza do <b>glúteo médio</b> do lado de apoio (e quadrado lombar compensando).</p></details>
+<details class="t"><summary>2. Agachamento livre (perfil, frente, costas)</summary><p><b>Perfil:</b> compensações de tronco e lombar. <b>Frente:</b> <b>valgo dinâmico</b> (joelho entrando), pé pronando. <b>Costas:</b> <b>drop pélvico</b> — um glúteo desce mais (adutores, quadrado lombar e posteriores de coxa assimétricos).</p></details>
+<details class="t"><summary>3. Teste de Thomas</summary><p><b>Como:</b> deitado (ideal: na beira da maca, pernas para fora), abraçar um joelho contra o peito e observar a outra perna.</p><p><b>Positivo:</b> a coxa livre sobe → iliopsoas; o joelho livre estende → reto femoral. Veja o laboratório abaixo.</p></details>
+<details class="t"><summary>4. Joelhos ao peito</summary><p>Deitado, abraçar os dois joelhos: o quadril sai do chão? Há incômodo?</p></details>
+<details class="t"><summary>5. Sentar e alcançar (banco de Wells)</summary><p>Pernas estendidas, alcançar os pés. Observe se o movimento é homogêneo (torácica, lombar) e se a pessoa senta sobre os ísquios ou “sobre a lombar”, ou se flexiona os joelhos para compensar.</p></details>
+<details class="t"><summary>6. Tensão dos dorsais</summary><p>De lado para o aluno, mão no tronco/lombar dele, pedir para elevar os dois braços acima da cabeça. Se a pelve vai para anteversão e a lombar arqueia, há tensão do grande dorsal e/ou abdome fraco.</p></details>
+<details class="t"><summary>7. Ritmo escapular por palpação</summary><p>Sem tirar a camiseta: palpe o ângulo inferior da escápula com um “L” entre polegar e indicador. Peça abdução até acima da cabeça (o ângulo inferior deve ir para fora ~50–60°) e depois flexão. Sinta também a volta (rotação medial).</p></details>
+<details class="t"><summary>8. Retração e encolhimento</summary><p>Retração: força dos romboides e trapézio médio. Encolhimento (elevação): tensão do trapézio superior ou mudança de padrão.</p></details>
+
+<h2 id="lab">Laboratório: leia o teste de Thomas</h2>
+<div class="lab">
+<div class="pills" id="th"></div>
+<div class="grid2"><svg viewBox="0 0 260 160" id="ts"></svg><div id="ti"></div></div>
+</div>
+
+<h2 id="decisao">Da observação ao exercício</h2>
+<p>Exemplo da aula: com drop pélvico no agachamento, em vez de agachamento livre no início, um <b>leg press</b> — quadril estabilizado no banco e menos exigência de controle lombopélvico — até corrigir o padrão.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Thomas: coxa sobe = psoas; joelho estica = reto; coxa abre = TFL.”</b></div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, “se o iliopsoas está encurtado o joelho flexiona” — o sinal do iliopsoas é a <b>coxa subir</b> (quadril não fica estendido); o do reto femoral é o <b>joelho estender</b>. Valgo dinâmico é um fator de risco associado a lesões de joelho em alguns contextos, mas não garante “problema de menisco”. Testes de triagem têm confiabilidade moderada: use-os para orientar, não para diagnosticar.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-15.html"><small>Anterior</small>Aula 15 — Padrões alterados (parte 6)</a><a href="aula-17.html"><small>Próxima</small>Aula 17 — Aula prática (parte 2)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var R=[['Normal',0,90,0,'Coxa apoiada e joelho a ~80–90°: sem encurtamento relevante.','#1a8a3a'],['Coxa sobe',22,90,0,'O quadril não fica estendido: <b>iliopsoas</b> encurtado.','#c62839'],['Joelho estende',0,140,0,'Coxa apoiada mas o joelho abre (menos que ~80°): <b>reto femoral</b> encurtado.','#f0a030'],['Coxa sobe e joelho estende',22,140,0,'Iliopsoas <b>e</b> reto femoral encurtados.','#7a4bd0']];
+var b=document.getElementById('th');R.forEach(function(r,i){var x=document.createElement('button');x.textContent=r[0];x.onclick=function(){s(i)};b.appendChild(x)});
+function s(i){var r=R[i];b.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('on',i===j)});
+var hx=120,hy=70,ta=r[1]*Math.PI/180,kx=hx+80*Math.cos(ta),ky=hy-80*Math.sin(ta),sa=ta-(180-r[2])*Math.PI/180,fx=kx+70*Math.cos(sa),fy=ky-70*Math.sin(sa);
+var h='<rect x="0" y="74" width="125" height="14" rx="4" fill="#d6c9bf"/><line x1="10" y1="64" x2="'+hx+'" y2="'+hy+'" stroke="#e8ddd5" stroke-width="16" stroke-linecap="round"/>';
+h+='<line x1="'+hx+'" y1="'+hy+'" x2="80" y2="20" stroke="#bfb2a8" stroke-width="12" stroke-linecap="round"/><text x="40" y="14" font-size="10" fill="currentColor">joelho abraçado</text>';
+h+='<line x1="'+hx+'" y1="'+hy+'" x2="'+kx+'" y2="'+ky+'" stroke="'+r[5]+'" stroke-width="12" stroke-linecap="round"/><line x1="'+kx+'" y1="'+ky+'" x2="'+fx+'" y2="'+fy+'" stroke="'+r[5]+'" stroke-width="10" stroke-linecap="round"/><circle cx="'+kx+'" cy="'+ky+'" r="6" fill="#fff" stroke="'+r[5]+'" stroke-width="3"/>';
+h+='<line x1="'+hx+'" y1="'+hy+'" x2="250" y2="'+hy+'" stroke="#999" stroke-dasharray="4 4"/><text x="200" y="'+(hy-6)+'" font-size="10" fill="currentColor">horizontal</text>';
+document.getElementById('ts').innerHTML=h;document.getElementById('ti').innerHTML='<h3 style="margin-top:0;color:'+r[5]+'">'+r[0]+'</h3><p>'+r[4]+'</p>'}
+s(0);
+})();
+window.FLASH=[
+["Trendelenburg positivo","Pelve cai do lado sem apoio → glúteo médio fraco do lado de apoio."],
+["Valgo dinâmico","Joelho entra no agachamento."],
+["Drop pélvico","Um glúteo desce mais no agachamento."],
+["Thomas: coxa sobe","Iliopsoas encurtado."],
+["Thomas: joelho estende","Reto femoral encurtado."],
+["Sentar e alcançar","Flexibilidade de posteriores e homogeneidade da coluna."],
+["Tensão dos dorsais","Braços acima da cabeça arqueiam a lombar."],
+["Palpação da escápula","“L” no ângulo inferior; abdução e flexão."]];
+window.QUIZ=[
+{p:"No Trendelenburg, a pelve cai do lado sem apoio. Fraco está…",o:["Glúteo médio do lado de apoio","Glúteo máximo do lado sem apoio","Quadríceps","Tibial anterior"],c:0,e:"O abdutor de apoio não segura a pelve."},
+{p:"No Thomas, o joelho livre estende. Indica…",o:["Iliopsoas","Reto femoral","Isquiotibiais","Glúteo médio"],c:1,e:"Biarticular: flexor do quadril e extensor do joelho."},
+{p:"Drop pélvico no agachamento livre. Opção inicial citada:",o:["Agachamento mais pesado","Leg press","Stiff","Afundo com salto"],c:1,e:"Quadril estabilizado no banco."},
+{p:"Braços acima da cabeça arqueando a lombar sugere…",o:["Dorsal tenso/abdome fraco","Bíceps fraco","Pé cavo","Nada"],c:0,e:"Teste de tensão dos dorsais."}];
+</script>
+<script src="app.js"></script>
+</body></html>

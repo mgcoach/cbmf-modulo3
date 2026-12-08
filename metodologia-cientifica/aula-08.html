@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 8 · Resumo, introdução e métodos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.funil{display:grid;gap:6px;margin:12px auto;max-width:560px}
+.funil div{margin:0 auto;padding:10px 14px;border-radius:12px;color:#fff;font-weight:600;text-align:center}
+.chk{display:grid;gap:8px;margin:10px 0}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1.5px solid #e4e4e4;border-radius:12px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--or);flex:none;margin-top:2px}
+.bar{height:14px;border-radius:999px;background:#eee;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--or);width:0;transition:width .3s}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 8 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 8</div>
+<h1>Resumo, introdução e métodos</h1>
+<p class="lead">Como é por dentro um artigo científico e o que um bom resumo, uma boa introdução e uma boa seção de métodos precisam ter — com os artigos do próprio grupo de pesquisa (rest-pause, drop-set e variações de agachamento) como exemplo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 360" role="img" aria-label="Estrutura de um artigo: título e autores, resumo, introdução, métodos, resultados, discussão, conclusão e referências">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<rect x="130" y="10" width="260" height="36" rx="10" fill="#222"/><text x="260" y="34" fill="#fff" font-weight="700">Título · autores</text>
+<rect x="130" y="54" width="260" height="36" rx="10" fill="#7a3cf0"/><text x="260" y="78" fill="#fff" font-weight="700">Resumo (abstract)</text>
+<rect x="130" y="98" width="260" height="36" rx="10" fill="#ff6b1a"/><text x="260" y="122" fill="#fff" font-weight="700">Introdução</text>
+<rect x="130" y="142" width="260" height="36" rx="10" fill="#c62839"/><text x="260" y="166" fill="#fff" font-weight="700">Métodos</text>
+<rect x="130" y="186" width="260" height="36" rx="10" fill="#2f5fd0"/><text x="260" y="210" fill="#fff" font-weight="700">Resultados</text>
+<rect x="130" y="230" width="260" height="36" rx="10" fill="#2f5fd0" opacity=".7"/><text x="260" y="254" fill="#fff" font-weight="700">Discussão</text>
+<rect x="130" y="274" width="260" height="36" rx="10" fill="#2f5fd0" opacity=".45"/><text x="260" y="298" fill="#fff" font-weight="700">Conclusão</text>
+<rect x="130" y="318" width="260" height="36" rx="10" fill="#888"/><text x="260" y="342" fill="#fff" font-weight="700">Referências</text>
+<text x="420" y="122" text-anchor="start" font-size="12">por quê?</text><text x="420" y="166" text-anchor="start" font-size="12">como?</text><text x="420" y="210" text-anchor="start" font-size="12">o quê?</text><text x="420" y="254" text-anchor="start" font-size="12">e daí?</text>
+<text x="110" y="166" text-anchor="end" font-size="12" fill="#c62839" font-weight="700">esta aula →</text><text x="110" y="78" text-anchor="end" font-size="12" fill="#7a3cf0" font-weight="700">esta aula →</text><text x="110" y="122" text-anchor="end" font-size="12" fill="#ff6b1a" font-weight="700">esta aula →</text>
+</g></svg>
+<figcaption>Em algumas revistas, discussão e conclusão vêm juntas. Teses e dissertações costumam ter ainda uma revisão de literatura longa.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#resumo">Resumo</a><a href="#intro">Introdução</a><a href="#paragrafos">Os 4 parágrafos</a><a href="#metodos">Métodos</a><a href="#participantes">Participantes</a><a href="#desenho">Desenho e instrumentos</a><a href="#estat">Análise estatística</a><a href="#check">Checklist</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Resumo</b>: 150–250 palavras com objetivo, métodos essenciais, <b>principais resultados</b> e conclusão com aplicação prática. <b>Introdução</b>: funil do geral ao específico — conceito, o que já se sabe, a <b>lacuna</b>, e termina em <b>objetivo e hipótese</b>. <b>Métodos</b>: descrição completa para que outro grupo consiga <b>reproduzir</b> o estudo — participantes (cálculo amostral, critérios, ética), desenho, instrumentos com validade e fidedignidade, intervenção e análise estatística.</div>
+
+<h2 id="resumo">O resumo (abstract)</h2>
+<ul><li>Curto: em geral <b>150 a 250 palavras</b>, conciso e objetivo.</li>
+<li>Abre com um contexto (<i>background</i>) ou vai direto ao <b>objetivo</b>, conforme a revista.</li>
+<li><b>Métodos</b> resumidos: nº de participantes, tipo de amostra (homens treinados, jogadores de futebol…), intervenção, duração/frequência, instrumentos para as variáveis dependentes.</li>
+<li><b>Resultados</b>: a parte mais importante — muita gente só lê o resumo.</li>
+<li><b>Conclusão</b> ligada à aplicação prática. Normalmente sem referências nem figuras (exceto “resumo gráfico”, quando a revista pede).</li></ul>
+<div class="box ex"><b class="t">Exemplo do grupo: rest-pause × drop-set × tradicional</b>Objetivo logo na 1ª frase → 8 semanas → VDs: 1RM e resistência muscular localizada no leg press (máximo de repetições a 60% do 1RM) → resultados: rest-pause ganhou mais força que drop-set (não que o tradicional); drop-set ganhou mais resistência que rest-pause e tradicional → conclusão prática. O resumo do estudo de agachamento, ao contrário, começa com contexto, sem subtítulos.</div>
+
+<h2 id="intro">A introdução</h2>
+<ul><li>Clara, objetiva e interessante: precisa “vender o peixe” — fazer o leitor querer ler.</li>
+<li>Bem escrita: sintaxe correta, raciocínio lógico e em sequência, <b>sem quebras</b> entre parágrafos.</li>
+<li>Apresenta conceitos do tema, resultados anteriores que embasam a pesquisa (com crítica), <b>por que</b> investigar aquilo e conduz até o objetivo.</li>
+<li>Passa informação básica de modo rápido, mas o raciocínio é lento e correto: o leitor deveria <b>adivinhar o objetivo antes de lê-lo</b>.</li>
+<li>Artigos originais têm introduções maiores; <i>short communications</i> e cartas ao editor, 1–2 parágrafos.</li></ul>
+
+<h2 id="paragrafos">O funil da introdução em 4 parágrafos</h2>
+<div class="funil">
+<div style="width:100%;background:#2f5fd0">1 · Introdução genérica — o treino de força é prescrito para força e hipertrofia; manipular variáveis maximiza as adaptações; sistemas avançados evitam o “teto” em treinados</div>
+<div style="width:88%;background:#7a3cf0">2 · Introdução específica + problema geral — o que são tradicional, rest-pause e drop-set; falta conhecimento comparando-os</div>
+<div style="width:74%;background:#ff6b1a">3 · Problema específico — pesquisadores especulam que os sistemas criam ambiente mais favorável aos ganhos; por quê</div>
+<div style="width:60%;background:#c62839">4 · Objetivo + hipótese — comparar, com volume equalizado, em homens treinados; hipótese: sistemas &gt; tradicional</div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b>Introdução = <b>funil</b>: entra largo (o tema), sai estreito (a pergunta). Se o último parágrafo te surpreendeu, a introdução falhou.</div>
+
+<h2 id="metodos">Métodos: o “como”</h2>
+<p>Explica como o estudo foi conduzido, de forma <b>completa</b> mas só com o que importa. O teste: outra pessoa, com os mesmos materiais e métodos, conseguiria <b>repetir o estudo</b> e chegar aos mesmos resultados? Vem dividido em subtópicos.</p>
+
+<h2 id="participantes">Participantes (<i>participants/subjects</i>)</h2>
+<ul><li><b>Cálculo do tamanho amostral</b>: necessário para os testes estatísticos serem confiáveis; cita de onde veio o <b>tamanho de efeito</b> usado, de preferência um estudo da <b>variável principal</b> (no rest-pause/drop-set, hipertrofia).</li>
+<li>Como e por que foram selecionados; <b>critérios de inclusão e exclusão</b>.</li>
+<li>Características: idade, massa, estatura, % de gordura, tempo de treino, força relativa (carga do 1RM ÷ massa corporal).</li>
+<li><b>Aspectos éticos</b>: aprovação em comitê de ética e termo de consentimento assinado.</li></ul>
+
+<h2 id="desenho">Desenho, procedimentos e instrumentos</h2>
+<ul><li><b>Delineamento</b>: a sequência lógica do que aconteceu (familiarização, 1RM, ultrassom, 2×/semana por 8 semanas…), muitas vezes com uma figura.</li>
+<li><b>Instrumentos</b> (<i>measurements and procedures</i>) — perguntas:
+<ul><li>Qual a <b>validade</b> (mede o que diz medir?) e a <b>fidedignidade</b> (consistência)? Tem citação?</li>
+<li>Qual a <b>experiência do avaliador</b>? Foi sempre o mesmo? (Ex.: ultrassom varia entre avaliadores.)</li>
+<li>O teste é <b>adequado</b> a esses participantes e produz amplitude razoável de resultados?</li></ul></li>
+<li><b>Intervenção</b> descrita em detalhe: séries, repetições, % do 1RM, intervalo (ex.: 120 s), para cada grupo.</li></ul>
+
+<h2 id="estat">Análise estatística</h2>
+<ul><li>Como cada variável foi analisada e com qual teste.</li>
+<li>Estatística descritiva: tendência central e variabilidade (média, desvio padrão, coeficiente de variação, IC 95%, mínimo e máximo).</li>
+<li><b>Pressupostos</b> testados antes (normalidade, homogeneidade, esfericidade, quando o teste exige).</li>
+<li>Testes: t, ANOVA, qui-quadrado, correlação de Pearson, <b>tamanho de efeito</b> (com os limiares usados).</li>
+<li><b>Nível de significância</b>: na área, em geral <b>p ≤ 0,05</b>; muitos informam o software.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>A aula define o p como a probabilidade de o resultado “ser acaso”. Mais preciso: p é a probabilidade de observar um resultado <b>tão extremo quanto o encontrado, supondo que não exista efeito</b>. p ≤ 0,05 não mede o tamanho nem a importância prática do efeito — por isso se reporta também o tamanho de efeito. E, como diz o professor: análise errada ou com pressupostos violados = resultado inválido.</div>
+
+<h2 id="check">Checklist de leitura dos métodos</h2>
+<p>Pegue um artigo e marque o que ele tem:</p>
+<div class="chk" id="chk"></div>
+<div class="bar"><i id="barra"></i></div>
+<p id="nota"></p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-07.html"><small>Anterior</small>Aula 7 — Bases e booleanos</a><a href="aula-09.html"><small>Próxima</small>Aula 9 — Título, resultados, discussão e conclusão</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda). Exemplos: Enes et al. (2021), rest-pause e drop-set em homens treinados; estudo do grupo sobre variações de agachamento em mulheres treinadas.</p>
+</main>
+<script>
+(function(){
+var I=["Cálculo do tamanho amostral, com a fonte do tamanho de efeito","Critérios de inclusão e exclusão","Características da amostra (idade, massa, experiência, força relativa)","Aprovação em comitê de ética e consentimento","Desenho do estudo claro (de preferência com figura)","Validade e fidedignidade dos instrumentos, com citação","Avaliador experiente / sempre o mesmo","Intervenção descrita a ponto de dar para repetir","Pressupostos estatísticos e testes informados","Nível de significância e tamanho de efeito"];
+var c=document.getElementById('chk'),b=document.getElementById('barra'),n=document.getElementById('nota');
+function up(){var k=c.querySelectorAll('input:checked').length;b.style.width=(k*10)+'%';n.innerHTML='<b>'+k+'/10</b> — '+(k>=9?'métodos muito bem reportados.':k>=6?'razoável; veja o que falta.':'pouca informação: difícil confiar ou reproduzir.')}
+I.forEach(function(t){var l=document.createElement('label');l.innerHTML='<input type="checkbox"> <span>'+t+'</span>';l.querySelector('input').onchange=up;c.appendChild(l)});up();
+})();
+window.FLASH=[
+["Tamanho do resumo","Em geral 150–250 palavras."],
+["Parte mais importante do resumo","Os principais resultados."],
+["Introdução","Funil: geral → específico → lacuna → objetivo e hipótese."],
+["Último parágrafo da introdução","Objetivo e hipótese."],
+["Objetivo da seção de métodos","Permitir a reprodução do estudo."],
+["Cálculo amostral","Define quantos participantes; usa um tamanho de efeito da variável principal."],
+["Validade","O instrumento mede o que diz medir."],
+["Fidedignidade","Consistência das medidas."],
+["Aspectos éticos","Comitê de ética + termo de consentimento."],
+["Pressupostos","Normalidade, homogeneidade, esfericidade — antes do teste."],
+["p ≤ 0,05","Nível de significância usual na área."],
+["Short communication","Artigo curto, introdução de 1–2 parágrafos."]];
+window.QUIZ=[
+{p:"Qual parte do resumo o professor considera mais importante?",o:["Contexto","Resultados","Referências","Agradecimentos"],c:1,e:"Muita gente lê só o resumo."},
+{p:"O último parágrafo da introdução deve trazer…",o:["As referências","O objetivo e a hipótese","Os resultados","A estatística"],c:1,e:"O funil termina na pergunta."},
+{p:"Por que os métodos precisam ser detalhados?",o:["Para ocupar espaço","Para permitir que outros reproduzam o estudo","Para esconder limitações","Por exigência estética"],c:1,e:"Reprodutibilidade é a base da ciência."},
+{p:"O tamanho de efeito usado no cálculo amostral deve vir de…",o:["Qualquer estudo","Um estudo da variável principal","Um livro didático","Do resultado final"],c:1,e:"Ex.: hipertrofia, se ela é o desfecho principal."},
+{p:"Ultrassom feito por avaliadores diferentes ao longo do estudo afeta principalmente…",o:["A ética","A fidedignidade das medidas","O título","O resumo"],c:1,e:"Varia de avaliador para avaliador."},
+{p:"p ≤ 0,05 indica que…",o:["O efeito é grande","O resultado seria improvável se não houvesse efeito","O estudo é perfeito","A amostra é grande"],c:1,e:"Significância não é tamanho de efeito."}];
+</script>
+<script src="app.js"></script>
+</body></html>

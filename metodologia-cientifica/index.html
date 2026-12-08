@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metodologia Científica · CBMF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lista{display:grid;gap:10px;margin:20px 0}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none}
+a.item:hover{border-color:var(--or)}
+.item .n{font-family:Outfit;font-weight:700;font-size:26px;color:var(--or);text-align:center}
+.item .t{font-weight:600}.item .d{display:block;color:var(--mute);font-size:15px;font-weight:400}
+.tag{font-size:13px;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ok{background:color-mix(in srgb,var(--or) 16%,var(--bg));color:var(--or)}.wait{background:var(--soft);color:var(--mute)}
+div.item{opacity:.7}
+.bloco{font-family:Outfit;font-weight:600;color:var(--mute);margin-top:28px}
+</style></head><body>
+<div class="top"><div class="in"><a href="../">← Módulo 3 · CBMF</a></div></div>
+<header class="hero">
+<div><div class="kick">CBMF · Módulo 3 · Saúde e Gestão</div>
+<h1>Metodologia Científica</h1>
+<p class="lead">Como a ciência funciona e como ler um artigo do zero — da filosofia da ciência à estatística. Um material por aula, montado a partir do que o professor fala, com exemplos de treino, esquemas, flashcards e teste.</p></div>
+<figure class="fig"><svg viewBox="0 0 520 300" role="img" aria-label="Pirâmide da evidência">
+<g text-anchor="middle" font-family="Outfit" font-weight="600">
+<path d="M260 20 L330 80 L190 80 Z" fill="#ff6b1a"/><text x="260" y="70" font-size="12" fill="#fff">Revisões</text>
+<path d="M190 84 L330 84 L380 128 L140 128 Z" fill="#ff8a45"/><text x="260" y="112" font-size="13" fill="#fff">Ensaios clínicos randomizados</text>
+<path d="M140 132 L380 132 L430 176 L90 176 Z" fill="#ffa86f"/><text x="260" y="160" font-size="13" fill="#3a1a08">Coortes</text>
+<path d="M90 180 L430 180 L480 224 L40 224 Z" fill="#ffc79b"/><text x="260" y="208" font-size="13" fill="#3a1a08">Caso-controle · transversais</text>
+<path d="M40 228 L480 228 L510 268 L10 268 Z" fill="#ffe4cf"/><text x="260" y="254" font-size="13" fill="#3a1a08">Relatos de caso · opinião de especialista</text>
+</g></svg></figure></header>
+<main>
+<div class="bloco">Ciência e tipos de estudo</div>
+<div class="lista" id="l1"></div>
+<div class="bloco">Buscar, ler e interpretar</div>
+<div class="lista" id="l2"></div>
+<p class="src">Material de estudo pessoal a partir das aulas do curso CBMF. Status atualizado conforme cada aula é transcrita e montada.</p>
+</main>
+<script>
+{
+const A=[
+[1,"Filosofia da Ciência","Indutivismo, falseabilidade e como o conhecimento avança"],
+[2,"Tipos de Estudos I","Classificações das pesquisas"],
+[3,"Tipos de Estudos II","Delineamentos observacionais e experimentais"],
+[4,"Graus de evidência e tipos de revisões","Pirâmide da evidência, revisões sistemáticas e meta-análises"],
+[5,"Tipos de variáveis","Qualitativas, quantitativas, dependentes e independentes"],
+[6,"Busca por evidências confiáveis","Onde e como procurar"],
+[7,"Bases de dados, descritores e operadores booleanos","PubMed, DeCS/MeSH, AND/OR/NOT"],
+[8,"Introdução e método","Como ler as primeiras seções de um artigo"],
+[9,"Título, resultados, discussão e conclusão","O resto do artigo, sem cair em armadilhas"],
+[10,"Interpretação de gráficos","Ler figuras e tabelas"],
+[11,"Estatística 1","Conceitos básicos"],
+[12,"Estatística 2","Testes e significância"],
+[13,"Leitura de artigos em inglês","Dicas práticas"],
+[14,"Lendo um artigo do zero","Passo a passo completo"]];
+const pronto=[1,2,3,4,5,6,7,8,9,10,11,12,13,14];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const row=([n,t,d])=>{const ok=pronto.includes(n);const nn=String(n).padStart(2,'0');
+return ok?`<a class="item" href="aula-${nn}.html"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag ok">Pronto</span></a>`
+:`<div class="item"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag wait">Em produção</span></div>`};
+document.getElementById('l1').innerHTML=A.filter(a=>a[0]<=5).map(row).join('');
+document.getElementById('l2').innerHTML=A.filter(a=>a[0]>5).map(row).join('');
+}
+</script>
+</body></html>

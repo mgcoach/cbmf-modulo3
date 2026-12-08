@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 5 · Neurofisiologia motora (parte 2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab input[type=range]{width:100%;accent-color:#ff6b1a}
+.meter{display:grid;grid-template-columns:150px 1fr;gap:6px 10px;align-items:center;margin-top:10px}@media(max-width:520px){.meter{grid-template-columns:1fr}}
+.bar{height:16px;border-radius:999px;background:#f1e6de;overflow:hidden}.bar i{display:block;height:100%;border-radius:999px;transition:width .3s}
+.stage{font-family:Outfit,sans-serif;font-size:1.4rem;font-weight:700;margin:8px 0}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 5 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 5</div>
+<h1>Integração sensório-motora, aprendizado e coordenação</h1>
+<p class="lead">Como o sistema nervoso junta as informações sensoriais, a neuroplasticidade, as três fases do aprendizado motor, coordenação intra e intermuscular e as disfunções neurológicas que alteram o controle postural.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Escada das três fases do aprendizado motor">
+<g font-size="13" font-weight="700">
+<rect x="40" y="190" width="140" height="60" rx="12" fill="#c62839"/><text x="110" y="225" text-anchor="middle" fill="#fff">Cognitiva</text>
+<rect x="190" y="130" width="140" height="120" rx="12" fill="#f0a030"/><text x="260" y="195" text-anchor="middle" fill="#fff">Associativa</text>
+<rect x="340" y="70" width="140" height="180" rx="12" fill="#1a8a3a"/><text x="410" y="165" text-anchor="middle" fill="#fff">Autônoma</text>
+<text x="110" y="180" text-anchor="middle" fill="currentColor" font-weight="400">muitos erros</text>
+<text x="260" y="120" text-anchor="middle" fill="currentColor" font-weight="400">refinamento</text>
+<text x="410" y="60" text-anchor="middle" fill="currentColor" font-weight="400">automático</text>
+<line x1="40" y1="265" x2="480" y2="265" stroke="#999" stroke-width="2"/><text x="260" y="280" text-anchor="middle" fill="currentColor" font-weight="400" font-size="12">prática e repetição →</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#integra">Integração sensório-motora</a><a href="#plast">Neuroplasticidade</a><a href="#fases">Fases do aprendizado</a><a href="#lab">Laboratório</a><a href="#reab">Reabilitação</a><a href="#coord">Coordenação</a><a href="#disf">Disfunções</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O SNC une as informações visuais, vestibulares e proprioceptivas para ajustar o movimento em tempo real. O cérebro é <b>plástico</b>: a prática fortalece sinapses e cria <b>memórias motoras</b> (córtex motor, cerebelo). O aprendizado passa por <b>cognitiva → associativa → autônoma</b>. Coordenação = <b>intermuscular</b> (entre músculos) + <b>intramuscular</b> (quantas fibras usar). AVC, esclerose múltipla, Parkinson e outras doenças alteram esse controle.</div>
+
+<h2 id="integra">Integração sensório-motora</h2>
+<p>O sistema nervoso central integra as vias sensoriais (visual, vestibular, proprioceptiva) e transforma sensações externas e internas em resposta postural. Qualquer “desconexão” prejudica o feedback e o controle — por isso esse conhecimento ajuda também a acompanhar alunos com doenças neurodegenerativas.</p>
+
+<h2 id="plast">Neuroplasticidade e memória motora</h2>
+<ul><li>O cérebro é como argila: moldado e remodelado por experiências e aprendizado ao longo da vida.</li>
+<li><b>Plasticidade sináptica</b>: com a repetição, as conexões entre neurônios do movimento ficam mais fortes e eficientes.</li>
+<li><b>Memórias motoras</b> (córtex motor e cerebelo) guardam “como fazer” — por isso não se esquece de andar de bicicleta.</li></ul>
+
+<h2 id="fases">As três fases do aprendizado motor</h2>
+<div class="tri">
+<div class="box"><b class="t" style="color:#c62839">Cognitiva</b>Familiarização; muita atenção e planejamento consciente; córtex pré-frontal muito ativo; erros frequentes.</div>
+<div class="box"><b class="t" style="color:#f0a030">Associativa</b>Refinamento; córtex motor e cerebelo mais ativos; menos esforço consciente, ainda precisa de feedback.</div>
+<div class="box"><b class="t" style="color:#1a8a3a">Autônoma</b>Movimento quase automático; núcleos da base coordenam, pré-frontal quase não participa; economia de recursos.</div></div>
+
+<h2 id="lab">Laboratório: avance na prática</h2>
+<div class="lab">
+<label><b>Quantidade de prática</b></label>
+<input type="range" id="pr" min="0" max="100" value="10">
+<div class="stage" id="sg"></div>
+<div class="meter"><span>Atenção consciente</span><div class="bar"><i id="m1" style="background:#c62839"></i></div>
+<span>Erros</span><div class="bar"><i id="m2" style="background:#f0a030"></i></div>
+<span>Automatização</span><div class="bar"><i id="m3" style="background:#1a8a3a"></i></div></div>
+<p id="dc"></p>
+</div>
+
+<h2 id="reab">Neuroplasticidade na reabilitação</h2>
+<ul><li>Após lesão neurológica, áreas vizinhas ou do lado oposto podem assumir a função perdida (<b>reorganização</b>).</li>
+<li>Exige prática <b>intensa e repetitiva</b>.</li>
+<li>Depois que a função volta, é preciso <b>manter</b> o novo padrão com treino — alta da fisioterapia não é fim de processo; sem manutenção surgem compensações.</li></ul>
+
+<h2 id="coord">Coordenação motora</h2>
+<p>A orquestra: músculos são instrumentos, o sistema nervoso é o maestro — cada um entra no momento e na intensidade certos.</p>
+<div class="duo">
+<div class="box"><b class="t">Intermuscular</b>Sincronização entre grupos musculares — ex.: o chute no futebol envolve perna, tronco e braços.</div>
+<div class="box"><b class="t">Intramuscular</b>Quantas fibras recrutar (os “soldados”): poucas = força insuficiente; demais = movimento descontrolado.</div></div>
+
+<h2 id="disf">Disfunções neurológicas</h2>
+<ul><li><b>AVC</b>, <b>esclerose múltipla</b> e <b>doença de Parkinson</b> são os exemplos clássicos.</li>
+<li>Infecciosas: poliomielite, botulismo; síndrome de <b>Guillain-Barré</b> (autoimune, pode seguir infecções).</li>
+<li>Alterações de audição, visão, locomoção e sensibilidade também afetam o controle postural.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Pensa, ajusta, automatiza”</b> — cognitiva, associativa, autônoma. E <b>“maestro e soldados”</b>: inter e intramuscular.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>O modelo de três fases é o de <b>Fitts e Posner (1967)</b> — uma simplificação útil, não divisões rígidas. Na aula, a “cura” de lesões soa otimista: a recuperação depende do tipo e da extensão da lesão. Alunos com doença neurológica precisam de liberação e acompanhamento da equipe de saúde.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-04.html"><small>Anterior</small>Aula 4 — Neurofisiologia motora (parte 1)</a><a href="aula-06.html"><small>Próxima</small>Aula 6 — Avaliação postural (parte 1)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var r=document.getElementById('pr');
+function u(){var p=+r.value,a=Math.round(95-p*0.85),e=Math.round(90-p*0.85),m=Math.round(5+p*0.92);
+var s=p<34?['Cognitiva','#c62839','Instrução clara, poucas dicas por vez, demonstração. Erros são esperados.']:p<70?['Associativa','#f0a030','Feedback mais espaçado; variar o contexto; o aluno começa a se autocorrigir.']:['Autônoma','#1a8a3a','O aluno executa e consegue prestar atenção em outra coisa; foco em manter e progredir carga.'];
+var g=document.getElementById('sg');g.textContent='Fase '+s[0];g.style.color=s[1];
+document.getElementById('m1').style.width=Math.max(5,a)+'%';document.getElementById('m2').style.width=Math.max(5,e)+'%';document.getElementById('m3').style.width=Math.min(100,m)+'%';
+document.getElementById('dc').textContent='Como o treinador age: '+s[2]}
+r.oninput=u;u();
+})();
+window.FLASH=[
+["Integração sensório-motora","SNC une visual, vestibular e propriocepção para ajustar o movimento."],
+["Neuroplasticidade","Capacidade do cérebro de se remodelar ao longo da vida."],
+["Plasticidade sináptica","Repetição fortalece as conexões do movimento."],
+["Memória motora","Córtex motor e cerebelo; ex.: andar de bicicleta."],
+["Fase cognitiva","Atenção alta, pré-frontal, muitos erros."],
+["Fase associativa","Refinamento; córtex motor e cerebelo; ainda precisa de feedback."],
+["Fase autônoma","Automática; núcleos da base."],
+["Reorganização","Outras áreas assumem a função perdida com prática intensa."],
+["Intermuscular","Entre músculos diferentes."],
+["Intramuscular","Número certo de fibras no mesmo músculo."]];
+window.QUIZ=[
+{p:"Em qual fase os erros são mais comuns?",o:["Autônoma","Associativa","Cognitiva","Nenhuma"],c:2,e:"O cérebro ainda forma as conexões iniciais."},
+{p:"Onde ficam principalmente as memórias motoras?",o:["Pulmões","Córtex motor e cerebelo","Medula óssea","Retina"],c:1,e:"Segundo a aula."},
+{p:"Recrutar fibras de mais num gesto fino gera…",o:["Movimento descontrolado","Mais precisão","Nada","Menos força"],c:0,e:"Coordenação intramuscular é dosar."},
+{p:"Após a alta da reabilitação, o que é necessário?",o:["Parar de treinar","Manter o novo padrão com treino","Só alongar","Nada"],c:1,e:"Sem manutenção surgem compensações."},
+{p:"Quem propôs o modelo de três fases?",o:["Henneman","Fitts e Posner","Penfield","Bricot"],c:1,e:"1967."}];
+</script>
+<script src="app.js"></script>
+</body></html>

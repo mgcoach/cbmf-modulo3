@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 6 · Biomecânica muscular</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}
+.flow b{background:#fff6ef;border:1.5px solid #ffd2b5;border-radius:12px;padding:7px 11px;font-size:.92em}
+.flow i{color:var(--or);font-style:normal;font-weight:700}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab input[type=range]{width:100%;accent-color:var(--or)}
+.lab .lb{display:flex;justify-content:space-between;font-weight:700}
+.bars{display:grid;gap:8px;margin:10px 0}
+.bars div{display:grid;grid-template-columns:150px 1fr 70px;align-items:center;gap:8px;font-size:.9em}
+.bars span.t{height:20px;border-radius:6px;transition:width .3s}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 6 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 6</div>
+<h1>Biomecânica muscular: o que define o torque que um músculo produz</h1>
+<p class="lead">Área de secção transversa, braço de momento, linha de ação, arquitetura, comprimento e força passiva — juntando tudo para entender por que o agachamento “trava” embaixo, por que alguns sentem mais o posterior de coxa que o glúteo e por que o tríceps não é um “músculo pequeno”.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Torque interno depende de força muscular, braço de momento e linha de ação">
+<g font-size="13">
+<text x="260" y="28" text-anchor="middle" fill="currentColor" font-weight="700" font-size="16">Torque interno = força do músculo × braço de momento</text>
+<g transform="translate(20,60)"><rect width="150" height="150" rx="14" fill="#fff6ef" stroke="#ffd2b5"/><text x="75" y="30" text-anchor="middle" fill="#ff6b1a" font-weight="700">FORÇA</text><text x="75" y="62" text-anchor="middle" fill="currentColor">área de secção</text><text x="75" y="80" text-anchor="middle" fill="currentColor">transversa</text><text x="75" y="104" text-anchor="middle" fill="currentColor">comprimento</text><text x="75" y="122" text-anchor="middle" fill="currentColor">(ativa + passiva)</text></g>
+<g transform="translate(185,60)"><rect width="150" height="150" rx="14" fill="#eef4ff" stroke="#b9cdf5"/><text x="75" y="30" text-anchor="middle" fill="#2f5fd0" font-weight="700">DIREÇÃO</text><text x="75" y="62" text-anchor="middle" fill="currentColor">linha de ação</text><text x="75" y="80" text-anchor="middle" fill="currentColor">ângulo de penação</text><text x="75" y="104" text-anchor="middle" fill="currentColor">alinhamento com</text><text x="75" y="122" text-anchor="middle" fill="currentColor">a resistência</text></g>
+<g transform="translate(350,60)"><rect width="150" height="150" rx="14" fill="#eefaf1" stroke="#b6e3c3"/><text x="75" y="30" text-anchor="middle" fill="#1a8a3a" font-weight="700">ALAVANCA</text><text x="75" y="62" text-anchor="middle" fill="currentColor">braço de momento</text><text x="75" y="80" text-anchor="middle" fill="currentColor">(muda com o ângulo</text><text x="75" y="98" text-anchor="middle" fill="currentColor">e com o tamanho</text><text x="75" y="116" text-anchor="middle" fill="currentColor">do músculo)</text></g>
+<text x="260" y="250" text-anchor="middle" fill="currentColor">Nenhum fator sozinho define quem é o motor principal</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#composicao">Composição do músculo</a><a href="#hipertrofia">Do estímulo à hipertrofia</a><a href="#arquitetura">Arquitetura</a><a href="#passiva">Força passiva</a><a href="#alinhamento">Alinhamento</a><a href="#ast">Área de secção e braço</a><a href="#quadril">Extensores do quadril</a><a href="#agacha">Ponto de travamento</a><a href="#triceps">Tríceps “pequeno”?</a><a href="#resumo">Resumo do comprimento</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O torque <b>interno</b> depende da força do músculo (área de secção transversa, comprimento, força ativa e passiva), da <b>direção</b> dessa força (linha de ação, penação, alinhamento com a resistência) e do <b>braço de momento</b>, que muda com o ângulo. Braço de momento grande não basta: o adutor magno tem um dos maiores braços para extensão de quadril, mas o glúteo máximo, com muito mais área, costuma ser o principal. E as pessoas variam muito.</div>
+
+<h2 id="bio">Biomecânica ≠ mecânica da máquina</h2>
+<p>Biomecânica trata de <b>organismos vivos</b>. “A biomecânica da máquina” é confusão de conceitos: a máquina tem mecânica; o que acontece no músculo do aluno é biomecânica. A biomecânica muscular estuda o que <b>antecede</b> os desfechos (ativação, tensão, comprimento) e ajuda a explicar estudos de eletromiografia e hipertrofia.</p>
+
+<h2 id="composicao">Do que o músculo é feito</h2>
+<svg viewBox="0 0 520 120" role="img" aria-label="Composição aproximada do músculo: 75% água, cerca de 15% proteína intracelular, cerca de 10% glicogênio, triacilglicerol e outros">
+<g font-size="13" font-weight="700" fill="#fff">
+<rect x="10" y="20" width="375" height="44" rx="8" fill="#4aa3df"/><text x="197" y="48" text-anchor="middle">Água ~75%</text>
+<rect x="385" y="20" width="75" height="44" fill="#c62839"/><text x="422" y="48" text-anchor="middle">Proteína ~15%</text>
+<rect x="460" y="20" width="50" height="44" rx="8" fill="#888"/><text x="485" y="48" text-anchor="middle" font-size="10">Outros</text></g>
+<g font-size="12" fill="currentColor"><text x="385" y="86">Da proteína: 60–70% miofibrilar</text><text x="385" y="104">20–30% sarcoplasmática</text><text x="10" y="86">Outros ~10%: glicogênio, triacilglicerol intracelular</text></g>
+</svg>
+<ul><li>A <b>proteína miofibrilar</b> (actina, miosina…) é o “corpo” da fibra: é a hipertrofia que fica.</li>
+<li>O conteúdo <b>sarcoplasmático</b> varia mais rápido (ganha e perde fácil).</li>
+<li>Cerca de metade da proteína miofibrilar é <b>miosina</b>. Por isso “tipo de fibra” (I, IIa, IIx) é classificado pelas <b>isoformas de cadeia pesada de miosina</b> — o que se interconverte são as isoformas, mudando a velocidade de quebra de ATP e de contração.</li></ul>
+
+<h2 id="hipertrofia">Do estímulo à hipertrofia</h2>
+<div class="flow"><b>Perturbação homeostática (estresse mecânico e metabólico)</b><i>→</i><b>Sinalização</b><i>→</i><b>Respostas no DNA</b><i>→</i><b>Novos RNA mensageiros</b><i>→</i><b>Tradução nos ribossomos</b><i>→</i><b>Adaptações estruturais e funcionais</b></div>
+<ul><li>Depois do treino o desempenho cai (fadiga) e, com recuperação, volta acima do ponto de partida: <b>supercompensação</b>.</li>
+<li>Com semanas e meses aumentam a <b>capacidade e a eficiência translacional</b> (mais ribossomos e mais proteína por ribossomo) — depende de genética e de responsividade, que também melhora com o treino.</li>
+<li><b>Várias vias</b> levam ao mesmo desfecho: sistema imune; <b>células satélites</b> (novos núcleos); hormônios <b>esteroides</b> (agem direto no núcleo) e <b>peptídicos</b> (fosforilam proteínas); IGF-1 → Akt → mTOR → p70S6K.</li>
+<li><b>Mecanotransdução</b>: as <b>integrinas</b> captam a tensão e a <b>FAK</b> (quinase de adesão focal) dispara a cascata. Na <b>linha Z</b>, o estresse mecânico eleva o <b>ácido fosfatídico</b>, que ativa mTOR → p70S6K.</li>
+<li>No fim: hipertrofia quando <b>síntese &gt; degradação</b> (turnover proteico), com treino, alimentação e descanso adequados.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, a fonte do ácido fosfatídico na linha Z é a fosfolipase D. Trabalhos posteriores do mesmo grupo (You e colaboradores, 2014) apontaram a <b>diacilglicerol quinase ζ (DGKζ)</b> como fonte importante na ativação mecânica do mTOR. E, como o professor reforça, mecanismo não é desfecho: para dizer que um exercício hipertrofia mais, precisamos de <b>ensaios controlados</b>.</div>
+
+<h2 id="unidade">Da ordem neural à contração</h2>
+<ul><li>A contração começa no sistema nervoso central. Um <b>neurônio motor alfa</b> inerva <b>várias</b> fibras: neurônio + suas fibras = <b>unidade motora</b>.</li>
+<li>Potencial de ação → acetilcolina na junção neuromuscular → despolarização (entrada de sódio, saída de potássio na repolarização) → túbulos T (di-hidropiridina) → rianodina → Ca²⁺ do retículo sarcoplasmático → troponina/tropomiosina → pontes cruzadas (detalhes na <a href="aula-02.html#contracao">aula 2</a>).</li></ul>
+
+<h2 id="arquitetura">Arquitetura: fusiforme × peniforme</h2>
+<div class="duo">
+<div class="box"><b class="t">Fusiforme (paralelo)</b>Ângulo de penação &lt; ~10°; fibras alinhadas com origem-inserção. <b>Maior variação de comprimento</b> (excursão) e velocidade. Ex.: bíceps braquial, isquiotibiais, peitoral maior.</div>
+<div class="box"><b class="t">Peniforme (penado)</b>Fibras inclinadas e mais curtas, em maior número. Variam <b>pouco</b> de comprimento; cada fibra perde força pela inclinação, mas o músculo é muito forte. Ex.: tríceps, quadríceps, gastrocnêmios.</div></div>
+<ul><li>No estudo do comprimento fascicular, a variação do <b>bíceps</b> na flexão do cotovelo foi muito maior que a do <b>tríceps</b> na extensão. O mesmo aparece no comprimento do sarcômero (Murray e colaboradores).</li>
+<li>Penação maior <b>não</b> é sempre melhor: um modelo geométrico aponta ~<b>45°</b> como ângulo ótimo para produzir força.</li>
+<li>O ângulo de penação <b>aumenta</b> com o treino (junto com a área de secção) e <b>diminui</b> com destreino/atrofia.</li>
+<li>Excursão: monoarticulares têm excursão maior que a amplitude da articulação; biarticulares só chegam ao extremo movendo as duas articulações (<a href="aula-02.html#excursao">aula 2</a>).</li></ul>
+
+<h2 id="passiva">Força passiva também gera estímulo</h2>
+<ul><li>Alongando muito o músculo, cai a força ativa (lado direito da curva comprimento-tensão), mas sobe a <b>tensão passiva</b>.</li>
+<li>Exemplo: o torque passivo do gastrocnêmio cresce à medida que aumenta a dorsiflexão.</li>
+<li>Quem gera tensão passiva: proteínas como a <b>titina</b>, o tecido conjuntivo dentro e ao redor do músculo, tendões e fáscias.</li>
+<li>Tensão passiva também sinaliza síntese proteica e pode contribuir para a hipertrofia.</li></ul>
+
+<h2 id="alinhamento">Alinhamento: puxar o carro de frente</h2>
+<ul><li>Quem puxa um carro de lado perde parte da força para girá-lo; de frente, tudo vai para a frente. Com o músculo é igual.</li>
+<li>Em músculos <b>penados</b> (ex.: quadríceps) não dá para alinhar as fibras com a resistência, mas dá para alinhar <b>origem-inserção</b> com ela (cadeira extensora, agachamento).</li>
+<li>Peniformes: cada fibra produz menos torque (está inclinada), mas há muito mais fibras → muita força no músculo inteiro.</li></ul>
+<div class="lab">
+<div class="lb"><span>Ângulo entre a linha de ação do músculo e a direção útil: <span id="av">0</span>°</span><span id="ef">100%</span></div>
+<input type="range" id="ang" min="0" max="80" value="0">
+<svg viewBox="0 0 520 150" id="vet" role="img" aria-label="Decomposição da força muscular"></svg>
+<p class="src">Componente útil = F × cos(ângulo). O restante comprime ou desliza a articulação (coaptação/cisalhamento). Para manter o mesmo torque com uma linha de ação pior, o músculo precisa de mais força.</p>
+</div>
+<div class="box ex"><b class="t">Rosca direta × rosca Scott</b>Na rosca direta, com o antebraço horizontal, o bíceps puxa quase perpendicular à alavanca — ótimo. Com o ombro flexionado e o cotovelo em outro ângulo, a linha do bíceps fica mais deitada em relação ao antebraço: para o mesmo torque de flexão, o músculo precisa produzir mais força (decomposição vetorial).</div>
+
+<h2 id="ast">Área de secção transversa e braço de momento</h2>
+<div class="duo">
+<div class="box"><b class="t">Mais área = mais força</b>Mais fibras e mais sarcômeros trabalhando ao mesmo tempo. O “corpo” do músculo conta.</div>
+<div class="box"><b class="t">Mais área = braço maior</b>Um músculo mais volumoso afasta a linha de ação do eixo. Ganha duas vezes: força e alavanca.</div></div>
+
+<h2 id="quadril">Extensores do quadril ao longo da flexão</h2>
+<ul><li>Ao <b>flexionar</b> o quadril (stiff, terra romeno), o <b>glúteo máximo perde braço de momento</b>, enquanto os <b>isquiotibiais ganham</b>.</li>
+<li>O <b>adutor magno</b> tem braço grande em toda a amplitude e cresce ainda mais com a flexão.</li>
+<li>Exercício com pico de torque perto da <b>extensão completa</b> → cenário em que o glúteo tem melhor braço que os isquiotibiais.</li>
+<li>Mas o glúteo encurtado perde força ativa (sobreposição). Somando braço, área e comprimento, um modelo estima a <b>maior capacidade de torque do glúteo perto de 60°</b> de flexão.</li></ul>
+<div class="lab">
+<div class="lb"><span>Flexão do quadril: <span id="qv">30</span>°</span><span>braço de momento relativo (ilustrativo)</span></div>
+<input type="range" id="q" min="0" max="100" value="30">
+<div class="bars" id="qb"></div>
+</div>
+<div class="box prof"><b class="t">Quem é o motor principal?</b>Pelo braço de momento, o adutor magno “ganharia”. Mas o glúteo máximo tem área de secção bem maior e costuma ser o principal extensor. E há pessoas com isquiotibiais proporcionalmente bem maiores que o glúteo — uma explicação possível para quem “sente mais posterior” nos exercícios de extensão de quadril.</div>
+
+<h2 id="agacha">Por que o agachamento trava embaixo?</h2>
+<p>Perto da posição em que o fêmur fica paralelo ao solo (o <b>ponto de travamento</b>, fase crítica), os braços de momento <b>internos</b> dos extensores do quadril estão pequenos, enquanto o braço de momento <b>externo</b> (da carga) está grande. Subindo, o quadril se aproxima da carga e os extensores ganham capacidade: o meio e o fim da concêntrica ficam bem mais fáceis.</p>
+
+<h2 id="triceps">“Tríceps é músculo pequeno”?</h2>
+<p>Num estudo de área de secção transversa de membros superiores, o <b>tríceps braquial</b> esteve entre os maiores músculos, ao lado do deltoide — maior até que o peitoral maior. Varia entre pessoas, mas derruba a regra de que tríceps “precisa de pouco volume porque é pequeno”.</p>
+
+<h2 id="resumo">Resumo: o que muda quando o comprimento muda</h2>
+<div class="duo">
+<div class="box"><b class="t">Músculo alongando ↑</b><ul><li>Aumento da força passiva</li><li>Diminuição do ângulo de penação</li><li>Variação da força ativa</li><li>Variação do braço de força</li></ul></div>
+<div class="box"><b class="t">Músculo encurtando ↓</b><ul><li>Diminuição da força passiva</li><li>Aumento do ângulo de penação</li><li>Variação da força ativa</li><li>Variação do braço de força</li></ul></div></div>
+<p>“Variação” porque depende do músculo: alguns ganham braço de força ao alongar, outros perdem.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“FAB”: Força (área + comprimento), Alinhamento, Braço.</b> Os três mudam com o ângulo articular — e de pessoa para pessoa.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-05.html"><small>Anterior</small>Aula 5 — Torque e ângulos de resistência (parte 2)</a><a href="aula-07.html"><small>Próxima</small>Aula 7 — Peitoral maior</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function vet(){var a=+$('ang').value,r=a*Math.PI/180,F=180,cx=60,cy=110,s='<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>';
+var x=cx+F*Math.cos(r),y=cy-F*Math.sin(r);
+s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="#c62839" stroke-width="5" marker-end="url(#m)"/><text x="'+(x+6)+'" y="'+(y-4)+'" fill="#c62839" font-weight="700" font-size="13">força do músculo</text>';
+s+='<line x1="'+cx+'" y1="'+(cy+14)+'" x2="'+(cx+F*Math.cos(r))+'" y2="'+(cy+14)+'" stroke="#1a8a3a" stroke-width="5" marker-end="url(#m)"/><text x="'+cx+'" y="'+(cy+34)+'" fill="#1a8a3a" font-weight="700" font-size="13">componente útil</text>';
+if(a>2)s+='<line x1="'+x+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="#888" stroke-width="3" stroke-dasharray="5 4"/><text x="'+(x+6)+'" y="'+((cy+y)/2)+'" fill="#888" font-size="12">perdida (coaptação/cisalhamento)</text>';
+$('vet').innerHTML=s;$('av').textContent=a;$('ef').textContent=Math.round(Math.cos(r)*100)+'% útil · precisa de '+Math.round(100/Math.cos(r))+'% da força'}
+$('ang').oninput=vet;vet();
+var M=[{n:'Glúteo máximo',c:'#ff6b1a',f:function(q){return 1-.55*q/100}},{n:'Isquiotibiais',c:'#2f5fd0',f:function(q){return .45+.5*q/100}},{n:'Adutor magno',c:'#1a8a3a',f:function(q){return .8+.2*q/100}}];
+function qd(){var q=+$('q').value;$('qv').textContent=q;$('qb').innerHTML=M.map(function(m){var v=m.f(q);return '<div><span>'+m.n+'</span><span class="t" style="width:'+(v*100)+'%;background:'+m.c+'"></span><b>'+Math.round(v*100)+'%</b></div>'}).join('')}
+$('q').oninput=qd;qd();
+})();
+window.FLASH=[
+["Torque interno depende de…","Força do músculo, direção (linha de ação) e braço de momento."],
+["Força passiva","Titina, tecido conjuntivo, tendões e fáscias; cresce com o alongamento."],
+["Gastrocnêmio","Torque passivo aumenta com a dorsiflexão."],
+["Penado e alinhamento","Alinhar origem-inserção com a resistência."],
+["Área de secção maior","Mais força e braço de momento maior."],
+["Glúteo com flexão de quadril","Perde braço de momento."],
+["Isquiotibiais com flexão de quadril","Ganham braço de momento."],
+["Adutor magno","Braço grande em toda a amplitude."],
+["Pico de capacidade do glúteo (modelo)","≈ 60° de flexão de quadril."],
+["Ponto de travamento no agachamento","Fêmur ~paralelo: braços internos pequenos, externo grande."],
+["Tríceps","Um dos maiores músculos dos membros superiores em área."],
+["Supercompensação","Queda de desempenho após o treino e retorno acima da linha de base."],
+["Composição do músculo","~75% água, ~15% proteína (60–70% miofibrilar), ~10% outros."],
+["Tipo de fibra","Definido pelas isoformas de cadeia pesada de miosina."],
+["Mecanotransdução","Integrinas → FAK; linha Z → ácido fosfatídico → mTOR."],
+["Unidade motora","Neurônio motor alfa + todas as fibras que ele inerva."],
+["Ângulo de penação ótimo (modelo)","≈ 45°."],
+["Penação com treino","Aumenta junto com a área de secção; diminui com destreino."]];
+window.QUIZ=[
+{p:"Qual combinação define o torque interno?",o:["Só o tamanho do músculo","Força muscular × braço de momento, considerando a linha de ação","Só o braço de momento","Só o ângulo articular"],c:1,e:"Os três fatores juntos."},
+{p:"Com o quadril mais flexionado, quem ganha braço de momento?",o:["Glúteo máximo","Isquiotibiais","Ninguém","Glúteo médio"],c:1,e:"O glúteo máximo perde."},
+{p:"Por que o adutor magno não é necessariamente o principal extensor do quadril?",o:["Não tem braço de momento","Tem menos área de secção que o glúteo máximo","Não cruza o quadril","Só trabalha em isometria"],c:1,e:"Torque = força × braço."},
+{p:"Ângulo de 60° entre a força do músculo e a direção útil: componente útil ≈",o:["100%","87%","50%","0%"],c:2,e:"cos 60° = 0,5."},
+{p:"O que acontece quando o músculo encurta?",o:["Aumenta a força passiva","Aumenta o ângulo de penação","Diminui o ângulo de penação","A força ativa sempre aumenta"],c:1,e:"Penação aumenta e passiva diminui."},
+{p:"A hipertrofia “que fica” é principalmente…",o:["Sarcoplasmática","Miofibrilar","De água extracelular","De glicogênio"],c:1,e:"O conteúdo sarcoplasmático varia mais rápido."},
+{p:"Músculo fusiforme, comparado ao peniforme:",o:["Varia mais de comprimento","Tem mais fibras em paralelo","Tem penação maior","É sempre mais forte"],c:0,e:"Fibras alinhadas: maior excursão."},
+{p:"O ponto de travamento do agachamento ocorre porque…",o:["Os braços internos estão pequenos e o externo, grande","A carga aumenta","Falta força passiva","O joelho trava"],c:0,e:"Perto do fêmur paralelo ao solo."}];
+</script>
+<script src="app.js"></script>
+</body></html>

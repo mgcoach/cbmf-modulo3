@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 10 · Interpretação de gráficos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:640px){.calc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.9em;gap:4px}
+.calc input{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.big{font-family:Outfit,sans-serif;font-size:2em;font-weight:700;color:var(--or)}
+#gauss svg,#fp svg{width:100%;height:auto;display:block}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0}@media(max-width:640px){.g2{grid-template-columns:1fr}}
+.g2 figure{margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.seg button{font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--or);background:#fff;color:inherit;cursor:pointer}
+.seg button.on{background:var(--or);color:#fff}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 10 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 10</div>
+<h1>Interpretação de gráficos</h1>
+<p class="lead">Média, desvio padrão, erro padrão, IC 95%, mediana e quartis — e como ler cada gráfico que aparece nos artigos: curva normal, boxplot, barras com pontos individuais, linhas pré-pós, dispersão, Bland-Altman, pizza e o gráfico de floresta da metanálise.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 300" role="img" aria-label="Curva normal: cerca de 68% dos dados entre menos um e mais um desvio padrão, 95% entre menos dois e mais dois, 99,7% entre menos três e mais três">
+<g font-size="13" text-anchor="middle" fill="currentColor">
+<path d="M20 250 C 120 250, 170 40, 260 40 C 350 40, 400 250, 500 250" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="M190 250 L190 120 C 215 70, 240 40, 260 40 C 280 40, 305 70, 330 120 L330 250Z" fill="#ff6b1a" opacity=".35"/>
+<line x1="260" y1="40" x2="260" y2="250" stroke="#c62839" stroke-width="2"/>
+<line x1="20" y1="250" x2="500" y2="250" stroke="currentColor" opacity=".4"/>
+<text x="260" y="270" font-weight="700">média</text><text x="190" y="270">−1 DP</text><text x="330" y="270">+1 DP</text><text x="120" y="270">−2 DP</text><text x="400" y="270">+2 DP</text>
+<text x="225" y="200" font-weight="700">34%</text><text x="295" y="200" font-weight="700">34%</text>
+<text x="260" y="292" font-size="12">±1 DP ≈ 68% · ±2 DP ≈ 95% · ±3 DP ≈ 99,7%</text>
+<text x="420" y="60" font-size="12">média = mediana</text><text x="420" y="76" font-size="12">simétrica</text></g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#medidas">Medidas</a><a href="#normal">Curva normal</a><a href="#box">Boxplot</a><a href="#barras">Barras e individuais</a><a href="#dispersao">Dispersão</a><a href="#bland">Bland-Altman</a><a href="#pizza">Pizza</a><a href="#floresta">Floresta</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Antes do gráfico, as medidas: <b>média</b> (centro), <b>desvio padrão</b> (espalhamento dos dados), <b>erro padrão</b> (precisão da média), <b>IC 95%</b> (faixa plausível do valor verdadeiro), <b>mediana e quartis</b>. Cada gráfico responde uma pergunta: distribuição (curva, boxplot), diferença entre grupos (barras/linhas com pontos individuais), associação (dispersão), concordância entre métodos (Bland-Altman), proporção (pizza) e síntese de estudos (floresta). Na floresta: se o IC <b>cruza o zero</b>, não há diferença estatística.</div>
+
+<h2 id="medidas">As medidas por trás dos gráficos</h2>
+<div class="scroll"><table><tr><th>Medida</th><th>O que diz</th></tr>
+<tr><td><b>Média</b></td><td>Soma ÷ nº de observações; centro da amostra (pode não ser um valor que alguém teve).</td></tr>
+<tr><td><b>Desvio padrão (DP)</b></td><td>Quão longe os valores ficam da média: variabilidade dos dados.</td></tr>
+<tr><td><b>Erro padrão (EP)</b></td><td>Quão precisa é a média estimada: EP = DP ÷ √n.</td></tr>
+<tr><td><b>IC 95%</b></td><td>Faixa plausível para a média verdadeira da população.</td></tr>
+<tr><td><b>Mediana</b></td><td>O valor do meio com os dados ordenados.</td></tr>
+<tr><td><b>Quartis</b></td><td>Cortes a cada 25% dos dados (Q2 = mediana).</td></tr></table></div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, o erro padrão aparece como “o desvio padrão da população” — não é. O EP mede a <b>incerteza da média</b> e diminui com amostras maiores. E o IC 95% não quer dizer que “95% das médias cairão ali”: se o estudo fosse repetido muitas vezes, <b>95% dos intervalos calculados conteriam a média verdadeira</b>. Um IC sempre envolve a própria média (média 50 com IC 60–80 é impossível).</div>
+
+<h2 id="normal">Curva normal (de Gauss, em sino)</h2>
+<ul><li>Simétrica; média = mediana; nunca toca o eixo X.</li>
+<li>Entre −1 e +1 DP ficam ~<b>68%</b> dos dados (34% de cada lado); ±2 DP ≈ 95%; ±3 DP ≈ 99,7%.</li>
+<li>Permite estimar probabilidades. Teste abaixo:</li></ul>
+<div class="calc">
+<label>Média<input type="number" id="mu" value="90"></label>
+<label>Desvio padrão<input type="number" id="sd" value="5" min="0.01" step="0.1"></label>
+<label>De<input type="number" id="a" value="85"></label>
+<label>Até<input type="number" id="b" value="95"></label></div>
+<div id="gauss"></div>
+<div class="box"><span class="big" id="pct">68%</span><br><span id="ptx"></span></div>
+<div class="box prof"><b class="t">Leitura crítica</b>No exemplo da glicemia (média 90 mg/dL, DP 5), a aula diz 34% entre 85 e 95. O correto: <b>34% entre 90 e 95</b> (ou entre 85 e 90); entre 85 e 95 ficam ~<b>68%</b>. Teste na calculadora.</div>
+
+<h2 id="box">Boxplot</h2>
+<div class="g2">
+<figure class="fig"><svg viewBox="0 0 300 260" role="img" aria-label="Boxplot com caixa do primeiro ao terceiro quartil, mediana deslocada, bigodes e um ponto discrepante">
+<g font-size="12" fill="currentColor">
+<line x1="110" y1="30" x2="110" y2="70" stroke="currentColor" stroke-width="2"/><line x1="95" y1="30" x2="125" y2="30" stroke="currentColor" stroke-width="2"/>
+<rect x="80" y="70" width="60" height="110" fill="#ff6b1a" opacity=".25" stroke="#ff6b1a" stroke-width="2"/>
+<line x1="80" y1="150" x2="140" y2="150" stroke="#c62839" stroke-width="3"/>
+<line x1="110" y1="180" x2="110" y2="225" stroke="currentColor" stroke-width="2"/><line x1="95" y1="225" x2="125" y2="225" stroke="currentColor" stroke-width="2"/>
+<circle cx="110" cy="14" r="5" fill="#2f5fd0"/>
+<text x="150" y="18">outlier (discrepante)</text><text x="150" y="34">limite superior</text><text x="150" y="74">Q3 (75%)</text><text x="150" y="154" fill="#c62839" font-weight="700">mediana (Q2)</text><text x="150" y="184">Q1 (25%)</text><text x="150" y="229">limite inferior</text></g></svg>
+<figcaption>Caixa = 50% centrais dos dados. Mediana fora do centro da caixa → distribuição assimétrica (média ≠ mediana).</figcaption></figure>
+<div><p>Ex. da aula: pressão arterial sistólica (mmHg). Cada faixa (abaixo de Q1, Q1–Q2, Q2–Q3, acima de Q3) tem 25% dos dados. Pontos fora dos bigodes são <b>outliers</b>.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b>A caixa é a “casa” da metade do pessoal; a linha dentro é quem está exatamente no meio da fila.</div></div></div>
+
+<h2 id="barras">Barras e gráficos com respostas individuais</h2>
+<ul><li><b>Barras</b> = média; barrinha = DP; cada ponto = um participante; <b>*</b>, <b>†</b> etc. marcam diferenças estatísticas (leia a legenda).</li>
+<li>Ex. 1 — espessura muscular (ultrassom): grupo HT (8–12 RM por 8 semanas) × STHT (3 semanas de 1–3 RM + 5 semanas de 8–12 RM). Asterisco = diferença entre grupos.</li>
+<li>Ex. 2 — 1RM no agachamento de jogadores de futebol americano com 3, 6 ou 9 séries semanais: todos melhoraram; 6 e 9 &gt; 3; 6 = 9.</li>
+<li>Ex. 3 — mulheres treinadas progredindo +2 ou +4 séries a cada 2 semanas × controle: linhas pré-pós de cada pessoa + média ± DP + <b>densidade</b> (onde se concentra a maioria). Progredir foi melhor que não progredir; +2 = +4 para força.</li>
+<li><b>Diferença média</b> (pós − pré) com seu intervalo mostra a magnitude: ex. ~2 mm de ganho de espessura no quadríceps proximal.</li></ul>
+<p>Mostrar respostas <b>individuais</b> virou tendência — ajuda a ver quem respondeu muito, pouco ou nada.</p>
+
+<h2 id="dispersao">Dispersão (correlação)</h2>
+<div class="seg" id="segc"></div>
+<div id="scat"></div>
+<p id="sct"></p>
+
+<h2 id="bland">Bland-Altman (concordância entre métodos)</h2>
+<div class="g2">
+<figure class="fig"><svg viewBox="0 0 300 220" role="img" aria-label="Gráfico de Bland-Altman com diferença entre métodos no eixo vertical, média dos métodos no horizontal, viés e limites de concordância">
+<g font-size="11" fill="currentColor">
+<line x1="40" y1="20" x2="40" y2="190" stroke="currentColor" opacity=".5"/><line x1="40" y1="190" x2="290" y2="190" stroke="currentColor" opacity=".5"/>
+<line x1="40" y1="60" x2="290" y2="60" stroke="#c62839" stroke-dasharray="5 4"/><line x1="40" y1="160" x2="290" y2="160" stroke="#c62839" stroke-dasharray="5 4"/>
+<line x1="40" y1="105" x2="290" y2="105" stroke="#ff6b1a" stroke-width="2"/><line x1="40" y1="110" x2="290" y2="110" stroke="currentColor" opacity=".25"/>
+<g fill="#2f5fd0"><circle cx="70" cy="95" r="4"/><circle cx="95" cy="120" r="4"/><circle cx="120" cy="88" r="4"/><circle cx="150" cy="115" r="4"/><circle cx="170" cy="130" r="4"/><circle cx="200" cy="80" r="4"/><circle cx="225" cy="110" r="4"/><circle cx="255" cy="140" r="4"/><circle cx="270" cy="98" r="4"/></g>
+<text x="292" y="58" text-anchor="end" fill="#c62839">+1,96 DP</text><text x="292" y="174" text-anchor="end" fill="#c62839">−1,96 DP</text><text x="292" y="101" text-anchor="end" fill="#ff6b1a">viés (diferença média)</text>
+<text x="165" y="210" text-anchor="middle">média dos dois métodos</text><text x="14" y="105" transform="rotate(-90 14 105)" text-anchor="middle">diferença</text></g></svg></figure>
+<div><p>Usado para <b>validar</b> um método contra o padrão-ouro ou ver se duas medidas concordam. Eixo Y: diferença entre métodos; eixo X: média dos dois. Linha central = <b>viés</b> (quanto mais perto de zero, melhor); linhas tracejadas = <b>limites de concordância</b> (±1,96 DP).</p>
+<p>Ex. da aula: VO₂máx no remo com estágios de 1 min × 3 min — diferença média pequena, dentro do erro de medida (~5%) → protocolos equivalentes. Para hipertrofia, o padrão-ouro seria a ressonância magnética.</p></div></div>
+
+<h2 id="pizza">Pizza</h2>
+<p>Mostra quanto cada parte representa do total (100%). Ex.: quanto cada fator (deslocamentos para frente/trás/diagonal, saltos, limiar anaeróbio, outros) contribui para prever a <b>PSE da sessão</b> num jogo.</p>
+
+<h2 id="floresta">Gráfico de floresta (metanálise)</h2>
+<div id="fp"></div>
+<p class="src">Bloco “força pesada”: valores do slide (Festa, Karsten e o combinado −0,24 [−1,04; 0,55]). Bloco “pliometria”: valores <b>ilustrativos</b>, só para mostrar um diamante que não cruza o zero — confira os números reais no artigo.</p>
+<ul><li>Cada linha = um estudo: n, média (pós − pré) e DP dos grupos experimental e controle.</li>
+<li><b>Quadrado</b> = efeito do estudo (SMD, diferença média padronizada); tamanho = <b>peso</b> (estudos maiores e mais precisos pesam mais).</li>
+<li><b>Linha</b> = IC 95%. Se <b>cruza o zero</b> (linha de nulidade) → sem diferença estatística naquele estudo. O valor de p é opcional; o IC já diz.</li>
+<li><b>Diamante</b> = efeito combinado (média <b>ponderada</b>, não aritmética); suas pontas são o IC 95%.</li>
+<li>No contrarrelógio, tempo menor é melhor → valores <b>negativos favorecem</b> o grupo experimental.</li></ul>
+<div class="box ex"><b class="t">Leitura do exemplo</b>Força pesada + corrida × só corrida: SMD ≈ −0,24, IC de −1,04 a 0,55 → <b>cruza o zero</b>. Pliometria + corrida: IC <b>não cruza</b> o zero. Para decidir, o professor optaria pela pliometria, com evidência mais robusta para o tempo de 10 km.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>“Cruza o zero” não prova que a força pesada <b>não funciona</b>: com só 2 estudos e IC largo, a resposta é “ainda incerto”. Ausência de evidência não é evidência de ausência.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-09.html"><small>Anterior</small>Aula 9 — Título, resultados, discussão</a><a href="aula-11.html"><small>Próxima</small>Aula 11 — Estatística 1</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda). Floresta: Ehara et al. (2022), Sports Medicine – Open.</p>
+</main>
+<script>
+(function(){
+function erf(x){var s=x<0?-1:1;x=Math.abs(x);var t=1/(1+0.3275911*x);var y=1-((((1.061405429*t-1.453152027)*t+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-x*x);return s*y}
+function cdf(z){return 0.5*(1+erf(z/Math.SQRT2))}
+var g=document.getElementById('gauss');
+function up(){var mu=+document.getElementById('mu').value,sd=Math.max(+document.getElementById('sd').value,0.01),a=+document.getElementById('a').value,b=+document.getElementById('b').value;if(a>b){var t=a;a=b;b=t}
+var p=(cdf((b-mu)/sd)-cdf((a-mu)/sd))*100;document.getElementById('pct').textContent=p.toFixed(1).replace('.',',')+'%';
+document.getElementById('ptx').textContent='dos valores devem ficar entre '+a+' e '+b+' (z de '+((a-mu)/sd).toFixed(2).replace('.',',')+' a '+((b-mu)/sd).toFixed(2).replace('.',',')+').';
+var W=520,H=200,x0=mu-4*sd,x1=mu+4*sd,X=function(v){return 20+(v-x0)/(x1-x0)*(W-40)},Y=function(v){return H-20-v*(H-40)};var pts=[],area=[];
+for(var i=0;i<=200;i++){var v=x0+(x1-x0)*i/200,d=Math.exp(-0.5*Math.pow((v-mu)/sd,2));pts.push(X(v).toFixed(1)+','+Y(d).toFixed(1));if(v>=a&&v<=b)area.push(X(v).toFixed(1)+','+Y(d).toFixed(1))}
+var ar=area.length?'<polygon points="'+X(Math.max(a,x0)).toFixed(1)+','+(H-20)+' '+area.join(' ')+' '+X(Math.min(b,x1)).toFixed(1)+','+(H-20)+'" fill="#ff6b1a" opacity=".45"/>':'';
+var ticks='';for(var k=-3;k<=3;k++){ticks+='<text x="'+X(mu+k*sd)+'" y="'+(H-4)+'" font-size="11" text-anchor="middle" fill="#555">'+(+(mu+k*sd).toFixed(1))+'</text>'}
+g.innerHTML='<svg viewBox="0 0 '+W+' '+H+'">'+ar+'<polyline points="'+pts.join(' ')+'" fill="none" stroke="#222" stroke-width="2.5"/><line x1="20" y1="'+(H-20)+'" x2="'+(W-20)+'" y2="'+(H-20)+'" stroke="#999"/>'+ticks+'</svg>'}
+['mu','sd','a','b'].forEach(function(i){document.getElementById(i).oninput=up});up();
+var C={"Positiva":[[1,2],[2,2.5],[2.5,3.4],[3,3.6],[4,4.8],[5,5.1],[5.5,6.2],[6,6.5],[7,7.4],[8,7.9]],"Negativa":[[1,8],[2,7.2],[3,6.9],[3.5,5.8],[4.5,5.2],[5,4.4],[6,3.9],[7,3],[7.5,2.2],[8,1.5]],"Sem relação":[[1,5],[2,2],[2.5,7],[3,4],[4,6.5],[5,3],[5.5,5.5],[6,2.5],[7,6],[8,4]]};
+var T={"Positiva":"Frequência semanal de treino × força: as duas sobem juntas (r &gt; 0).","Negativa":"Tempo no banco de reservas × chance de virar titular: uma sobe, a outra desce (r &lt; 0).","Sem relação":"Pontos sem padrão: r perto de 0. Lembre: correlação, mesmo forte, não é causa."};
+var sc=document.getElementById('segc'),sv=document.getElementById('scat'),st=document.getElementById('sct');
+Object.keys(C).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){[].forEach.call(sc.children,function(x){x.classList.remove('on')});b.classList.add('on');var s='<svg viewBox="0 0 300 200" style="max-width:420px;display:block;margin:0 auto"><line x1="30" y1="10" x2="30" y2="180" stroke="#999"/><line x1="30" y1="180" x2="290" y2="180" stroke="#999"/>';C[k].forEach(function(p){s+='<circle cx="'+(30+p[0]*30)+'" cy="'+(180-p[1]*20)+'" r="6" fill="#ff6b1a"/>'});s+='</svg>';sv.innerHTML=s;st.innerHTML=T[k]};sc.appendChild(b)});sc.children[0].click();
+var S=[["Festa et al.",-0.30,-1.19,0.59,55],["Karsten et al.",-0.17,-1.16,0.81,45]],P=[["Estudo A",-0.52,-1.32,0.28,9],["Estudo B",-0.22,-1.05,0.62,8],["Estudo C",-0.19,-0.88,0.51,14],["Estudo D",-0.17,-1.23,0.89,6],["Estudo E",-0.15,-0.94,0.65,10],["Estudo F",-0.32,-0.85,0.21,22]];
+function fx(v){return 230+v*120}
+var y=24,s='<svg viewBox="0 0 520 '+(60+(S.length+P.length+4)*26)+'" font-size="12"><line x1="'+fx(0)+'" y1="10" x2="'+fx(0)+'" y2="'+(40+(S.length+P.length+4)*26)+'" stroke="#999" stroke-dasharray="4 4"/>';
+function block(t,arr,pool,col){s+='<text x="6" y="'+y+'" font-weight="700" fill="'+col+'">'+t+'</text>';y+=24;arr.forEach(function(r){s+='<text x="6" y="'+(y+4)+'">'+r[0]+'</text><line x1="'+fx(r[2])+'" y1="'+y+'" x2="'+fx(r[3])+'" y2="'+y+'" stroke="#222" stroke-width="2"/><rect x="'+(fx(r[1])-Math.sqrt(r[4])*1.4)+'" y="'+(y-Math.sqrt(r[4])*1.4)+'" width="'+(Math.sqrt(r[4])*2.8)+'" height="'+(Math.sqrt(r[4])*2.8)+'" fill="#2f5fd0"/><text x="440" y="'+(y+4)+'">'+r[1].toFixed(2).replace('.',',')+'</text>';y+=24});
+s+='<polygon points="'+fx(pool[1])+','+(y-8)+' '+fx(pool[0])+','+y+' '+fx(pool[1])+','+(y+8)+' '+fx(pool[2])+','+y+'" fill="'+col+'"/><text x="6" y="'+(y+4)+'" font-weight="700">Combinado</text><text x="440" y="'+(y+4)+'" font-weight="700">'+pool[0].toFixed(2).replace('.',',')+'</text>';y+=34}
+block('Força pesada',S,[-0.24,-1.04,0.55],'#888');block('Pliometria',P,[-0.30,-0.56,-0.03],'#ff6b1a');
+s+='<text x="'+fx(-0.9)+'" y="'+(y+4)+'" text-anchor="middle" fill="#ff6b1a">← favorece o treino</text><text x="'+fx(0.8)+'" y="'+(y+4)+'" text-anchor="middle">favorece controle →</text></svg>';
+document.getElementById('fp').innerHTML=s;
+})();
+window.FLASH=[
+["Desvio padrão","Variabilidade dos dados em torno da média."],
+["Erro padrão","Precisão da média: DP ÷ √n."],
+["IC 95%","Faixa que, em 95% das repetições, conteria a média verdadeira."],
+["Mediana","Valor central dos dados ordenados."],
+["Curva normal ±1 DP","≈ 68% dos dados (34% de cada lado)."],
+["Curva normal ±2 DP","≈ 95% dos dados."],
+["Boxplot","Caixa = Q1 a Q3; linha = mediana; pontos fora = outliers."],
+["Mediana fora do centro da caixa","Distribuição assimétrica."],
+["Bland-Altman","Concordância entre métodos: viés e limites ±1,96 DP."],
+["Quadrado do forest plot","Efeito do estudo; tamanho = peso."],
+["Diamante","Efeito combinado (média ponderada) com IC nas pontas."],
+["IC cruza o zero","Sem diferença estatística."]];
+window.QUIZ=[
+{p:"Média 90, DP 5, distribuição normal. Quantos % entre 85 e 95?",o:["34%","~68%","95%","50%"],c:1,e:"±1 DP ≈ 68%; 34% é só de um lado."},
+{p:"No boxplot, a caixa contém…",o:["Todos os dados","Os 50% centrais (Q1 a Q3)","Só os outliers","A média ± DP"],c:1,e:"Do primeiro ao terceiro quartil."},
+{p:"Para validar um aparelho portátil contra a ressonância magnética, o gráfico típico é…",o:["Pizza","Bland-Altman","Floresta","Barras"],c:1,e:"Mostra viés e limites de concordância."},
+{p:"No forest plot, um estudo cujo IC cruza o zero mostra…",o:["Efeito grande","Ausência de diferença estatística naquele estudo","Erro de digitação","Viés de publicação"],c:1,e:"A linha de nulidade está dentro do intervalo."},
+{p:"O diamante é calculado como…",o:["Média aritmética simples","Média ponderada pelo peso de cada estudo","Mediana","Moda"],c:1,e:"Estudos maiores/mais precisos pesam mais."},
+{p:"No contrarrelógio de 10 km, um SMD negativo indica…",o:["Piora","Melhora do grupo experimental (tempo menor)","Nada","Erro"],c:1,e:"Menos tempo = melhor desempenho."},
+{p:"O erro padrão diminui quando…",o:["A amostra aumenta","A amostra diminui","O DP aumenta","Nunca"],c:0,e:"EP = DP ÷ √n."}];
+</script>
+<script src="app.js"></script>
+</body></html>

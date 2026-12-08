@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 14 · Padrões alterados de movimento (parte 5)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.grid2{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:14px;align-items:center}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+#sc{transition:transform .5s}
+.cmp{width:100%;border-collapse:collapse;margin:10px 0}.cmp th,.cmp td{border:1px solid #ffe0cc;padding:8px;text-align:left;vertical-align:top}.cmp th{background:#fff3ea}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 14 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 14</div>
+<h1>Padrões alterados: a cintura escapular</h1>
+<p class="lead">Anatomia da escápula, posição de referência, os oito movimentos escapulares com seus músculos — e as discinesias: depressão, abdução (protração), adução, inclinação anterior, rotações e escápula alada.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Escápula vista de trás com suas partes">
+<g font-size="12" font-weight="700">
+<line x1="120" y1="20" x2="120" y2="260" stroke="#bfb2a8" stroke-width="8"/>
+<path d="M190 60 L330 45 L215 230 Z" fill="#ff6b1a" opacity=".25" stroke="#ff6b1a" stroke-width="3"/>
+<path d="M200 95 L345 70" stroke="#c62839" stroke-width="7" stroke-linecap="round"/>
+<circle cx="345" cy="70" r="9" fill="#c62839"/><circle cx="190" cy="60" r="7" fill="#2f5fd0"/><circle cx="215" cy="230" r="7" fill="#2f5fd0"/>
+<ellipse cx="335" cy="100" rx="10" ry="20" fill="#1a8a3a"/>
+<text x="140" y="50" fill="#2f5fd0">ângulo superior</text><text x="150" y="252" fill="#2f5fd0">ângulo inferior</text>
+<text x="360" y="64" fill="#c62839">acrômio</text><text x="230" y="108" fill="#c62839">espinha</text>
+<text x="352" y="110" fill="#1a8a3a">cavidade glenoidal</text>
+<text x="250" y="72" fill="currentColor" font-weight="400">fossa supraespinal</text><text x="232" y="150" fill="currentColor" font-weight="400">fossa infraespinal</text>
+<text x="128" y="150" fill="currentColor" font-weight="400">borda medial</text><text x="125" y="166" fill="currentColor" font-weight="400">~7–7,5 cm</text>
+<text x="60" y="20" fill="currentColor" font-weight="400">coluna</text></g>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#intro">Complexo do ombro</a><a href="#anat">Escápula</a><a href="#ref">Referência</a><a href="#mov">Movimentos</a><a href="#lab">Laboratório</a><a href="#alt">Alterações</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Todo movimento do braço começa pela <b>estabilização da escápula</b>. Referência: borda medial a ~7–7,5 cm da coluna, ângulo superior perto de T1–T2, clavícula subindo ~15° do esterno ao acrômio. Discinesias (depressão, abdução, adução, inclinação anterior, rotações, escápula alada) tiram a congruência da articulação do ombro e mudam onde a carga cai.</div>
+
+<h2 id="intro">O complexo do ombro</h2>
+<p>A cintura escapular liga os membros superiores ao tronco (articulações esternoclavicular, acromioclavicular e glenoumeral). Os movimentos da escápula são independentes dos do úmero, mas os músculos escapulares dão a base estável para os do ombro gerarem força.</p>
+
+<h2 id="anat">Anatomia da escápula</h2>
+<ul><li>Face anterior (costal): fossa subescapular (músculo subescapular).</li>
+<li>Face posterior: espinha separa as fossas supraespinal e infraespinal.</li>
+<li>Bordas: medial (romboides), lateral/axilar (redondo maior), superior (incisura da escápula, passagem do nervo supraescapular).</li>
+<li>Ângulos: superior (levantador da escápula), inferior (palpável; referência da dobra cutânea subescapular), lateral (cavidade glenoidal com lábio glenoidal).</li>
+<li>Acrômio (formato plano, curvo ou em gancho) e processo coracoide (inserções e estabilidade).</li></ul>
+
+<h2 id="ref">Posição de referência</h2>
+<div class="tri">
+<div class="box"><b class="t">De costas</b>Ângulo superior e acrômio na altura de T1–T2; bordas mediais paralelas a ~7–7,5 cm da linha dos processos espinhosos.</div>
+<div class="box"><b class="t">De perfil</b>Prumo pelo centro do acrômio. Braços a 180°: ângulo inferior chega perto da linha axilar média (serrátil anterior).</div>
+<div class="box"><b class="t">De frente</b>Clavículas subindo ~15° do esterno ao acrômio.</div></div>
+
+<h2 id="mov">Os movimentos escapulares (aula)</h2>
+<table class="cmp">
+<tr><th>Movimento</th><th>Amplitude</th><th>Músculos principais</th></tr>
+<tr><td>Elevação</td><td>10–12°</td><td>Trapézio superior, levantador da escápula</td></tr>
+<tr><td>Abaixamento (depressão)</td><td>5–10°</td><td>Trapézio inferior, peitoral menor</td></tr>
+<tr><td>Protração (abdução)</td><td>15–20°</td><td>Serrátil anterior</td></tr>
+<tr><td>Retração (adução)</td><td>15–20°</td><td>Trapézio médio, romboides</td></tr>
+<tr><td>Rotação superior</td><td>50–60°</td><td>Trapézio superior e inferior, serrátil anterior</td></tr>
+<tr><td>Rotação inferior</td><td>—</td><td>Romboides, peitoral menor, levantador da escápula</td></tr>
+<tr><td>Inclinação anterior</td><td>10–15°</td><td>Peitoral menor (extensão do ombro)</td></tr>
+<tr><td>Inclinação posterior</td><td>5–10°</td><td>Serrátil anterior, trapézio inferior (elevação do braço)</td></tr></table>
+
+<h2 id="lab">Laboratório: mova a escápula</h2>
+<div class="lab">
+<div class="pills" id="mv"></div>
+<div class="grid2"><svg viewBox="0 0 260 260"><line x1="60" y1="10" x2="60" y2="250" stroke="#bfb2a8" stroke-width="8"/><g fill="none" stroke="#ddd" stroke-dasharray="4 4"><path d="M110 60 L210 50 L125 200 Z"/></g><g id="sc"><path d="M110 60 L210 50 L125 200 Z" fill="#ff6b1a" opacity=".6" stroke="#ff6b1a" stroke-width="3"/><circle cx="125" cy="200" r="6" fill="#2f5fd0"/><line x1="118" y1="85" x2="215" y2="65" stroke="#c62839" stroke-width="5"/></g><text x="8" y="16" font-size="11" fill="currentColor">coluna</text></svg>
+<div id="mi"></div></div>
+</div>
+
+<h2 id="alt">Alterações (discinesias)</h2>
+<div class="duo">
+<div class="box"><b class="t" style="color:#2f5fd0">Depressão escapular</b>Ângulo superior abaixo de T1–T2; clavículas horizontais (ou invertidas nos casos graves). Tensos: grande dorsal, peitorais, trapézio inferior. Alongados/insuficientes: trapézio superior, romboides, levantador. Na aula: alongar peitorais, evitar puxar a escápula para baixo com carga, fortalecer trapézio médio/inferior.</div>
+<div class="box"><b class="t" style="color:#c62839">Abdução (protração de ombros)</b>Perfil: prumo atrás do acrômio, peitoral “escondido”; costas: bordas a mais de 7,5 cm. Encurtados: peitoral maior e menor, serrátil. Alongados: romboides, trapézio médio. Frequentemente com hipercifose; excesso de treino de peitoral e remadas sem retração são citados.</div>
+<div class="box"><b class="t" style="color:#1a8a3a">Adução (“postura militar”)</b>Escápulas perto da coluna, retificação torácica, trapézio parecendo “hipertrofiado” pela tensão. Limita a rotação superior ao elevar o braço. Tensos: trapézio (todas as porções), romboides. Alongados: peitoral maior, serrátil anterior.</div>
+<div class="box"><b class="t" style="color:#f0a030">Inclinação anterior</b>Ângulo inferior descola da caixa torácica (melhor visto de perfil). Encurtados: peitoral menor, coracobraquial, bíceps, deltoide anterior. Fracos: serrátil (fibras inferiores), trapézio inferior.</div>
+<div class="box"><b class="t" style="color:#7a4bd0">Rotação interna (medial/inferior)</b>Ângulo inferior mais perto da coluna que o superior. Encurtados: levantador, romboides, peitoral menor, grande dorsal. Fracos: trapézio superior e inferior, serrátil — pode vir com escápula alada.</div>
+<div class="box"><b class="t" style="color:#2f5fd0">Rotação externa (lateral/superior)</b>Ângulo superior mais perto da linha média; retração incompleta. Tensos: trapézio superior, deltoide posterior, redondos, infraespinal. Fracos: trapézio médio, romboides, levantador.</div></div>
+<div class="box"><b class="t" style="color:#c62839">Escápula alada — o “chefão final”</b>Toda a borda medial salta do tórax, mesmo parado. O <b>serrátil anterior</b> (que cola a escápula à caixa torácica) está insuficiente. Pode ser funcional (acúmulo de compensações) ou neurológica (lesão nervosa, cirurgias, tumores).</div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Serrátil cola, trapézio gira, romboide puxa.”</b> E <b>“7,5 cm e T2”</b> para a posição de referência.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>O nervo supraescapular é motor dos músculos supra e infraespinal e sensitivo do ombro — sua compressão <b>não</b> dá choque nas mãos. Escápula alada verdadeira (medial) costuma indicar lesão do <b>nervo torácico longo</b> e pede avaliação médica. Discinesia aparece também em pessoas sem dor; ela aumenta um pouco o risco de dor no ombro em atletas, mas não é sinônimo de lesão silenciosa. Na elevação, o trapézio (muito maior) deve ser o motor principal. Suspender supino e rosca na correção é estratégia do professor, não regra.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-13.html"><small>Anterior</small>Aula 13 — Padrões alterados (parte 4)</a><a href="aula-15.html"><small>Próxima</small>Aula 15 — Padrões alterados (parte 6)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var M=[['Neutra','',''],['Elevação','translate(0,-22)','Trapézio superior e levantador da escápula · ~10–12°'],['Abaixamento','translate(0,16)','Trapézio inferior e peitoral menor · ~5–10°'],['Protração','translate(30,0)','Serrátil anterior · afasta da coluna'],['Retração','translate(-22,0)','Trapézio médio e romboides · aproxima da coluna'],['Rotação superior','rotate(-30 150 60)','Trapézio superior/inferior e serrátil · ângulo inferior vai para fora e para cima'],['Rotação inferior','rotate(18 150 60)','Romboides, peitoral menor, levantador · ângulo inferior vai para dentro']];
+var b=document.getElementById('mv'),sc=document.getElementById('sc');
+M.forEach(function(m,i){var x=document.createElement('button');x.textContent=m[0];x.onclick=function(){s(i)};b.appendChild(x)});
+function s(i){b.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('on',i===j)});sc.setAttribute('transform',M[i][1]);document.getElementById('mi').innerHTML=i?'<h3 style="margin-top:0">'+M[i][0]+'</h3><p>'+M[i][2]+'</p><p style="opacity:.7">Contorno tracejado = posição neutra (vista de costas, escápula direita).</p>':'<h3 style="margin-top:0">Posição neutra</h3><p>Escolha um movimento para ver a escápula se mover.</p>'}
+s(0);
+})();
+window.FLASH=[
+["Base do movimento do braço","Estabilização da escápula."],
+["Referência de costas","Borda medial a ~7–7,5 cm; ângulo superior em T1–T2."],
+["Clavícula","Sobe ~15° do esterno ao acrômio."],
+["Protração","Serrátil anterior."],
+["Retração","Trapézio médio e romboides."],
+["Rotação superior","Trapézio superior/inferior + serrátil; 50–60°."],
+["Escápula alada","Serrátil anterior insuficiente; borda medial salta."],
+["Abdução escapular","Peitorais encurtados; romboides alongados; associa-se à hipercifose."],
+["Postura militar","Adução escapular; limita a rotação superior."]];
+window.QUIZ=[
+{p:"Qual músculo “cola” a escápula na caixa torácica?",o:["Trapézio superior","Serrátil anterior","Bíceps","Grande dorsal"],c:1,e:"Insuficiente na escápula alada."},
+{p:"Bordas mediais a mais de 7,5 cm da coluna sugerem…",o:["Adução","Abdução","Depressão","Normal"],c:1,e:"Escápulas afastadas."},
+{p:"Quanto a escápula roda para cima com o braço a 180°?",o:["5°","15°","50–60°","120°"],c:2,e:"Ritmo escapuloumeral."},
+{p:"Inclinação anterior é melhor vista…",o:["De frente","De perfil","De cima","Só em raio-X"],c:1,e:"O ângulo inferior descola."},
+{p:"Escápula alada medial verdadeira pode indicar lesão do nervo…",o:["Mediano","Torácico longo","Ciático","Femoral"],c:1,e:"Inerva o serrátil anterior."}];
+</script>
+<script src="app.js"></script>
+</body></html>

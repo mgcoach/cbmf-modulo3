@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 4 · Graus de evidência e tipos de revisões</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.pyr{display:grid;gap:6px;margin:12px auto;max-width:560px}
+.pyr button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px;color:#fff;cursor:pointer;margin:0 auto;display:block}
+.pyr button.on{outline:3px solid #222;outline-offset:2px}
+#pinfo{min-height:4.5em}
+.blind{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}
+.blind div{border:1.5px solid #e4e4e4;border-radius:12px;padding:10px;text-align:center;font-weight:600;font-size:.92em}
+.blind div.c{background:#222;color:#fff;border-color:#222}
+@media(max-width:560px){.blind{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.seg button{font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--or);background:#fff;color:inherit;cursor:pointer}
+.seg button.on{background:var(--or);color:#fff}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 4 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 4</div>
+<h1>Graus de evidência e tipos de revisões</h1>
+<p class="lead">A pirâmide de evidências, o que faz um ensaio clínico ser forte (randomização, controle, cegamento), como ler uma revisão sistemática e um gráfico de floresta, e a diferença entre revisão sistemática, de escopo, guarda-chuva, de opinião e narrativa.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 360" role="img" aria-label="Pirâmide de evidências da base para o topo: opinião de especialistas, relato de caso, caso-controle, coorte, ensaio clínico randomizado, revisão sistemática, metanálise">
+<g font-size="14" text-anchor="middle" fill="#fff" font-weight="700">
+<polygon points="260,20 300,70 220,70" fill="#c62839"/><text x="260" y="62" font-size="11">Metanálise</text>
+<polygon points="220,74 300,74 340,122 180,122" fill="#e0482c"/><text x="260" y="104" font-size="13">Revisão sistemática</text>
+<polygon points="180,126 340,126 380,174 140,174" fill="#ff6b1a"/><text x="260" y="156">Ensaio clínico randomizado</text>
+<polygon points="140,178 380,178 420,226 100,226" fill="#f0a030"/><text x="260" y="208">Coorte</text>
+<polygon points="100,230 420,230 460,278 60,278" fill="#7aa0e0"/><text x="260" y="260">Caso-controle</text>
+<polygon points="60,282 460,282 500,330 20,330" fill="#2f5fd0"/><text x="260" y="304">Relato de caso · opinião de especialistas</text><text x="260" y="322" font-size="11">sites, redes sociais</text>
+</g>
+<text x="505" y="30" font-size="12" text-anchor="end" fill="currentColor">mais robusto ↑</text></svg>
+<figcaption>Quanto mais alto, mais confiável para decidir — mas o topo também tem limitações.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#evidencia">Evidência científica</a><a href="#piramide">Pirâmide</a><a href="#artigos">Tipos de artigo</a><a href="#ensaio">Ensaio clínico</a><a href="#cegamento">Cegamento</a><a href="#covariavel">Covariável</a><a href="#rs">Revisão sistemática</a><a href="#meta">Metanálise e floresta</a><a href="#outras">Outras revisões</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Evidência científica = o conjunto de conhecimento sobre um tema que permite agir com <b>segurança, assertividade e ética</b>. Na pirâmide, para perguntas de <b>efeito de intervenção</b> (treino, suplemento), o topo é <b>revisão sistemática com metanálise</b> → revisão sistemática → <b>ensaio clínico randomizado</b>. Um ensaio é tão bom quanto sua <b>randomização, grupo de comparação e cegamento</b>. Revisões narrativas e de opinião não seguem método sistemático e têm mais viés.</div>
+
+<h2 id="evidencia">O que é evidência científica</h2>
+<p>É o nível de conhecimento científico sobre um assunto que permite lidar com situações e fenômenos de forma <b>segura, assertiva e ética</b> — saber o que de fato funciona e o que dá para prescrever aos alunos. É isso que sustenta a prática baseada em evidências.</p>
+
+<h2 id="piramide">A pirâmide de evidências</h2>
+<p>Toque num nível para ver o que ele é.</p>
+<div class="pyr" id="pyr"></div>
+<div class="box" id="pinfo"></div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, a coorte aparece como “retrospectiva”. O mais comum é a coorte <b>prospectiva</b> (separa expostos e não expostos e acompanha para a frente), como vimos na aula 3; coortes retrospectivas existem, usando registros. E lembre: estar no topo não é garantia — uma metanálise que junta estudos ruins ou muito diferentes herda esses problemas.</div>
+
+<h2 id="artigos">Tipos de artigo científico</h2>
+<div class="scroll"><table><tr><th>Categoria</th><th>O que é</th><th>Exemplos</th></tr>
+<tr><td><b>Conceituais</b></td><td>Teoria e opinião</td><td>Ensaios teóricos, editoriais, artigos de opinião</td></tr>
+<tr><td><b>Empíricos</b> (primários, originais)</td><td>Coletam dados</td><td>Artigos originais, quantitativos e qualitativos</td></tr>
+<tr><td><b>De revisão</b></td><td>Reúnem informação já publicada</td><td>Sistemática (com/sem metanálise), escopo, guarda-chuva, opinião, narrativa</td></tr></table></div>
+<p>Teses, dissertações e TCCs costumam virar artigos. Nem sempre o artigo diz claramente que tipo de estudo é — você precisa reconhecer pelo desenho.</p>
+
+<h2 id="ensaio">Ensaio clínico: o que dá força a ele</h2>
+<p>Ensaios clínicos são experimentais e sempre <b>prospectivos</b>. Podem ter ou não: randomização, grupo de comparação e cegamento. O pior cenário é sem randomização, sem controle e sem cegamento.</p>
+<h3>Randomização</h3>
+<ul><li>Sorteia participantes entre grupos (ou a <b>ordem dos testes</b>), tirando a escolha das mãos do pesquisador.</li>
+<li>Os grupos ficam <b>comparáveis</b>: pequenas diferenças existem, mas não sistemáticas.</li>
+<li>Evita que o pesquisador, sabendo a hipótese, influencie sem querer (ex.: incentivar mais quem tomou cafeína).</li></ul>
+<h3>Grupo de comparação (controle)</h3>
+<div class="seg" id="segc"></div>
+<div class="box ex" id="ctl"></div>
+<div class="box mem"><b class="t">Gatilho de memória</b>“Controlado” não significa controlar a vida do voluntário. O controle vem de <b>critérios de inclusão e exclusão</b> (amostra homogênea) + <b>grupo de comparação</b>. A comparação principal é <b>entre os grupos</b>, não só pré × pós.</div>
+
+<h2 id="cegamento">Cegamento</h2>
+<p>Esconder quem recebe o quê para tirar o viés de quem participa, aplica, mede e analisa. Escolha o nível:</p>
+<div class="seg" id="segb"></div>
+<div class="blind" id="blind"></div>
+<p id="btxt"></p>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula, “sem cegamento” aparece junto de “estudo de grupo único”. São coisas diferentes: um estudo pode ter dois grupos e não ser cego (ex.: treino de força × corrida — o participante sempre sabe o que faz). Em treinamento, cegar o participante muitas vezes é impossível; cegar <b>avaliador e estatístico</b> ainda é possível e valioso.</div>
+
+<h2 id="covariavel">Controle estatístico: covariáveis</h2>
+<p>Quando não dá para controlar no desenho, o modelo estatístico pode <b>ajustar por covariáveis</b> para uma comparação mais justa.</p>
+<ul><li>Estudo observacional: frutas e verduras × risco de infarto → ajustar pela <b>renda</b> (quem não come pode não ter acesso).</li>
+<li>Exercício ao ar livre em dias com 25 °C e 15 °C → ajustar pela <b>temperatura</b>.</li></ul>
+
+<h2 id="rs">Revisão sistemática</h2>
+<p>Revisão <b>planejada para responder uma pergunta específica</b>, com métodos <b>explícitos e sistemáticos</b> para identificar, selecionar e avaliar criticamente estudos. O que ela precisa reportar:</p>
+<ol><li><b>Registro prévio</b> e protocolo, antes de começar as buscas.</li>
+<li>Critérios de <b>inclusão e exclusão</b>.</li>
+<li><b>Bases de dados</b> (ex.: PubMed/Medline, Scopus) e todos os <b>descritores e operadores booleanos</b> (seção longa!).</li>
+<li>Processo de seleção: por quantos autores, título → resumo → texto completo → referências dos incluídos.</li>
+<li>População (corredores recreacionais, elite, powerlifters…) e intervenção (duração, frequência, %1RM, séries, repetições).</li>
+<li><b>Risco de viés</b> de cada estudo, por escalas (randomização, dados faltantes, medidas adequadas, influência do pesquisador).</li>
+<li>Resultados com medidas de efeito (diferença média, risco) e uma <b>tabela-síntese</b> (estudo, amostra, idade, nível, protocolo, desfechos, achados).</li>
+<li>Discussão: interpretação, limitações da evidência e da revisão, implicações para prática e pesquisa.</li></ol>
+<figure class="fig"><svg viewBox="0 0 520 210" role="img" aria-label="Fluxo de seleção: identificação, triagem por título e resumo, elegibilidade por texto completo, incluídos">
+<g font-size="13" text-anchor="middle" fill="currentColor">
+<rect x="10" y="60" width="110" height="70" rx="12" fill="#2f5fd0" opacity=".15" stroke="#2f5fd0"/><text x="65" y="90" font-weight="700">Identificação</text><text x="65" y="110" font-size="11">bases + descritores</text>
+<rect x="140" y="60" width="110" height="70" rx="12" fill="#7a3cf0" opacity=".14" stroke="#7a3cf0"/><text x="195" y="90" font-weight="700">Triagem</text><text x="195" y="110" font-size="11">título e resumo</text>
+<rect x="270" y="60" width="110" height="70" rx="12" fill="#ff6b1a" opacity=".16" stroke="#ff6b1a"/><text x="325" y="90" font-weight="700">Elegibilidade</text><text x="325" y="110" font-size="11">texto completo</text>
+<rect x="400" y="60" width="110" height="70" rx="12" fill="#c62839" opacity=".14" stroke="#c62839"/><text x="455" y="90" font-weight="700">Incluídos</text><text x="455" y="110" font-size="11">síntese</text>
+<path d="M122 95h16M252 95h16M382 95h16" stroke="currentColor" stroke-width="3"/>
+<text x="260" y="170" font-size="12">Em cada etapa: quantos saíram e <b>por quê</b> — tudo reportado.</text></g></svg></figure>
+
+<h2 id="meta">Metanálise e o gráfico de floresta</h2>
+<p>A metanálise usa estatística para <b>combinar</b> os resultados dos estudos numa estimativa global, aumentando o poder e a precisão, e mede a <b>heterogeneidade</b> (os estudos concordam ou variam muito?). Avalia direção e tamanho do efeito, homogeneidade e força da evidência.</p>
+<figure class="fig"><svg viewBox="0 0 520 280" role="img" aria-label="Gráfico de floresta: cada estudo com seu intervalo de confiança, peso pelo tamanho do quadrado, e o diamante do efeito combinado à esquerda da linha de nenhum efeito">
+<g font-size="12" fill="currentColor">
+<line x1="320" y1="20" x2="320" y2="240" stroke="currentColor" stroke-dasharray="4 4" opacity=".6"/>
+<text x="320" y="258" text-anchor="middle">sem efeito</text>
+<text x="200" y="274" text-anchor="middle" fill="#ff6b1a" font-weight="700">← favorece intervenção</text><text x="440" y="274" text-anchor="middle">favorece controle →</text>
+<text x="10" y="44">Estudo 1</text><line x1="190" y1="40" x2="300" y2="40" stroke="currentColor" stroke-width="2"/><rect x="238" y="34" width="12" height="12" fill="#2f5fd0"/>
+<text x="10" y="80">Estudo 2</text><line x1="210" y1="76" x2="350" y2="76" stroke="currentColor" stroke-width="2"/><rect x="272" y="68" width="18" height="18" fill="#2f5fd0"/>
+<text x="10" y="116">Estudo 3</text><line x1="150" y1="112" x2="260" y2="112" stroke="currentColor" stroke-width="2"/><rect x="198" y="106" width="10" height="10" fill="#2f5fd0"/>
+<text x="10" y="152">Estudo 4</text><line x1="330" y1="148" x2="420" y2="148" stroke="currentColor" stroke-width="2"/><rect x="368" y="143" width="10" height="10" fill="#c62839"/>
+<text x="10" y="188">Estudo 5</text><line x1="220" y1="184" x2="300" y2="184" stroke="currentColor" stroke-width="2"/><rect x="250" y="175" width="20" height="20" fill="#2f5fd0"/>
+<text x="10" y="226" font-weight="700">Combinado</text><polygon points="235,222 262,212 289,222 262,232" fill="#ff6b1a"/>
+<text x="440" y="60" font-size="11">quadrado = peso</text><text x="440" y="76" font-size="11">linha = IC 95%</text></g></svg>
+<figcaption>Leia assim: cada linha é um estudo; quadrado maior = estudo com mais peso; se o <b>diamante</b> não toca a linha de “sem efeito”, o efeito combinado é estatisticamente diferente de zero. O estudo 4 (vermelho) destoa dos demais.</figcaption></figure>
+
+<h2 id="outras">Outros tipos de revisão</h2>
+<div class="scroll"><table><tr><th>Revisão</th><th>O que faz</th><th>Rigor</th></tr>
+<tr><td><b>Guarda-chuva</b> (<i>umbrella</i>)</td><td>Revisão de revisões sistemáticas/metanálises sobre o mesmo tema</td><td>Alto</td></tr>
+<tr><td><b>Sistemática com metanálise</b></td><td>Busca sistemática + combinação estatística</td><td>Alto</td></tr>
+<tr><td><b>Sistemática</b></td><td>Busca e avaliação sistemáticas, síntese sem combinar números</td><td>Alto</td></tr>
+<tr><td><b>De escopo</b></td><td>Mapeia a literatura de um tema; aceita literatura cinzenta; <b>não</b> exige risco de viés</td><td>Médio</td></tr>
+<tr><td><b>De opinião</b></td><td>Discute um tema a partir de opiniões existentes, sem critérios sistemáticos</td><td>Baixo</td></tr>
+<tr><td><b>Narrativa</b></td><td>Autor escolhe as fontes; não esgota a literatura; sujeita à subjetividade</td><td>Baixo (mais viés de seleção)</td></tr></table></div>
+<p>Da narrativa para a sistemática com metanálise: mais lenta e burocrática, métodos mais explícitos e detalhados, <b>menor risco de viés</b>. Revisões também mostram as <b>lacunas</b> da literatura — ótimo ponto de partida para quem quer pesquisar.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b>Quer saber se um treino ou suplemento <b>funciona</b>? Procure primeiro: <b>metanálise → revisão sistemática → ensaio randomizado</b>. E leia os métodos: estudos muito diferentes juntos são uma limitação.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-03.html"><small>Anterior</small>Aula 3 — Tipos de estudos II</a><a href="aula-05.html"><small>Próxima</small>Aula 5 — Tipos de variáveis</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda). Um trecho da explicação sobre efeito e qualidade metodológica da revisão sistemática ficou ilegível na transcrição.</p>
+</main>
+<script>
+(function(){
+var P=[["Metanálise","#c62839",30,"Revisão sistemática que combina estatisticamente os resultados numa estimativa global; mede heterogeneidade. Topo para perguntas de efeito."],
+["Revisão sistemática","#e0482c",44,"Pergunta específica, protocolo registrado, busca e seleção explícitas, risco de viés de cada estudo."],
+["Ensaio clínico randomizado","#ff6b1a",60,"Experimental e prospectivo, com sorteio e grupo de comparação; melhor ainda se cego."],
+["Coorte","#f0a030",74,"Expostos × não expostos acompanhados no tempo para ver quem desenvolve o desfecho."],
+["Caso-controle","#7aa0e0",86,"Parte de quem tem o desfecho × quem não tem e olha exposições passadas; viés de memória."],
+["Relato de caso / opinião","#2f5fd0",100,"Um caso detalhado, ou opinião de especialista, sites e redes sociais: menor peso, útil para gerar hipóteses."]];
+var w=document.getElementById('pyr'),info=document.getElementById('pinfo');
+P.forEach(function(p){var b=document.createElement('button');b.textContent=p[0];b.style.background=p[1];b.style.width=p[2]+'%';b.onclick=function(){[].forEach.call(w.children,function(x){x.classList.remove('on')});b.classList.add('on');info.innerHTML='<b>'+p[0]+'</b>: '+p[3]};w.appendChild(b)});w.children[2].click();
+var C=[["Placebo","Creatina × placebo (cápsulas iguais) em corredores; compara a força entre os grupos depois da intervenção."],["Outra intervenção","Corrida × corrida + força, sorteados; compara o tempo nos 10 km contrarrelógio. Muito comum na área do treino."],["Sem tratamento","Um grupo treina, o outro não faz nada."],["Sem controle","Grupo único pré-pós: o menor rigor entre os ensaios."]];
+var sc=document.getElementById('segc'),ctl=document.getElementById('ctl');
+C.forEach(function(c){var b=document.createElement('button');b.textContent=c[0];b.onclick=function(){[].forEach.call(sc.children,function(x){x.classList.remove('on')});b.classList.add('on');ctl.innerHTML='<b class="t">'+c[0]+'</b>'+c[1]};sc.appendChild(b)});sc.children[0].click();
+var R=['Participante','Pesquisador','Avaliador','Estatístico'];
+var B=[["Quádruplo-cego",[1,1,1,1],"Ninguém sabe quem recebeu o quê: participante, pesquisador, quem mede e quem analisa."],["Triplo-cego",[1,1,1,0],"Participante, pesquisador e avaliador cegos; quem analisa sabe."],["Duplo-cego",[1,1,0,0],"Em geral participante e pesquisador não sabem."],["Simples-cego",[1,0,0,0],"Só uma parte não sabe (pode ser o participante ou o pesquisador)."],["Aberto",[0,0,0,0],"Todos sabem: maior risco de viés."]];
+var sb=document.getElementById('segb'),bl=document.getElementById('blind'),bt=document.getElementById('btxt');
+B.forEach(function(x){var b=document.createElement('button');b.textContent=x[0];b.onclick=function(){[].forEach.call(sb.children,function(y){y.classList.remove('on')});b.classList.add('on');bl.innerHTML=R.map(function(r,i){return '<div class="'+(x[1][i]?'c':'')+'">'+(x[1][i]?'🙈 ':'👁 ')+r+'</div>'}).join('');bt.innerHTML=x[2]};sb.appendChild(b)});sb.children[0].click();
+})();
+window.FLASH=[
+["Evidência científica","Conhecimento que permite agir de forma segura, assertiva e ética."],
+["Topo da pirâmide (intervenções)","Revisão sistemática com metanálise."],
+["Randomização","Sorteio de participantes ou da ordem dos testes; grupos comparáveis e sem escolha do pesquisador."],
+["Grupo de comparação","Placebo, outra intervenção ou nenhum tratamento."],
+["Quádruplo-cego","Participante, pesquisador, avaliador e estatístico não sabem."],
+["Covariável","Variável ajustada no modelo estatístico (renda, temperatura)."],
+["Revisão sistemática","Pergunta específica + protocolo registrado + busca e seleção explícitas + risco de viés."],
+["Metanálise","Combina estatisticamente os estudos numa estimativa global."],
+["Heterogeneidade","O quanto os resultados dos estudos variam entre si."],
+["Diamante do forest plot","Efeito combinado; se não toca a linha de nulidade, é significativo."],
+["Revisão de escopo","Mapeia a literatura; não exige risco de viés."],
+["Revisão narrativa","Fontes escolhidas pelo autor; mais viés de seleção."],
+["Guarda-chuva","Revisão de revisões sistemáticas."]];
+window.QUIZ=[
+{p:"Para saber se um suplemento aumenta a força, a melhor evidência é…",o:["Relato de caso de um atleta","Revisão sistemática com metanálise de ensaios randomizados","Opinião de um influenciador","Estudo transversal"],c:1,e:"Topo da pirâmide para perguntas de efeito."},
+{p:"Principal função da randomização:",o:["Aumentar a amostra","Deixar os grupos comparáveis e tirar a escolha do pesquisador","Cegar o estatístico","Medir a heterogeneidade"],c:1,e:"O acaso decide quem vai para cada grupo."},
+{p:"Corrida × corrida + força, sorteados, é um ensaio controlado por…",o:["Placebo","Outra intervenção","Nenhum tratamento","Covariável"],c:1,e:"A comparação é com outro treino."},
+{p:"No forest plot, o tamanho do quadrado indica…",o:["O efeito","O peso do estudo","O ano de publicação","O risco de viés"],c:1,e:"Estudos maiores e mais precisos pesam mais."},
+{p:"O que a revisão de escopo NÃO exige?",o:["Pergunta","Busca na literatura","Avaliação de risco de viés","Relato dos achados"],c:2,e:"Ela mapeia; não avalia qualidade obrigatoriamente."},
+{p:"Ajustar pela renda ao estudar frutas e infarto é…",o:["Cegamento","Controle estatístico por covariável","Randomização","Washout"],c:1,e:"O modelo estatístico corrige o fator de confusão."},
+{p:"Uma revisão sistemática deve ser registrada…",o:["Depois de publicada","Antes de começar as buscas","Só se tiver metanálise","Nunca"],c:1,e:"Protocolo prévio reduz decisões tomadas a partir dos resultados."}];
+</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 2 · Propriedades do músculo cardíaco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 2 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Cardiovascular · Aula 2</div>
+<h1>Propriedades do músculo cardíaco</h1>
+<p class="lead">Por que o coração não funciona como bíceps nem como intestino: automatismo, condutibilidade, excitabilidade e contratilidade — e como isso aparece no ECG e no treino.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 420" role="img" aria-label="Sistema excitocondutor: nó sinusal, nó atrioventricular, feixe de His e fibras de Purkinje">
+<path d="M150 120 C 150 95, 370 90, 390 120 C 430 190, 370 320, 270 380 C 200 335, 130 230, 150 120 Z" fill="#c62839" opacity=".16" stroke="#c62839" stroke-width="2"/>
+<line x1="270" y1="120" x2="268" y2="378" stroke="#c62839" stroke-width="2" opacity=".35"/>
+<text x="180" y="160" font-size="14" fill="currentColor" opacity=".7">Átrio D</text><text x="315" y="160" font-size="14" fill="currentColor" opacity=".7">Átrio E</text>
+<text x="175" y="275" font-size="14" fill="currentColor" opacity=".7">Ventrículo D</text><text x="295" y="275" font-size="14" fill="currentColor" opacity=".7">Ventrículo E</text>
+<!-- vias -->
+<path d="M190 128 C 220 150, 245 180, 262 205" fill="none" stroke="#ff6b1a" stroke-width="4" stroke-dasharray="3 6" stroke-linecap="round"/>
+<path d="M190 128 C 250 120, 310 130, 345 150" fill="none" stroke="#ff6b1a" stroke-width="4" stroke-dasharray="3 6" stroke-linecap="round"/>
+<path d="M262 208 L 268 245" stroke="#7a3cf0" stroke-width="7" stroke-linecap="round"/>
+<path d="M268 245 C 240 290, 225 330, 262 368 C 220 330, 190 260, 180 200" fill="none" stroke="#7a3cf0" stroke-width="4"/>
+<path d="M268 245 C 296 290, 310 330, 276 368 C 330 330, 370 250, 372 190" fill="none" stroke="#7a3cf0" stroke-width="4"/>
+<circle cx="188" cy="126" r="11" fill="#ff6b1a"/><circle cx="262" cy="206" r="9" fill="#2f5fd0"/>
+<text x="20" y="96" font-size="15" font-weight="700" fill="#ff6b1a">Nó sinusal (SA)</text>
+<text x="20" y="114" font-size="13" fill="currentColor">marca-passo · 60–100/min</text>
+<line x1="120" y1="118" x2="178" y2="124" stroke="currentColor" opacity=".4"/>
+<text x="318" y="210" font-size="15" font-weight="700" fill="#2f5fd0">Nó AV</text>
+<text x="318" y="228" font-size="13" fill="currentColor">atrasa · reserva 40–60/min</text>
+<line x1="314" y1="212" x2="273" y2="207" stroke="currentColor" opacity=".4"/>
+<text x="20" y="250" font-size="15" font-weight="700" fill="#7a3cf0">Feixe de His</text>
+<line x1="112" y1="246" x2="262" y2="240" stroke="currentColor" opacity=".35"/>
+<text x="318" y="390" font-size="15" font-weight="700" fill="#7a3cf0">Fibras de Purkinje</text>
+<text x="318" y="408" font-size="13" fill="currentColor">do ápice para a base</text>
+</svg>
+<figcaption>O caminho do impulso: SA → átrios → nó AV (pausa) → feixe de His (ramos D e E pelo septo) → Purkinje (ápice → base). Tudo em ~0,2 s.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#diferente">Por que é diferente</a><a href="#auto">Automatismo</a><a href="#cond">Condutibilidade</a><a href="#exc">Excitabilidade</a><a href="#contr">Contratilidade</a><a href="#pa">Potenciais de ação</a><a href="#ecg">ECG</a><a href="#treino">No treino</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O miocárdio tem <b>4 propriedades</b>: gera o próprio impulso (<b>automatismo</b>), conduz esse impulso de forma organizada (<b>condutibilidade</b>), responde a estímulos (<b>excitabilidade</b>) e contrai como uma peça só (<b>contratilidade</b> em <b>sincício funcional</b>). Quem gera o ritmo é o <b>nó sinusal</b>; quem segura o impulso para o átrio esvaziar é o <b>nó AV</b>. A soma desses eventos elétricos é o <b>ECG</b>.</div>
+
+<h2 id="diferente">Por que o coração é um músculo diferente</h2>
+<p>Estrutura e função andam juntas. Compare:</p>
+<div class="scroll"><table><tr><th>Músculo</th><th>Como contrai</th><th>Quem manda o impulso</th></tr>
+<tr><td>Liso (ex.: intestino)</td><td>Lento, cada região no seu tempo, para empurrar o bolo alimentar</td><td>Sistema nervoso autônomo (plexo mioentérico)</td></tr>
+<tr><td>Estriado esquelético</td><td>Recruta mais ou menos unidades motoras conforme a força</td><td>Motoneurônio (acetilcolina)</td></tr>
+<tr><td><b>Cardíaco</b></td><td>Tudo junto, sempre — para ejetar um volume de sangue</td><td><b>Ele mesmo</b> (sistema excitocondutor)</td></tr></table></div>
+<div class="box ex"><b class="t">Raciocínio do professor</b>Se cada pedacinho do coração contraísse no seu tempo, como no músculo liso, ele não ejetaria sangue. Se a força variasse muito a cada batida, como no esquelético, o fluxo seria instável. A evolução “resolveu” com propriedades exclusivas.</div>
+<p>Referências da aula: Moore (<i>Anatomia Orientada para a Clínica</i>) e McArdle, Katch &amp; Katch (<i>Fisiologia do Exercício</i>).</p>
+
+<h2 id="auto">1. Automatismo</h2>
+<p>O coração <b>gera seu próprio impulso elétrico</b>. Algumas fibras do miocárdio se especializaram e formaram o <b>sistema excitocondutor</b>:</p>
+<div class="scroll"><table><tr><th>Estrutura</th><th>Onde</th><th>Função</th></tr>
+<tr><td><b>Nó sinusal</b> (sinoatrial, SA)</td><td>Parede superior do átrio direito, perto da veia cava superior</td><td><b>Marca-passo</b>: 60 a 100 impulsos/min no repouso; cada disparo = um batimento</td></tr>
+<tr><td>Fibras de condução atrial</td><td>Átrios</td><td>Levam o impulso para despolarizar AD e AE</td></tr>
+<tr><td><b>Nó atrioventricular</b> (AV)</td><td>Entre átrio e ventrículo direitos</td><td>1) <b>Atrasa</b> o impulso para o átrio contrair antes do ventrículo. 2) <b>Reserva</b>: gera 40 a 60/min se o SA falhar</td></tr>
+<tr><td><b>Feixe de His</b> (fascículo AV)</td><td>Septo</td><td>Divide o impulso em ramos direito e esquerdo — os dois lados despolarizam juntos</td></tr>
+<tr><td><b>Fibras de Purkinje</b> (ramos subendocárdicos)</td><td>Paredes ventriculares</td><td>Levam o impulso do <b>ápice para a base</b></td></tr></table></div>
+<div class="box mem"><b class="t">Gatilho de memória</b>“<b>S</b>inusal <b>S</b>oa o ritmo, <b>AV</b> <b>A</b>guarda, <b>His</b> divide, <b>Purkinje</b> espalha de baixo para cima” — como espremer um tubo de pasta de dente do fundo para a saída.</div>
+<h3>Simpático, parassimpático e remédios</h3>
+<ul>
+<li><b>Simpático</b> (noradrenalina no nó SA) → dispara mais → <b>taquicardia</b> (&gt;100 bpm).</li>
+<li><b>Parassimpático</b> (vagal) → dispara menos → <b>bradicardia</b>, bem evidente depois de treino aeróbio.</li>
+<li><b>Betabloqueador</b> impede a ação da noradrenalina no nó SA: o aluno que usa <b>quase não eleva a frequência cardíaca</b> — a FC deixa de ser um bom marcador de intensidade para ele.</li>
+<li><b>Transplantado</b>: os nervos simpáticos e parassimpáticos do coração são cortados e não se religam. A FC muda por fatores intrínsecos e hormonais (mais devagar), não pelo comando nervoso direto.</li>
+</ul>
+<div class="box prof"><b class="t">O professor destacou</b>Aluno com <b>marca-passo</b>: cuidado na prescrição — nada de barra ou carga batendo na região do aparelho. <i>Detalhe técnico:</i> o marca-passo artificial é implantado sob a pele (em geral abaixo da clavícula) com fios até o coração; ele assume o ritmo quando o SA e/ou a condução AV falham.</div>
+
+<h2 id="cond">2. Condutibilidade</h2>
+<p>Capacidade de <b>distribuir o impulso de forma organizada</b>. Do disparo no SA até a base dos ventrículos passam menos de ~0,2 s. Se a condução falha, uma parte do coração contrai fora do ritmo: <b>arritmia</b>. Raramente surge “do nada” — costuma vir depois de doença cardíaca, uso abusivo de drogas ou choque elétrico.</p>
+
+<h2 id="exc">3. Excitabilidade</h2>
+<p>O miocárdio <b>responde a estímulos</b>: sistema nervoso, saturação de O₂, cortisol, adrenalina, temperatura… É o que deixa o coração se ajustar a cada momento.</p>
+<div class="box ex"><b class="t">Teste em você</b>Sentado, levante rápido e olhe o relógio: a FC sobe 5–10 bpm. Deite e ela cai. Agora imagine um treino de peito — supino, crucifixo, máquina — mudando de posição o tempo todo, com o músculo pedindo oxigênio e removendo metabólitos.</div>
+
+<h2 id="contr">4. Contratilidade e sincício funcional</h2>
+<p>As células dos átrios contraem <b>juntas</b>, e as dos ventrículos também — como se o tecido fosse <b>uma célula só</b>. Isso é o <b>sincício funcional</b>, graças aos discos intercalares da aula 1. Não existe no esquelético: se existisse, toda contração recrutaria 100% das fibras e você estaria sempre na força máxima.</p>
+
+<h2 id="pa">Os dois potenciais de ação</h2>
+<figure class="fig wide">
+<svg viewBox="0 0 760 300" role="img" aria-label="Potencial de ação do nó sinusal comparado ao da fibra contrátil ventricular">
+<g font-size="13" fill="currentColor">
+<text x="20" y="22" font-weight="700" font-size="15">Nó sinusal</text>
+<line x1="40" y1="230" x2="360" y2="230" stroke="currentColor" opacity=".25"/>
+<line x1="40" y1="150" x2="360" y2="150" stroke="currentColor" opacity=".15" stroke-dasharray="4 4"/><text x="300" y="145" opacity=".7">−40 mV (limiar)</text>
+<path d="M45 215 L120 152 C 128 70, 150 60, 165 90 L 195 210 L 270 152 C 278 70, 300 60, 315 90 L 345 210" fill="none" stroke="#ff6b1a" stroke-width="3.5"/>
+<text x="62" y="250" fill="#ff6b1a">fase 4: sobe sozinha</text><text x="128" y="55" fill="#ff6b1a">fase 0</text><text x="178" y="140" fill="#ff6b1a">fase 3</text>
+<text x="420" y="22" font-weight="700" font-size="15">Fibra ventricular</text>
+<line x1="420" y1="265" x2="740" y2="265" stroke="currentColor" opacity=".25"/><text x="660" y="282" opacity=".7">−90 mV</text>
+<line x1="420" y1="105" x2="740" y2="105" stroke="currentColor" opacity=".15" stroke-dasharray="4 4"/><text x="690" y="100" opacity=".7">0 mV</text>
+<path d="M425 265 L470 265 L475 75 L492 100 L590 110 C 620 125, 640 250, 660 262 L 740 265" fill="none" stroke="#c62839" stroke-width="3.5"/>
+<text x="425" y="255" fill="#c62839">4 repouso</text><text x="478" y="70" fill="#c62839">0</text><text x="496" y="90" fill="#c62839">1</text><text x="520" y="132" fill="#c62839">2 platô</text><text x="640" y="200" fill="#c62839">3</text>
+</g></svg>
+<figcaption>À esquerda não existe repouso: a fase 4 sobe sozinha até o limiar — isso é o automatismo. À direita, o platô (fase 2) segura a contração.</figcaption></figure>
+<h3>Nó sinusal</h3>
+<ul><li><b>Fase 4 — despolarização lenta</b>: canais que deixam o sódio entrar o tempo todo (corrente “funny”). Não há repouso estável.</li>
+<li><b>Fase 0 — despolarização</b>: ao chegar perto de −40 mV abrem canais de cálcio (o professor cita sódio e cálcio; nas células nodais o cálcio é o protagonista).</li>
+<li><b>Fase 3 — repolarização</b>: saída de potássio.</li>
+<li>Simpático deixa a fase 4 mais íngreme (mais batimentos no mesmo tempo); parassimpático deixa mais lenta.</li></ul>
+<h3>Fibra contrátil (miocárdio)</h3>
+<table><tr><th>Fase</th><th>Nome</th><th>O que acontece</th></tr>
+<tr><td>4</td><td>Repouso</td><td>Estável em <b>−90 mV</b>, bomba de sódio-potássio mantendo o equilíbrio</td></tr>
+<tr><td>0</td><td>Despolarização rápida</td><td>Abrem canais de <b>sódio</b> rápidos: vai a cerca de +20 mV</td></tr>
+<tr><td>1</td><td>Repolarização rápida</td><td>Sódio fecha, potássio começa a sair</td></tr>
+<tr><td>2</td><td><b>Platô</b></td><td><b>Cálcio entra</b> enquanto potássio sai: voltagem estável perto de 0 mV. Esse cálcio alimenta a ligação actina-miosina</td></tr>
+<tr><td>3</td><td>Repolarização lenta</td><td>Cálcio fecha, potássio sai; bomba Na⁺/K⁺ finaliza</td></tr></table>
+<div class="box mem"><b class="t">Gatilho de memória</b>Platô = <b>“troca justa”</b>: entra uma carga positiva (Ca²⁺), sai uma positiva (K⁺), a voltagem fica parada — e o cálcio que entrou vira força.</div>
+
+<h2 id="ecg">O eletrocardiograma (ECG)</h2>
+<figure class="fig wide">
+<svg viewBox="0 0 760 210" role="img" aria-label="Traçado de ECG com ondas P, Q, R, S, T e U">
+<defs><pattern id="g2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ff6b1a" stroke-opacity=".18"/></pattern></defs>
+<rect width="760" height="210" fill="url(#g2)"/>
+<path d="M10 140 H100 C 115 140, 120 115, 135 115 C 150 115, 155 140, 170 140 H200 L210 152 L230 30 L248 168 L262 140 H320 C 345 140, 350 95, 385 95 C 420 95, 425 140, 450 140 H475 C 485 140, 490 128, 500 128 C 510 128, 515 140, 525 140 H750" fill="none" stroke="#c62839" stroke-width="3"/>
+<g font-size="17" font-weight="700" fill="currentColor"><text x="127" y="105">P</text><text x="198" y="175">Q</text><text x="226" y="22">R</text><text x="244" y="190">S</text><text x="378" y="85">T</text><text x="494" y="118">U</text></g>
+</svg><figcaption>Derivação D2 (DII): P = átrios; QRS = ventrículos despolarizando (a repolarização atrial fica escondida aqui); T e U = ventrículos repolarizando.</figcaption></figure>
+<ul><li><b>P</b>: impulso passando pelos átrios.</li>
+<li><b>Q, R, S</b>: impulso saindo do nó AV, descendo pelo septo e chegando à base — no fim do QRS, o ventrículo contrai.</li>
+<li><b>T e U</b>: repolarização ventricular.</li>
+<li>Por que Q e S são negativas? A onda é positiva quando o impulso <b>se aproxima</b> do eletrodo e negativa quando <b>se afasta</b> (ECG usa de 3 a 12 derivações).</li>
+<li>É um dos principais exames para diagnóstico de <b>infarto</b>. O objetivo aqui não é laudar, e sim reconhecer as ondas.</li></ul>
+
+<h2 id="treino">E no treino?</h2>
+<p>Tudo isto mexe na FC durante a musculação: <b>repetições, carga, número de séries, intervalo</b>, e substâncias como <b>cafeína, termogênicos e esteroides</b>.</p>
+<div class="scroll"><table><tr><th></th><th>Hipertrofia concêntrica</th><th>Hipertrofia excêntrica</th></tr>
+<tr><td>Parede</td><td>Engrossa</td><td>Engrossa proporcionalmente</td></tr>
+<tr><td>Cavidade (luz)</td><td><b>Diminui</b></td><td><b>Aumenta</b></td></tr>
+<tr><td>Associada a</td><td>Sobrecarga de pressão — na aula: excesso de estímulo de força, hipertensão, esteroides</td><td>Sobrecarga de volume — treino aeróbio</td></tr>
+<tr><td>Consequência</td><td>Cabe menos sangue: o coração bate mais para manter o fluxo e pode entrar num ciclo vicioso até a insuficiência</td><td>Ejeta mais por batimento: um dos motivos da <b>bradicardia de repouso</b> do atleta aeróbio</td></tr></table></div>
+<div class="box prof"><b class="t">O professor destacou</b>Nem toda hipertrofia volta. Retirado o estímulo cedo, pode regredir; avançada, o coração bate muito para compensar, isso gera mais hipertrofia, e o caminho pode terminar em <b>fila de transplante</b>. O treinador inteligente <b>dosa intensidade, volume e descanso</b> e periodiza — e orienta o aluno de que seguir o desenho do treino protege também o coração. <i>Leitura crítica:</i> o “coração de atleta” de quem treina força costuma ser uma adaptação benigna e reversível; o quadro preocupante é a hipertrofia patológica (hipertensão, anabolizantes, genética).</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-01.html"><small>Anterior</small>Aula 1 — Anatomia topográfica</a><a href="aula-03.html"><small>Próxima</small>Aula 3 — Circulação sistêmica e pulmonar</a></div>
+<p class="src">Material de estudo pessoal feito a partir da aula do curso CBMF, com notas de leitura crítica quando a afirmação da aula pede ressalva.</p>
+</main>
+<script>
+window.FLASH=[
+["As 4 propriedades do miocárdio","Automatismo, condutibilidade, excitabilidade e contratilidade."],
+["Marca-passo natural","Nó sinusal (sinoatrial), na parede superior do átrio direito: 60–100 disparos/min."],
+["Duas funções do nó AV","Atrasar o impulso (átrio contrai antes) e ser marca-passo reserva (40–60/min)."],
+["Feixe de His","Recebe o impulso do nó AV e divide em ramos direito e esquerdo pelo septo."],
+["Fibras de Purkinje","Levam o impulso do ápice para a base dos ventrículos."],
+["Sincício funcional","Células que contraem como se fossem uma só — exclusivo do coração."],
+["Fase 4 no nó sinusal","Despolarização lenta: entrada constante de sódio — não há repouso."],
+["Platô (fase 2)","Cálcio entra e potássio sai; o cálcio vai para a contração."],
+["Repouso da fibra ventricular","−90 mV, mantido pela bomba Na⁺/K⁺."],
+["Onda P","Despolarização dos átrios."],
+["Complexo QRS","Despolarização dos ventrículos (esconde a repolarização atrial)."],
+["Betabloqueador e FC","Bloqueia a noradrenalina no nó SA: a FC quase não sobe no treino."],
+["Concêntrica x excêntrica","Concêntrica: parede grossa, cavidade menor. Excêntrica: parede e cavidade maiores."]];
+window.QUIZ=[
+{p:"Qual estrutura atrasa o impulso para que os átrios terminem de contrair?",o:["Nó sinusal","Nó atrioventricular","Feixe de His","Fibras de Purkinje"],c:1,e:"O nó AV segura o impulso por alguns centésimos de segundo."},
+{p:"Se o nó sinusal parar, quem assume e em que ritmo?",o:["Purkinje, 100 bpm","Nó AV, 40–60 bpm","Feixe de His, 80 bpm","Ninguém"],c:1,e:"O nó AV é o reserva: mantém a vida, mas em bradicardia."},
+{p:"Por que não existe repouso no potencial do nó sinusal?",o:["Porque falta potássio","Porque há canais que deixam o sódio entrar o tempo todo","Porque o cálcio nunca entra","Por causa do platô"],c:1,e:"A entrada contínua de sódio faz a membrana subir sozinha até o limiar — é o automatismo."},
+{p:"O que caracteriza o platô?",o:["Só sódio entrando","Cálcio entrando e potássio saindo","Bomba Na⁺/K⁺ parada","Repolarização atrial"],c:1,e:"Mesma carga entrando e saindo: voltagem estável, e o cálcio alimenta a contração."},
+{p:"Um aluno com betabloqueador faz um treino intenso. O que esperar da FC?",o:["Sobe muito mais","Sobe pouco","Cai","Fica igual ao repouso sempre"],c:1,e:"Sem a ação da noradrenalina no nó SA, a FC sobe pouco: use outros marcadores de esforço."},
+{p:"Onde aparece a repolarização dos átrios no ECG?",o:["Onda T","Onda U","Escondida no QRS","Onda P"],c:2,e:"Ela acontece junto com a despolarização ventricular e fica mascarada pelo QRS."},
+{p:"O treino aeróbio tende a gerar que tipo de hipertrofia?",o:["Concêntrica, cavidade menor","Excêntrica, cavidade maior","Nenhuma","Só atrial"],c:1,e:"Coração mais forte e com mais espaço: ejeta mais por batimento e permite bradicardia de repouso."},
+{p:"Por que o coração de um transplantado responde diferente ao exercício?",o:["Porque não tem nó sinusal","Porque os nervos autonômicos foram cortados","Porque não tem Purkinje","Porque o platô some"],c:1,e:"Sem inervação direta, a FC muda por fatores intrínsecos e hormonais, mais devagar."}];
+</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 3 · Circunferências, diâmetros e comprimentos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:640px){.calc{grid-template-columns:1fr 1fr}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.9em;gap:4px}
+.calc input,.calc select{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}@media(max-width:700px){.res{grid-template-columns:1fr 1fr}}
+.res div{border-radius:12px;padding:12px;background:#fff6ef;border:1.5px solid #ffd2b5}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.5em;color:var(--or)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.bar{display:flex;height:18px;border-radius:999px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Composição Corporal</a><span class="sp"></span><b>Aula 3 de 6</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Composição Corporal · Aula 3</div>
+<h1>Circunferências, diâmetros e comprimentos</h1>
+<p class="lead">Como medir cada perímetro com a fita, o que a cintura, o quadril e a panturrilha dizem sobre risco e reserva muscular, como usar o paquímetro nos diâmetros ósseos para estimar a massa óssea — e os comprimentos de segmentos.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 330" role="img" aria-label="Duas silhuetas: tipo androide (maçã) com gordura central e tipo ginoide (pera) com gordura em quadril e coxas, e a posição da fita na cintura e no quadril">
+<g text-anchor="middle" font-size="14">
+<g transform="translate(130,0)">
+<circle cx="0" cy="40" r="20" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".5"/>
+<ellipse cx="0" cy="150" rx="70" ry="78" fill="#ff6b1a" opacity=".3" stroke="#ff6b1a" stroke-width="2"/>
+<path d="M-28 222 L-24 310 M28 222 L24 310" stroke="currentColor" stroke-width="10" opacity=".35"/>
+<line x1="-80" y1="150" x2="80" y2="150" stroke="#c62839" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="0" y="326" font-weight="700" fill="#ff6b1a">Androide (maçã)</text></g>
+<g transform="translate(390,0)">
+<circle cx="0" cy="40" r="20" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".5"/>
+<path d="M-30 70 L30 70 L36 140 C 80 175, 80 230, 40 240 L-40 240 C -80 230, -80 175, -36 140 Z" fill="#2f5fd0" opacity=".25" stroke="#2f5fd0" stroke-width="2"/>
+<path d="M-26 240 L-22 310 M26 240 L22 310" stroke="currentColor" stroke-width="10" opacity=".35"/>
+<line x1="-80" y1="205" x2="80" y2="205" stroke="#c62839" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="0" y="326" font-weight="700" fill="#2f5fd0">Ginoide (pera)</text></g>
+<text x="260" y="150" font-size="12" fill="#c62839">cintura</text><text x="260" y="205" font-size="12" fill="#c62839">quadril</text>
+</g></svg>
+<figcaption>Gordura central (androide, mais visceral) está mais ligada a doenças crônicas do que a periférica (ginoide).</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#regras">Regras da fita</a><a href="#perimetros">Perímetros</a><a href="#risco">Cintura e RCQ</a><a href="#panturrilha">Panturrilha</a><a href="#diametros">Diâmetros</a><a href="#massas">Massas óssea, residual, muscular</a><a href="#comprimentos">Comprimentos</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Perímetros: lado direito, pele à mostra, fita <b>perpendicular</b> ao segmento, encostada sem comprimir, leitura na altura dos olhos. <b>Cintura</b> e <b>RCQ</b> estimam gordura abdominal e risco cardiometabólico; <b>panturrilha</b> e <b>braço</b> refletem reserva muscular (panturrilha &lt; 31 cm em idosos = alerta). <b>Diâmetros</b> (paquímetro com pressão firme, lendo no lugar) — punho e fêmur entram na fórmula de massa óssea; com a residual e a gorda, sobra a <b>massa muscular</b>. Comprimentos são diretos (segmentômetro) ou projetados (alturas e subtração).</div>
+
+<h2 id="regras">Regras da fita</h2>
+<ul><li>Marque os pontos antes; meça <b>direto na pele</b>, do lado direito.</li>
+<li>Fita <b>perpendicular ao eixo</b> do segmento, encostada com leve tensão, sem afundar a pele; nunca com dedo entre fita e pele.</li>
+<li>Leia na <b>altura dos olhos</b> e em milímetros (a caixa antropométrica e um espelho ajudam a ver o alinhamento atrás).</li></ul>
+
+<h2 id="perimetros">Perímetros e como medir</h2>
+<div class="scroll"><table><tr><th>Perímetro</th><th>Onde / como</th><th>Para quê</th></tr>
+<tr><td><b>Cabeça</b></td><td>Logo acima da glabela, cabeça no plano de Frankfurt; fita firme para comprimir o cabelo, sem orelhas</td><td>Pouco usado em adultos</td></tr>
+<tr><td><b>Pescoço</b></td><td>Logo acima da cartilagem tireoide, perpendicular ao pescoço (levemente oblíqua); sem apertar</td><td>—</td></tr>
+<tr><td><b>Braço relaxado</b></td><td>Ponto acromial-radial médio, braço solto</td><td>Reserva de gordura e músculo (adequação pelo P50)</td></tr>
+<tr><td><b>Braço contraído</b></td><td>Braço à frente na horizontal, cotovelo a ~90°, bíceps contraído; maior perímetro</td><td>Acompanhar hipertrofia</td></tr>
+<tr><td><b>Antebraço</b></td><td>Maior perímetro, logo abaixo do cotovelo, antebraço supinado</td><td>—</td></tr>
+<tr><td><b>Tórax</b></td><td>Nível mesoesternal, ao fim de uma expiração normal</td><td>—</td></tr>
+<tr><td><b>Cintura</b></td><td>Ponto médio entre a última costela e a crista ilíaca (OMS), fim da expiração; abdome relaxado</td><td>Gordura abdominal e risco</td></tr>
+<tr><td><b>Abdome</b></td><td>Maior perímetro abdominal (em geral na altura do umbigo), horizontal</td><td>Acompanhamento</td></tr>
+<tr><td><b>Quadril</b></td><td>Maior protuberância glútea, na altura dos trocânteres, pés juntos, horizontal</td><td>RCQ</td></tr>
+<tr><td><b>Coxa</b></td><td>Proximal (1 cm abaixo da prega glútea), medial (ponto médio trocantérico–tibial lateral), distal (acima da patela)</td><td>Hipertrofia de membros inferiores</td></tr>
+<tr><td><b>Panturrilha</b></td><td>Maior perímetro, de pé sobre a caixa</td><td>Reserva muscular (idosos)</td></tr></table></div>
+<div class="box ex"><b class="t">Adequação da circunferência do braço</b>Mulher de 35 anos, CB 26,5 cm; P50 = 29,4 cm → 26,5 × 100 ÷ 29,4 = <b>90,1%</b> → eutrofia (90–110%). Abaixo: 80–90 leve, 70–80 moderada, &lt; 70 grave; 110–120 sobrepeso; &gt; 120 obesidade.</div>
+
+<h2 id="risco">Cintura, RCQ e distribuição de gordura</h2>
+<div class="calc">
+<label>Sexo<select id="sx"><option value="m">Homem</option><option value="f">Mulher</option></select></label>
+<label>Cintura (cm)<input type="number" id="ci" value="92" step="0.5"></label>
+<label>Quadril (cm)<input type="number" id="qu" value="100" step="0.5"></label></div>
+<div class="res"><div>RCQ<b id="rcq">0,92</b><span id="rcqc"></span></div><div>Cintura<b id="cic">—</b><span id="cicc"></span></div><div>Corte cintura<b id="cut">94 / 102</b><span>elevado / muito elevado</span></div><div>Corte RCQ<b id="cutr">0,90</b><span>acima = risco</span></div></div>
+<p class="src">Referências da OMS: cintura — homens ≥ 94 cm (risco elevado) e ≥ 102 cm (muito elevado); mulheres ≥ 80 e ≥ 88 cm. RCQ — risco acima de 0,90 (homens) e 0,85 (mulheres).</p>
+<div class="duo">
+<div class="box"><b class="t">Androide (maçã)</b>Gordura central, abdominal, inclusive visceral. Mais associada a doenças crônicas e cardiovasculares. Mais comum em homens.</div>
+<div class="box"><b class="t">Ginoide (pera)</b>Gordura em quadril, glúteos e coxas (periférica, inferior). Menor risco metabólico. Mais comum em mulheres.</div></div>
+<div class="box prof"><b class="t">Leitura crítica</b>A aula cita “cintura menor que 94 (homens) e 88 (mulheres)”. Pela OMS, nas mulheres o risco já é <b>elevado a partir de 80 cm</b>; 88 cm é o corte de risco <b>muito</b> elevado.</div>
+
+<h2 id="panturrilha">Panturrilha: o termômetro muscular do idoso</h2>
+<ul><li>Indica <b>reserva de massa muscular</b>, ligada à força para caminhar e levantar.</li>
+<li>Em idosos, <b>&lt; 31 cm</b> é sinal de alerta para perda de massa muscular (sarcopenia/desnutrição), com mais risco de quedas, perda funcional e morte.</li>
+<li>Em pacientes acamados/hospitalizados, valores por volta de 31–32 cm já merecem atenção.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Cintura</b> fala de <b>risco</b>; <b>panturrilha</b> fala de <b>reserva</b>. Uma mede o que sobra; a outra, o que falta.</div>
+
+<h2 id="diametros">Diâmetros ósseos (paquímetro)</h2>
+<ul><li>Servem para constituição física, <b>somatotipo</b>, desenvolvimento ósseo e <b>massa óssea</b>.</li>
+<li>Segure com o corpo do paquímetro no dorso da mão; indicadores ao longo das hastes, dedos médios livres para palpar os marcos.</li>
+<li>Pressão <b>firme</b> para afastar o tecido mole (queremos o osso); <b>leia com o aparelho no lugar</b>.</li></ul>
+<div class="scroll"><table><tr><th>Diâmetro</th><th>Entre</th><th>Posição</th></tr>
+<tr><td>Biacromial</td><td>Pontos mais laterais dos acrômios</td><td>Avaliador atrás; hastes ~30° para cima</td></tr>
+<tr><td>Bi-iliocristal</td><td>Pontos mais laterais das cristas ilíacas</td><td>Avaliador à frente; hastes ~45° para cima</td></tr>
+<tr><td>Tórax transverso</td><td>Faces laterais das costelas, nível mesoesternal</td><td>Fim da expiração; não comprimir as costelas</td></tr>
+<tr><td>Tórax ântero-posterior</td><td>Mesoesternal até o processo espinhoso no mesmo nível</td><td>Sentado; fim da expiração normal</td></tr>
+<tr><td><b>Biestiloide (punho)</b></td><td>Processos estiloides do rádio e da ulna</td><td>Cotovelo flexionado, punho em flexão</td></tr>
+<tr><td>Biepicondiliano do úmero</td><td>Epicôndilos medial e lateral</td><td>Braço à frente, cotovelo a 90°; hastes ~45° para cima</td></tr>
+<tr><td><b>Bicondiliano do fêmur</b></td><td>Côndilos medial e lateral</td><td>Sentado, joelho a 90°; hastes ~45° para baixo</td></tr></table></div>
+
+<h2 id="massas">Massa óssea, residual e muscular</h2>
+<div class="calc">
+<label>Sexo<select id="sx2"><option value="m">Homem</option><option value="f">Mulher</option></select></label>
+<label>Peso (kg)<input type="number" id="pe" value="80" step="0.1"></label>
+<label>Estatura (m)<input type="number" id="al" value="1.78" step="0.01"></label>
+<label>Diâmetro do punho (cm)<input type="number" id="pu" value="5.8" step="0.1"></label>
+<label>Diâmetro do fêmur (cm)<input type="number" id="fe" value="9.8" step="0.1"></label>
+<label>% de gordura (de outra avaliação)<input type="number" id="pg" value="15" step="0.1"></label></div>
+<div class="res"><div>Gorda<b id="mg">—</b></div><div>Óssea<b id="mo">—</b></div><div>Residual<b id="mr">—</b></div><div>Muscular<b id="mm">—</b></div></div>
+<div class="bar" id="barra"></div>
+<p class="src">Massa óssea: Von Döbeln modificada por Rocha (1975) — MO = 3,02 × (estatura² × punho × fêmur × 400)^0,712, com medidas em metros. Massa residual: Würch (1974) — 24,1% do peso (homens) e 20,9% (mulheres). Massa muscular = peso − (gorda + óssea + residual).</p>
+<ul><li>A massa óssea costuma ficar em torno de 12–15% do peso (varia; maior em quem tem muita massa muscular e treina com carga).</li>
+<li>O pico de massa óssea é construído até ~20 anos (alimentação e atividade física com impacto ajudam); depois dos ~40 começa a perda — risco de osteopenia/osteoporose.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>No áudio, os percentuais da massa residual saíram como “24,9%” e a massa óssea como “2–3% / 3–5% do peso”. As constantes de Würch são <b>24,1% (homens)</b> e <b>20,9% (mulheres)</b>; e a massa óssea estimada pela fórmula de Rocha fica bem acima de 5% do peso — confira na calculadora.</div>
+
+<h2 id="comprimentos">Comprimentos</h2>
+<div class="duo">
+<div class="box"><b class="t">Projetados</b>Alturas de pontos medidas a partir do chão (ou do topo da caixa, somando a altura dela). Subtraindo alturas, obtém-se o segmento. Ex.: altura acromial − altura radial = comprimento do braço.</div>
+<div class="box"><b class="t">Diretos</b>Segmentômetro ou paquímetro grande de marco a marco, lendo perto dos olhos.</div></div>
+<div class="scroll"><table><tr><th>Comprimento</th><th>Marcos</th></tr>
+<tr><td>Braço</td><td>Acromial → radial</td></tr>
+<tr><td>Antebraço</td><td>Radial → estiloide (estílio)</td></tr>
+<tr><td>Mão</td><td>Meio do punho (midstílio) → dactílio</td></tr>
+<tr><td>Altura iliospinal / trocantérica</td><td>Do chão/caixa até o ponto</td></tr>
+<tr><td>Coxa</td><td>Trocantérico → tibial lateral (dá o ponto médio da coxa)</td></tr>
+<tr><td>Perna</td><td>Altura do tibial lateral; ou tibial medial → maléolo medial (só a tíbia)</td></tr>
+<tr><td>Pé</td><td>Acropódio → pterion (calcanhar)</td></tr></table></div>
+<p>Na prática clínica são pouco usados, mas importam em biomecânica, ergonomia e esportes.</p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-02.html"><small>Anterior</small>Aula 2 — Pontos e dobras</a><a href="aula-04.html"><small>Próxima</small>Aula 4 — Bioimpedância</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Lucas).</p>
+</main>
+<script>
+(function(){
+function f(v,d){return v.toFixed(d).replace('.',',')}
+function r(){var s=document.getElementById('sx').value,c=+document.getElementById('ci').value,q=+document.getElementById('qu').value,x=c/q,lim=s==='m'?0.9:0.85,c1=s==='m'?94:80,c2=s==='m'?102:88;
+document.getElementById('rcq').textContent=f(x,2);document.getElementById('rcqc').textContent=x>lim?'risco aumentado':'adequada';
+document.getElementById('cic').textContent=f(c,1)+' cm';document.getElementById('cicc').textContent=c>=c2?'risco muito elevado':c>=c1?'risco elevado':'sem risco aumentado';
+document.getElementById('cut').textContent=c1+' / '+c2;document.getElementById('cutr').textContent=f(lim,2)}
+['sx','ci','qu'].forEach(function(i){var e=document.getElementById(i);e.oninput=r;e.onchange=r});r();
+function m(){var s=document.getElementById('sx2').value,p=+document.getElementById('pe').value,h=+document.getElementById('al').value,pu=(+document.getElementById('pu').value)/100,fe=(+document.getElementById('fe').value)/100,g=+document.getElementById('pg').value;
+var mg=p*g/100,mo=3.02*Math.pow(h*h*pu*fe*400,0.712),mr=p*(s==='m'?0.241:0.209),mm=p-mg-mo-mr;
+document.getElementById('mg').textContent=f(mg,1)+' kg';document.getElementById('mo').textContent=f(mo,1)+' kg ('+f(mo/p*100,0)+'%)';document.getElementById('mr').textContent=f(mr,1)+' kg';document.getElementById('mm').textContent=f(mm,1)+' kg ('+f(mm/p*100,0)+'%)';
+var b=document.getElementById('barra');b.innerHTML='<i style="width:'+(mg/p*100)+'%;background:#ff6b1a"></i><i style="width:'+(mo/p*100)+'%;background:#888"></i><i style="width:'+(mr/p*100)+'%;background:#7a3cf0"></i><i style="width:'+(Math.max(mm,0)/p*100)+'%;background:#c62839"></i>'}
+['sx2','pe','al','pu','fe','pg'].forEach(function(i){var e=document.getElementById(i);e.oninput=m;e.onchange=m});m();
+})();
+window.FLASH=[
+["Fita na medida","Perpendicular ao segmento, sem comprimir, leitura na altura dos olhos."],
+["Cintura (OMS)","Ponto médio entre última costela e crista ilíaca, fim da expiração."],
+["Quadril","Maior protuberância glútea, na altura dos trocânteres."],
+["Cortes de cintura","Homens ≥ 94 / ≥ 102; mulheres ≥ 80 / ≥ 88 cm."],
+["RCQ de risco","> 0,90 homens; > 0,85 mulheres."],
+["Androide × ginoide","Central/visceral (maçã) × periférica (pera)."],
+["Panturrilha em idosos","< 31 cm: alerta de perda muscular."],
+["Paquímetro","Pressão firme no osso, ler com ele no lugar."],
+["Massa óssea (Rocha)","3,02 × (H² × punho × fêmur × 400)^0,712, em metros."],
+["Massa residual (Würch)","24,1% do peso (H), 20,9% (M)."],
+["Massa muscular","Peso − gorda − óssea − residual."],
+["Comprimento projetado","Diferença entre alturas medidas do chão."]];
+window.QUIZ=[
+{p:"Mulher com cintura de 84 cm está em…",o:["Sem risco","Risco elevado","Risco muito elevado","Desnutrição"],c:1,e:"Mulheres: ≥ 80 elevado; ≥ 88 muito elevado."},
+{p:"Homem com cintura 95 cm e quadril 100 cm: RCQ =",o:["0,85","0,95 (risco)","1,05","0,75"],c:1,e:"95 ÷ 100; acima de 0,90."},
+{p:"Qual medida melhor reflete a reserva muscular de um idoso?",o:["Pescoço","Panturrilha","Cabeça","Cintura"],c:1,e:"< 31 cm é alerta."},
+{p:"Ao medir um diâmetro ósseo, o avaliador deve…",o:["Encostar levemente e retirar para ler","Pressionar firme e ler com o paquímetro no lugar","Medir por cima da roupa","Usar a fita"],c:1,e:"Queremos o osso, sem tecido mole."},
+{p:"Quais diâmetros entram na fórmula de massa óssea de Rocha?",o:["Biacromial e bi-iliocristal","Punho (biestiloide) e fêmur (bicondiliano)","Tórax e úmero","Só a estatura"],c:1,e:"Junto com a estatura."},
+{p:"Gordura do tipo androide é…",o:["Periférica, menor risco","Central/visceral, maior risco metabólico","Só subcutânea na coxa","Igual à ginoide"],c:1,e:"Formato maçã."}];
+</script>
+<script src="app.js"></script>
+</body></html>

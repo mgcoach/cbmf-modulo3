@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 10 · Padrões alterados de movimento (parte 1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.grid2{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:14px;align-items:center}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 10 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 10</div>
+<h1>Padrões alterados de movimento: os pés</h1>
+<p class="lead">O que são padrões compensatórios, o pé de referência (tripé, arcos, dedos, tornozelo e calcâneo), pé plano, cavo, pronado e supinado, joanete, dedos em martelo e em garra.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Tripé do pé: cabeça do primeiro metatarso, cabeça do quinto metatarso e calcâneo">
+<g font-size="13">
+<path d="M220 30 C290 20 320 70 310 130 C300 180 300 210 290 250 C280 275 220 275 215 245 C210 210 235 170 220 130 C200 90 170 40 220 30 Z" fill="#f1e6de" stroke="#bfb2a8" stroke-width="2"/>
+<path d="M245 110 C232 140 238 170 248 190" fill="none" stroke="#2f5fd0" stroke-width="3" stroke-dasharray="6 4"/>
+<polygon points="230,62 300,90 252,250" fill="#ff6b1a" opacity=".15" stroke="#ff6b1a" stroke-width="2"/>
+<circle cx="230" cy="62" r="12" fill="#c62839"/><circle cx="300" cy="90" r="12" fill="#c62839"/><circle cx="252" cy="250" r="14" fill="#c62839"/>
+<g font-weight="700"><text x="60" y="58" fill="#c62839">1º metatarso</text><text x="325" y="94" fill="#c62839">5º metatarso</text><text x="290" y="258" fill="#c62839">Calcâneo</text>
+<text x="40" y="160" fill="#2f5fd0">Arco longitudinal</text><text x="40" y="176" fill="currentColor" font-weight="400">(mediopé sem apoio)</text></g>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#padroes">Padrões compensatórios</a><a href="#ref">O pé de referência</a><a href="#lab">Laboratório</a><a href="#tipos">Pés alterados</a><a href="#dedos">Dedos</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Padrões alterados são <b>adaptações</b> a fraquezas, desequilíbrios ou falta de mobilidade — úteis no curto prazo, sobrecarregam no longo. Os pés são a <b>base</b>: no padrão, o peso se distribui no <b>tripé</b> (1º e 5º metatarsos e calcâneo), arcos sustentados, dedos relaxados, tornozelo neutro e calcâneo alinhado à perna. Alterações: pé plano, cavo, pronado, supinado, joanete, dedos em martelo e em garra.</div>
+
+<h2 id="padroes">Padrões compensatórios</h2>
+<ul><li>Surgem por falta de flexibilidade, força ou estabilidade; o corpo muda o jeito de se mover.</li>
+<li>Sobrecarregam articulações, músculos, tendões e ligamentos; geram assimetrias — ruins para a saúde e para a estética.</li>
+<li>Ex.: no agachamento, peso jogado à frente sobrecarrega o joelho; estabilizadores fracos levam a arquear demais a lombar.</li>
+<li>Não há postura “correta” única, mas é preciso conhecer o padrão de referência de cada segmento.</li></ul>
+
+<h2 id="ref">O pé de referência</h2>
+<div class="tri">
+<div class="box"><b class="t">Distribuição do peso</b>Tripé: cabeça do 1º metatarso, cabeça do 5º metatarso e calcâneo. Antepé e retropé bem apoiados; mediopé quase sem apoio.</div>
+<div class="box"><b class="t">Arcos</b>Longitudinal e transverso visíveis e sustentados. Colapsados = pé plano; muito altos = pé cavo.</div>
+<div class="box"><b class="t">Dedos, tornozelo e calcâneo</b>Dedos relaxados e para a frente, hálux levemente para fora; tornozelo neutro (sem pronar ou supinar); tendão do calcâneo alinhado à perna.</div></div>
+<p>Aterrissagens bem distribuídas (como no parkour) mostram o pé dissipando carga quando o alinhamento é neutro. Crianças pequenas pisam “chapado” — o arco se forma com o tempo.</p>
+
+<h2 id="lab">Laboratório: tipos de pé (vista posterior e pegada)</h2>
+<div class="lab">
+<div class="pills" id="pt"></div>
+<div class="grid2"><svg viewBox="0 0 300 220" id="pf"></svg><div id="pd"></div></div>
+</div>
+
+<h2 id="tipos">Pés alterados</h2>
+<div class="duo">
+<div class="box"><b class="t" style="color:#2f5fd0">Pé plano</b>Retropé em valgo e arco reduzido ou ausente; calcanhares para dentro; pronação estática e dinâmica (mais flexão de joelho e tornozelo no agachamento). Pode ser estrutural; palmilha com fisioterapeuta é uma opção.</div>
+<div class="box"><b class="t" style="color:#c62839">Pé cavo</b>Arco acentuado, fáscia plantar tensa; mais risco de fascite plantar e esporão.</div>
+<div class="box"><b class="t" style="color:#f0a030">Pé pronado</b>Calcâneo inclinado para dentro (eversão) e tendão do calcâneo “torto” para dentro do tornozelo visto por trás; antepé abduzido. Associado na aula a joelho valgo e anteversão do quadril.</div>
+<div class="box"><b class="t" style="color:#1a8a3a">Pé supinado (varo)</b>Calcâneo inclinado para fora (inversão); apoio na borda externa, borda interna elevada; antepé aduzido. Associado na aula a joelho varo, retificação lombar e retroversão — sem ser regra.</div></div>
+<p>História: o “pé de lótus” na China — pés enfaixados desde a infância como símbolo de status — causava deformidades graves; a prática foi proibida no início do século XX.</p>
+
+<h2 id="dedos">Alterações dos dedos</h2>
+<div class="tri">
+<div class="box"><b class="t">Hálux valgo (joanete)</b>Hálux desviado em direção aos outros dedos (articulação metatarsofalângica); dor, calos, alteração da marcha. Genética e calçados de bico fino contribuem. Casos avançados: avaliação ortopédica.</div>
+<div class="box"><b class="t">Dedo em martelo</b>Geralmente o 2º dedo dobrado na interfalângica, como um martelo; desconforto e calos.</div>
+<div class="box"><b class="t">Dedos em garra</b>Os quatro menores dobrados em garra por encurtamento/desequilíbrio; piora com sapatos apertados.</div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Tripé: dedão, dedinho, calcanhar.”</b> E <b>“PROnado = calcanhar PRA dentro; SUPinado = SUPorte na borda de fora.”</b></div>
+<div class="box prof"><b class="t">Leitura crítica</b>Num trecho a aula descreve o pé pronado com “borda externa como apoio e borda interna fora do chão” — isso é o <b>supinado</b>; no pronado o arco cai e o apoio vai para a borda interna. Pé plano flexível é <b>normal</b> em crianças pequenas e muitos adultos com pé plano não têm sintomas. Pé cavo, sobretudo se progressivo, pode ter causa neurológica — encaminhe. Ideias como “engatinhar demais causa pé cavo” ou “crocs causam pé pronado” não têm respaldo.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-09.html"><small>Anterior</small>Aula 9 — Avaliação postural (parte 4)</a><a href="aula-11.html"><small>Próxima</small>Aula 11 — Padrões alterados de movimento (parte 2)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var T=[{n:'Neutro',a:0,w:18,c:'#1a8a3a',t:'Calcâneo alinhado à perna; pegada com mediopé estreito (arco presente).'},
+{n:'Plano',a:-10,w:52,c:'#2f5fd0',t:'Arco colapsado: a pegada aparece inteira. Retropé em valgo.'},
+{n:'Cavo',a:4,w:4,c:'#c62839',t:'Arco muito alto: a pegada quase se divide entre antepé e calcanhar.'},
+{n:'Pronado',a:-14,w:38,c:'#f0a030',t:'Calcâneo inclina para dentro (eversão); apoio migra para a borda interna.'},
+{n:'Supinado',a:12,w:10,c:'#7a4bd0',t:'Calcâneo inclina para fora (inversão); apoio na borda externa.'}];
+var p=document.getElementById('pt');
+T.forEach(function(t,i){var b=document.createElement('button');b.textContent=t.n;b.onclick=function(){s(i)};p.appendChild(b)});
+function s(i){var t=T[i];p.querySelectorAll('button').forEach(function(b,j){b.classList.toggle('on',i===j)});
+var h='<text x="70" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">vista posterior (pé direito)</text>';
+h+='<rect x="58" y="24" width="24" height="110" rx="10" fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2"/>';
+h+='<g transform="rotate('+t.a+' 70 160)"><rect x="50" y="134" width="40" height="52" rx="16" fill="'+t.c+'" opacity=".8"/><line x1="70" y1="100" x2="70" y2="186" stroke="#fff" stroke-width="3"/></g>';
+h+='<line x1="70" y1="24" x2="70" y2="200" stroke="#999" stroke-dasharray="5 4"/><line x1="20" y1="196" x2="120" y2="196" stroke="#bfb2a8" stroke-width="3"/>';
+h+='<text x="220" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">pegada</text>';
+var mw=t.w;h+='<path d="M200 30 C250 20 262 60 255 95 L'+(252)+' 150 C250 190 230 205 214 200 C198 195 196 170 205 150 L'+(255-mw)+' 110 L'+(255-mw-6)+' 95 C 196 70 184 36 200 30 Z" fill="'+t.c+'" opacity=".55"/>';
+h+='<circle cx="212" cy="22" r="7" fill="'+t.c+'" opacity=".55"/><circle cx="228" cy="18" r="5" fill="'+t.c+'" opacity=".55"/><circle cx="240" cy="20" r="5" fill="'+t.c+'" opacity=".55"/><circle cx="250" cy="24" r="4" fill="'+t.c+'" opacity=".55"/>';
+document.getElementById('pf').innerHTML=h;document.getElementById('pd').innerHTML='<h3 style="margin-top:0;color:'+t.c+'">Pé '+t.n.toLowerCase()+'</h3><p>'+t.t+'</p>'}
+s(0);
+})();
+window.FLASH=[
+["Padrão alterado","Adaptação a fraqueza, desequilíbrio ou falta de mobilidade."],
+["Tripé do pé","Cabeça do 1º metatarso, cabeça do 5º metatarso, calcâneo."],
+["Pé plano","Arco reduzido/ausente; retropé em valgo."],
+["Pé cavo","Arco acentuado; fáscia plantar tensa."],
+["Pé pronado","Calcâneo para dentro (eversão); apoio na borda interna."],
+["Pé supinado","Calcâneo para fora (inversão); apoio na borda externa."],
+["Hálux valgo","Joanete: hálux desviado para os outros dedos."],
+["Dedo em martelo","Geralmente o 2º dedo, dobrado na interfalângica."],
+["Dedos em garra","Os quatro menores dobrados em garra."]];
+window.QUIZ=[
+{p:"Quais são os três apoios do pé?",o:["Hálux, mediopé, calcanhar","1º metatarso, 5º metatarso, calcâneo","Todos os dedos","Mediopé e calcanhar"],c:1,e:"O tripé."},
+{p:"Apoio na borda externa com borda interna elevada é…",o:["Pé plano","Pé pronado","Pé supinado","Pé neutro"],c:2,e:"Inversão do calcâneo."},
+{p:"Pegada inteira, sem curva no mediopé, sugere…",o:["Pé cavo","Pé plano","Pé neutro","Hálux valgo"],c:1,e:"Arco colapsado."},
+{p:"Pé plano flexível em criança de 3 anos é…",o:["Sempre patológico","Geralmente normal","Causa escoliose","Indica cirurgia"],c:1,e:"O arco se forma com o tempo."},
+{p:"Joanete é o nome popular de…",o:["Dedo em garra","Hálux valgo","Pé cavo","Esporão"],c:1,e:"Desvio do hálux."}];
+</script>
+<script src="app.js"></script>
+</body></html>

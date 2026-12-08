@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 6 · Avaliação postural (parte 1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.pc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(max-width:560px){.pc{grid-template-columns:1fr}}
+.pc div{background:#fff;border:1.5px solid #ffe0cc;border-radius:12px;padding:10px}
+.pc b{display:block;margin-bottom:4px}
+.stars{color:#ff6b1a;font-size:1.1rem;letter-spacing:2px}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 6 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 6</div>
+<h1>Avaliação postural: objetivos, métodos e rotina</h1>
+<p class="lead">Para que serve, o que procurar, presencial × online, fio de prumo, simetrógrafo, softwares, palpação, goniometria — e quando avaliar e reavaliar.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Simetrógrafo quadriculado com pessoa e fio de prumo">
+<g font-size="12">
+<rect x="150" y="20" width="220" height="240" rx="8" fill="#fff" stroke="#bfb2a8" stroke-width="2"/>
+<g stroke="#ffd2b5" stroke-width="1">
+<line x1="172" y1="20" x2="172" y2="260"/><line x1="194" y1="20" x2="194" y2="260"/><line x1="216" y1="20" x2="216" y2="260"/><line x1="238" y1="20" x2="238" y2="260"/><line x1="282" y1="20" x2="282" y2="260"/><line x1="304" y1="20" x2="304" y2="260"/><line x1="326" y1="20" x2="326" y2="260"/><line x1="348" y1="20" x2="348" y2="260"/>
+<line x1="150" y1="44" x2="370" y2="44"/><line x1="150" y1="68" x2="370" y2="68"/><line x1="150" y1="92" x2="370" y2="92"/><line x1="150" y1="116" x2="370" y2="116"/><line x1="150" y1="140" x2="370" y2="140"/><line x1="150" y1="164" x2="370" y2="164"/><line x1="150" y1="188" x2="370" y2="188"/><line x1="150" y1="212" x2="370" y2="212"/><line x1="150" y1="236" x2="370" y2="236"/></g>
+<g fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2"><circle cx="260" cy="52" r="16"/><rect x="236" y="72" width="48" height="80" rx="14"/><rect x="214" y="76" width="16" height="70" rx="8"/><rect x="290" y="78" width="16" height="70" rx="8"/><rect x="240" y="152" width="18" height="98" rx="8"/><rect x="262" y="152" width="18" height="98" rx="8"/></g>
+<line x1="260" y1="8" x2="260" y2="262" stroke="#ff6b1a" stroke-width="3"/><circle cx="260" cy="266" r="5" fill="#ff6b1a"/>
+<g font-weight="700"><text x="20" y="60" fill="#ff6b1a">Fio de prumo</text><text x="20" y="76" fill="currentColor" font-weight="400">referência vertical</text>
+<text x="390" y="120" fill="#c62839">Simetrógrafo</text><text x="390" y="136" fill="currentColor" font-weight="400">quadriculado</text><text x="390" y="152" fill="currentColor" font-weight="400">10×10 ou 15×15 cm</text></g>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#porque">Por que avaliar</a><a href="#obj">Objetivos</a><a href="#metodos">Métodos</a><a href="#lab">Comparador</a><a href="#quando">Quando avaliar</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+A avaliação é o ponto de partida de qualquer treino (estético, preventivo ou recreativo): o corpo é uma cadeia e pequenos desalinhamentos geram compensações. Anote <b>tudo</b>. Avalie começando pelos <b>pés</b>. Métodos: presencial (prumo, simetrógrafo, palpação, goniômetro) ou online (fotos e vídeos). Rotina: <b>anamnese → avaliação inicial → reavaliações</b> (a cada ~4 semanas se há queixas, e ao fim de cada mesociclo).</div>
+
+<h2 id="porque">Por que avaliar</h2>
+<ul><li>O corpo funciona como cadeia: um segmento influencia o outro; desalinhamentos podem levar a compensações, dor e limitações.</li>
+<li>Considere todas as articulações, grupos musculares e qualquer comprometimento físico ou neurológico.</li>
+<li><b>Anote tudo</b>, por menor que seja — em algum momento uma informação se conecta à outra.</li></ul>
+
+<h2 id="obj">Objetivos</h2>
+<div class="tri">
+<div class="box"><b class="t">Desalinhamentos</b>Estruturas ósseas desalinhadas e encurtamentos. Comece pelos <b>pés</b>: “o pé é a base, a cabeça é o leme”.</div>
+<div class="box"><b class="t">Proporção e simetria</b>Volume de dorsais, coxas, peitorais e ombros; equilíbrio entre membros superiores e inferiores e entre frente e costas.</div>
+<div class="box"><b class="t">Mobilidade e estabilidade</b>Ex.: calcanhar saindo do chão no agachamento pesado — mobilidade de tornozelo limitando o padrão.</div></div>
+<p>Com isso você gera dados para planos <b>corretivos e preventivos</b>, protege o aluno, aumenta a continuidade na prática — e se diferencia profissionalmente.</p>
+
+<h2 id="metodos">Métodos</h2>
+<div class="duo">
+<div class="box"><b class="t">Presencial</b>Mais abrangente: dá para olhar de vários ângulos, palpar, fazer testes específicos. Usa <b>fio de prumo</b> (cordinha com peso, do teto até perto do chão) ou <b>simetrógrafo</b> (painel quadriculado). Limita o alcance geográfico.</div>
+<div class="box"><b class="t">Online (fotos e vídeos)</b>Atende mais gente, mas depende de posição da câmera, luz, foco e enquadramento (centralizar na altura do umbigo para não distorcer). Exige experiência — faça presencial antes de avaliar online.</div></div>
+
+<h2 id="lab">Comparador de métodos</h2>
+<div class="lab">
+<div class="pills" id="mt"></div>
+<div class="pc"><div><b>Pontos fortes</b><span id="a"></span></div><div><b>Limitações</b><span id="b"></span></div><div><b>Quando usar</b><span id="c"></span></div><div><b>Uso no dia a dia do treinador</b><span class="stars" id="d"></span></div></div>
+</div>
+
+<h2 id="quando">Quando avaliar</h2>
+<svg viewBox="0 0 520 130" role="img" aria-label="Linha do tempo: anamnese, avaliação inicial, reavaliações">
+<line x1="30" y1="60" x2="500" y2="60" stroke="#bfb2a8" stroke-width="4"/>
+<g font-size="12" font-weight="700" text-anchor="middle">
+<circle cx="50" cy="60" r="14" fill="#2f5fd0"/><text x="50" y="96" fill="#2f5fd0">Anamnese</text><text x="50" y="112" fill="currentColor" font-weight="400">dia 1</text>
+<circle cx="150" cy="60" r="14" fill="#ff6b1a"/><text x="150" y="96" fill="#ff6b1a">Avaliação inicial</text><text x="150" y="112" fill="currentColor" font-weight="400">antes de prescrever</text>
+<circle cx="300" cy="60" r="12" fill="#f0a030"/><text x="300" y="96" fill="#f0a030">Pré-reavaliação</text><text x="300" y="112" fill="currentColor" font-weight="400">~4 semanas (se há queixa)</text>
+<circle cx="460" cy="60" r="14" fill="#1a8a3a"/><text x="460" y="96" fill="#1a8a3a">Reavaliação</text><text x="460" y="112" fill="currentColor" font-weight="400">fim do mesociclo (6–10 sem.)</text>
+</g></svg>
+<ul><li><b>Anamnese</b>: um “interrogatório” completo — doenças, dores, diagnósticos, sono, álcool, fumo, drogas e esteroides. Informação de saúde não é segredo para o treinador.</li>
+<li><b>Avaliação inicial</b> antes de qualquer prescrição, inclusive online: sem foto inicial não há treino individualizado.</li>
+<li>Primeiras sessões já dão respostas rápidas (mobilidade, sensação), mas mudanças no eixo postural demoram mais.</li>
+<li>O corpo se reajusta: corrigir o pé pode mudar a coluna e gerar nova compensação nos ombros — avalie e intervenha em etapas.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Pé na base, cabeça no leme, caneta na mão.”</b> Comece pelos pés e anote tudo.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>Três afirmações da aula não têm respaldo: “os pés ditam 70% das alterações posturais”; “hiperlordose corrigida em 8 semanas”; e “escoliose em S vira C e depois alinha” com treino e alongamento. Exercício pode melhorar sintomas e controle, mas <b>escoliose estrutural não se corrige</b> com treino. Também há softwares com confiabilidade estudada (ex.: o SAPO, brasileiro e gratuito) e o goniômetro é uma medida confiável e barata — vale usá-los como apoio, sem substituir o olho treinado.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-05.html"><small>Anterior</small>Aula 5 — Neurofisiologia motora (parte 2)</a><a href="aula-07.html"><small>Próxima</small>Aula 7 — Avaliação postural (parte 2)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var M=[['Fio de prumo','Barato, simples, referência vertical clara.','Só presencial; só mostra alinhamento em relação a uma linha.','Vistas de frente, costas e perfil.',4],
+['Simetrógrafo','Quadriculado permite comparar alturas e simetrias.','Só presencial; precisa de espaço e posição padronizada.','Avaliação estática completa e reavaliações.',4],
+['Fotos e vídeos','Alcance online, registro para comparar depois.','Luz, ângulo, distância e foco distorcem; exige experiência.','Consultoria online e documentação.',5],
+['Software','Ângulos quantificados e registro.','Não individualiza sozinho; depende de marcação correta.','Apoio às fotos; comparar antes × depois.',2],
+['Palpação','Percebe tensão, tônus, rotações vertebrais.','Exige treino; mais comum em terapia manual.','Investigar uma região suspeita.',2],
+['Goniômetro','Mede amplitude articular de forma objetiva.','Mais demorado; menos usual na academia.','Restrições de mobilidade e acompanhamento.',3]];
+var bx=document.getElementById('mt');
+M.forEach(function(m,i){var b=document.createElement('button');b.textContent=m[0];b.onclick=function(){s(i)};bx.appendChild(b)});
+function s(i){var m=M[i];bx.querySelectorAll('button').forEach(function(b,j){b.classList.toggle('on',i===j)});
+document.getElementById('a').textContent=m[1];document.getElementById('b').textContent=m[2];document.getElementById('c').textContent=m[3];document.getElementById('d').textContent='★★★★★'.slice(0,m[4])+'☆☆☆☆☆'.slice(0,5-m[4])}
+s(0);
+})();
+window.FLASH=[
+["Ponto de partida","A avaliação vem antes de qualquer prescrição."],
+["Por onde começar","Pelos pés: a base."],
+["Fio de prumo","Cordinha com peso: referência vertical."],
+["Simetrógrafo","Painel quadriculado (10×10 ou 15×15 cm)."],
+["Foto online","Centralizar na altura do umbigo; boa luz e foco."],
+["Goniômetro","Mede o ângulo/amplitude articular."],
+["Anamnese","Questionário completo de saúde e hábitos."],
+["Pré-reavaliação","~4 semanas, se há dor crônica ou limitação."],
+["Reavaliação","Ao fim do mesociclo (6–10 semanas)."]];
+window.QUIZ=[
+{p:"Qual a principal vantagem da avaliação presencial?",o:["Atender mais pessoas","Olhar de vários ângulos, palpar e testar","Ser mais barata","Não precisar de experiência"],c:1,e:"É a mais abrangente."},
+{p:"Na foto para avaliação online, a câmera deve ficar…",o:["Bem acima da cabeça","Centralizada, perto da altura do umbigo","No chão","Inclinada"],c:1,e:"Evita distorção da lente."},
+{p:"Quando fazer a reavaliação completa?",o:["Todo dia","Ao fim do mesociclo","Nunca","Só após lesão"],c:1,e:"Compara flexibilidade e alinhamento."},
+{p:"Qual afirmação é bem fundamentada?",o:["Treino corrige escoliose estrutural","Os pés causam 70% dos desvios","O goniômetro é uma medida confiável de amplitude","Software dispensa o avaliador"],c:2,e:"As outras não têm respaldo."}];
+</script>
+<script src="app.js"></script>
+</body></html>

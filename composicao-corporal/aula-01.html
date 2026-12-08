@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 1 · Introdução à composição corporal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:640px){.calc{grid-template-columns:1fr 1fr}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.9em;gap:4px}
+.calc input,.calc select{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}@media(max-width:640px){.res{grid-template-columns:1fr}}
+.res div{border-radius:12px;padding:12px;background:#fff6ef;border:1.5px solid #ffd2b5}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.7em;color:var(--or)}
+.tl{position:relative;margin:14px 0;padding-left:22px;border-left:3px solid var(--or)}
+.tl div{margin:0 0 12px;position:relative}
+.tl div::before{content:"";position:absolute;left:-30px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--or)}
+.tl b{font-family:Outfit,sans-serif}
+.lvl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:640px){.lvl{grid-template-columns:1fr}}
+.lvl .box{margin:0}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Composição Corporal</a><span class="sp"></span><b>Aula 1 de 6</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Composição Corporal · Aula 1</div>
+<h1>Introdução: antropometria e métodos</h1>
+<p class="lead">O que é antropometria, de onde ela veio, por que avaliar, a hierarquia dos métodos (direto, indireto, duplamente indireto), os equipamentos e seus padrões, o padrão ISAK — e como medir peso, estatura e usar o IMC direito.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 330" role="img" aria-label="Hierarquia dos métodos: direto (dissecação de cadáver), indiretos (pesagem hidrostática, pletismografia, DEXA, tomografia, ressonância) e duplamente indiretos (dobras cutâneas, perímetros, bioimpedância)">
+<g font-size="13" text-anchor="middle">
+<polygon points="260,15 330,95 190,95" fill="#c62839"/><text x="260" y="72" fill="#fff" font-weight="700">Direto</text>
+<polygon points="190,100 330,100 410,195 110,195" fill="#ff6b1a"/><text x="260" y="140" fill="#fff" font-weight="700">Indiretos</text><text x="260" y="160" fill="#fff" font-size="11">hidrostática · BOD POD · DEXA</text><text x="260" y="176" fill="#fff" font-size="11">tomografia · ressonância</text>
+<polygon points="110,200 410,200 490,300 30,300" fill="#2f5fd0"/><text x="260" y="240" fill="#fff" font-weight="700">Duplamente indiretos</text><text x="260" y="262" fill="#fff" font-size="12">dobras cutâneas · perímetros · bioimpedância</text>
+<text x="470" y="40" fill="currentColor" font-size="12" text-anchor="end">mais preciso, mais caro ↑</text>
+<text x="470" y="320" fill="currentColor" font-size="12" text-anchor="end">mais prático, mais barato ↓</text>
+<text x="60" y="58" fill="currentColor" font-size="12">dissecação</text><text x="60" y="74" fill="currentColor" font-size="12">de cadáver</text>
+</g></svg>
+<figcaption>Os indiretos servem para <b>validar</b> os duplamente indiretos que usamos no dia a dia.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#oque">O que é</a><a href="#historia">História</a><a href="#porque">Por que avaliar</a><a href="#metodos">Métodos</a><a href="#modelos">Compartimentos</a><a href="#equip">Equipamentos</a><a href="#isak">ISAK</a><a href="#peso">Peso e estatura</a><a href="#imc">IMC e peso ideal</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Antropometria</b> = medida sistemática do corpo (do grego <i>anthropos</i>, homem, e <i>metron</i>, medida), com métodos padronizados e valores de referência. Métodos: <b>direto</b> (só cadáver), <b>indiretos</b> (hidrostática, BOD POD, DEXA, imagem — validam os demais) e <b>duplamente indiretos</b> (dobras, perímetros, bioimpedância — práticos e baratos). O padrão de medida do curso é o da <b>ISAK</b>. Equipamento calibrado + avaliador treinado + protocolo igual = medidas comparáveis ao longo do tempo.</div>
+
+<h2 id="oque">O que é antropometria</h2>
+<ul><li>Parte da antropologia que estuda medidas, proporções e propriedades físicas do corpo de forma sistemática.</li>
+<li>Conjunto de medidas corporais feitas com <b>métodos padronizados</b> e com <b>valores de referência</b> para classificar cada pessoa.</li>
+<li><b>Medidas primárias</b>: obtidas diretamente (peso, estatura). <b>Secundárias</b>: combinam primárias (IMC).</li>
+<li>Usada em avaliação nutricional de saudáveis, doentes crônicos ou agudos, praticantes e atletas.</li></ul>
+
+<h2 id="historia">Linha do tempo</h2>
+<div class="tl">
+<div><b>Antiguidade</b> — gregos buscam a proporção “perfeita”: a razão áurea φ ≈ 1,618 (Monalisa e Homem Vitruviano são associados a ela).</div>
+<div><b>1906 e 1912</b> — congressos internacionais de antropologia padronizam medidas, inclusive em pessoas vivas.</div>
+<div><b>1921</b> — primeiros estudos de composição corporal: massa de gordura, óssea, muscular e residual.</div>
+<div><b>~1930</b> — surge o compasso tipo pinça: o <b>adipômetro</b> (plicômetro) para dobras cutâneas.</div>
+<div><b>~1940</b> — divisão em massa magra × gordura (modelo de 2 compartimentos) e cálculos de densidade.</div>
+<div><b>1978–1979</b> — primeiros grandes congressos de cineantropometria; modelos com músculo, osso, gordura e resíduo; ultrassom, tomografia e pesagem hidrostática ganham espaço.</div>
+<div><b>ISAK</b> — sociedade internacional que padroniza as medidas (base deste curso).</div>
+<div><b>Brasil</b> — biometria entra no curso de Educação Física; grande estudo com ~57 mil jovens da Marinha (12–19 anos); dissertação de <b>Dartagnan Pinto Guedes</b> gera equações de densidade para brasileiros (o “protocolo de Guedes”).</div></div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na fala, a razão áurea aparece como “1,6 ou 1,8” — o valor é <b>φ ≈ 1,618</b>. As datas de fundação da ISAK saíram embaralhadas no áudio; a sociedade é dos anos 1980.</div>
+
+<h2 id="porque">Por que avaliar</h2>
+<ul><li>Acompanhar <b>crescimento e desenvolvimento</b> (crianças, adolescentes) e o <b>envelhecimento</b> (ex.: idoso que precisa ganhar massa magra).</li>
+<li>Composição corporal ligada a estética <b>e</b> saúde: excesso de gordura associa-se a doenças cardiovasculares.</li>
+<li><b>Controlar o treinamento</b> e a dieta: a resposta do aluno guia ajustes de volume, tempo etc.</li>
+<li>Estimar o peso ideal e monitorar evolução — avaliação deve ser <b>periódica</b>.</li></ul>
+<div class="box ex"><b class="t">A anamnese mínima</b>Antes de medir: idade, sexo, <b>objetivo</b>, patologias e histórico familiar, <b>medicamentos (e horários)</b>, hábitos (tabagismo, etilismo), sintomas no exercício. Perguntar dos remédios faz a pessoa lembrar de coisas que esqueceria. Ex.: um remédio que dá sonolência no horário do treino muda o planejamento.</div>
+
+<h2 id="metodos">Métodos: direto, indireto, duplamente indireto</h2>
+<div class="lvl">
+<div class="box"><b class="t">Direto</b>Dissecação de cadáver: separa e pesa cada tecido. Exato, mas impossível em vivos.</div>
+<div class="box"><b class="t">Indiretos</b>Alto custo do equipamento (o exame avulso nem sempre é caro). Validam os duplamente indiretos.<br>• <b>Pesagem hidrostática</b> (princípio de Arquimedes: peso no ar × na água → densidade → % gordura)<br>• <b>Pletismografia (BOD POD)</b><br>• <b>DEXA</b>, tomografia, ressonância</div>
+<div class="box"><b class="t">Duplamente indiretos</b>Simples, baratos, inócuos e fáceis de interpretar — validados contra os indiretos.<br>• Dobras cutâneas<br>• Perímetros, diâmetros<br>• Bioimpedância</div></div>
+<h3>DEXA</h3>
+<ul><li>Escaneia o corpo e separa <b>massa óssea (mineral)</b>, gordura e massa magra, inclusive por segmento. Rápido e preciso, com valores de referência bem estabelecidos.</li>
+<li>Limites: tamanho da mesa (pessoas muito grandes/largas), pressupõe <b>hidratação constante</b> da massa magra, exposição (pequena) à radiação — evitar na gestação.</li></ul>
+<h3>BOD POD (pletismografia por deslocamento de ar)</h3>
+<ul><li>Mede o volume pelo ar deslocado → densidade. Rápido, seguro, de crianças a idosos.</li>
+<li>Exige ambiente controlado: sala a <b>21–27 °C</b>, umidade <b>20–70%</b>, no máximo avaliador + avaliado, porta fechada, sem variar temperatura (&gt; 0,5 °C) ou umidade (&gt; 5%) durante calibração e teste.</li>
+<li>Avaliado com roupa de compressão e <b>touca</b>, sem acessórios (brinco, relógio, anel, óculos).</li></ul>
+
+<h2 id="modelos">Massa livre de gordura × massa magra</h2>
+<figure class="fig"><svg viewBox="0 0 520 220" role="img" aria-label="Massa corporal dividida em gordura de reserva, gordura essencial e componentes sem gordura; massa magra inclui a gordura essencial e massa livre de gordura não inclui nenhuma gordura">
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="70" width="110" height="60" fill="#ff6b1a"/><text x="75" y="98" fill="#fff" font-weight="700">Gordura</text><text x="75" y="116" fill="#fff" font-size="11">de reserva</text>
+<rect x="130" y="70" width="70" height="60" fill="#ffa66b"/><text x="165" y="98" fill="#fff" font-weight="700" font-size="12">Gordura</text><text x="165" y="114" fill="#fff" font-size="11">essencial</text>
+<rect x="200" y="70" width="300" height="60" fill="#2f5fd0"/><text x="350" y="98" fill="#fff" font-weight="700">Músculo · osso · órgãos · água</text><text x="350" y="116" fill="#fff" font-size="11">(livre de gordura)</text>
+<path d="M130 150 L500 150" stroke="#7a3cf0" stroke-width="4"/><text x="315" y="172" fill="#7a3cf0" font-weight="700">Massa magra (inclui gordura essencial)</text>
+<path d="M200 190 L500 190" stroke="#2f5fd0" stroke-width="4"/><text x="350" y="212" fill="#2f5fd0" font-weight="700">Massa livre de gordura</text>
+<path d="M20 50 L500 50" stroke="#888" stroke-width="2"/><text x="260" y="40" fill="currentColor">Massa corporal total</text>
+</g></svg></figure>
+<p>O modelo mais usado é o de <b>2 compartimentos</b> (massa gorda × massa livre de gordura); há modelos de mais compartimentos (água, proteína, mineral, gordura; ou músculo, osso, gordura e resíduo). <b>Massa magra ≠ massa livre de gordura</b>: a gordura essencial (membranas celulares, sistema nervoso, medula, órgãos) fica dentro da massa magra, mas fora da massa livre de gordura. Dobras cutâneas não “enxergam” essa gordura.</p>
+<div class="box prof"><b class="t">Leitura crítica</b>Na fala, a gordura essencial aparece “dentro da massa livre de gordura”. É o contrário: a <b>massa livre de gordura</b> exclui <b>toda</b> gordura; a <b>massa magra</b> é que inclui a pequena parcela de gordura essencial.</div>
+
+<h2 id="equip">Equipamentos e seus padrões</h2>
+<div class="scroll"><table><tr><th>Equipamento</th><th>Padrão / cuidado</th></tr>
+<tr><td><b>Balança</b></td><td>ISAK prefere fixa (digital ou mecânica); portátil, de preferência digital, com pés antiderrapantes (evitar vidro). Calibrar com pesos-padrão.</td></tr>
+<tr><td><b>Estadiômetro</b></td><td>Vertical (horizontal para &lt; 2 anos); amplitude 60–220 cm, precisão 0,1 cm; fixo na parede, piso firme e nivelado. Não use fita métrica no lugar.</td></tr>
+<tr><td><b>Adipômetro</b> (plicômetro)</td><td>Pressão de <b>10 g/mm²</b>, escala até ≥ 40 mm, divisões de 0,2 mm; calibração ao menos anual. Clínicos (plástico, resolução ~0,5 mm, baratos) × científicos (metal, ~0,1–0,2 mm, alta precisão).</td></tr>
+<tr><td><b>Fita métrica</b></td><td>Inextensível, largura &lt; 7 mm, ≥ 1,5 m, ≥ 4 cm livres antes do zero, retrátil, graduada em mm. Trocar quando começar a deformar.</td></tr>
+<tr><td><b>Paquímetro / antropômetro</b></td><td>Medem distância entre dois pontos <b>sem pressão</b> (escala de vernier); o antropômetro (segmômetro) para distâncias maiores — diâmetros e comprimentos.</td></tr>
+<tr><td><b>Caixa antropométrica</b></td><td>40 × 50 × 30 cm: o avaliado sobe para você ler na altura dos olhos (ex.: panturrilha).</td></tr></table></div>
+<div class="box prof"><b class="t">Leitura crítica</b>A pressão do adipômetro é <b>10 g/mm²</b> (por área), não “g/mm”.</div>
+
+<h2 id="isak">Padrão ISAK e boas práticas</h2>
+<ul><li>A <b>ISAK</b> (Sociedade Internacional para o Avanço da Cineantropometria) criou padrões, pontos de referência e um sistema de certificação; o manual teve contribuição de dezenas de antropometristas.</li>
+<li><b>Perfil restrito</b> (mais curto, voltado à composição corporal) e <b>perfil completo</b> (cerca de 39 medidas): massa, estatura, altura sentada, dobras, perímetros, comprimentos e diâmetros.</li>
+<li>Planejar avaliações periódicas; avaliador treinado (reprodutibilidade); avaliado com o <b>mínimo de roupa</b>, sem acessórios e descalço — e sempre igual (calça jeans num dia e short no outro muda tudo).</li>
+<li>Local: iluminação boa, temperatura de 20–25 °C, piso sem desníveis, sem interrupções.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Mesmo avaliador, mesmo aparelho, mesma roupa, mesmo horário.</b> A avaliação física é para <b>comparar</b> — se o protocolo muda, a comparação morre.</div>
+
+<h2 id="peso">Medindo peso e estatura</h2>
+<div class="lvl">
+<div class="box"><b class="t">Balança mecânica</b>Travar → calibrar (agulha e fiel alinhados) → avaliado sobe de costas, descalço, no centro, ereto, pés juntos e braços ao lado do corpo → destravar → cursor maior (dezenas de kg), depois o menor (até 100 g) até alinhar → anotar → descer → cursores no zero e travar.</div>
+<div class="box"><b class="t">Balança digital</b>Ligar e esperar o zero → avaliado descalço, mínimo de roupa, ereto, olhando à frente → ler quando o valor estabilizar.</div>
+<div class="box"><b class="t">Estatura</b>Descalço, sem adereços no cabelo; pés paralelos; calcanhares, panturrilhas, glúteos, escápulas e parte posterior da cabeça encostados; cabeça no <b>plano de Frankfurt</b> (olhar reto); baixar o cursor com leve pressão no cabelo; ler na altura dos olhos.</div></div>
+
+<h2 id="imc">IMC, peso ideal e adequação</h2>
+<div class="calc">
+<label>Peso atual (kg)<input type="number" id="pa" value="65" step="0.1"></label>
+<label>Estatura (m)<input type="number" id="al" value="1.60" step="0.01"></label>
+<label>Idade<select id="id"><option value="a">Adulto</option><option value="i">Idoso (60+)</option></select></label>
+<label>IMC-alvo p/ peso ideal<input type="number" id="ia" value="20.7" step="0.1"></label></div>
+<div class="res"><div>IMC<b id="imc">25,4</b><span id="cl"></span></div><div>Peso ideal<b id="pi">53 kg</b><span>IMC-alvo × estatura²</span></div><div>Adequação<b id="ad">123%</b><span id="adc"></span></div></div>
+<p class="src">Classificação OMS para adultos; idosos: &lt; 22 baixo peso, 22–27 eutrofia, &gt; 27 sobrepeso (critério usado no SISVAN). Adequação = peso atual ÷ peso ideal × 100.</p>
+<ul><li>IMC = peso ÷ estatura²; usado no mundo todo para estado nutricional — mas não distingue gordura de músculo (um fisiculturista pode “dar” obesidade).</li>
+<li>Exemplo da aula: mulher de 1,60 m, peso ideal ~53 kg; com 65 kg → adequação ~121–123% → faixa de obesidade.</li>
+<li><b>Amputados</b>: descontar do peso o percentual do segmento ausente (ex.: mão ~0,8%, segundo a aula).</li>
+<li><b>Edema</b>: descontar o peso estimado (ex.: tornozelo ~1 kg; até o joelho 3–4 kg; até a raiz da coxa mais).</li></ul>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="index.html"><small>Voltar</small>Índice da matéria</a><a href="aula-02.html"><small>Próxima</small>Aula 2 — Pontos antropométricos</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Lucas, nutricionista e atleta de fisiculturismo).</p>
+</main>
+<script>
+(function(){
+function f(v,d){return v.toFixed(d).replace('.',',')}
+function up(){var p=+document.getElementById('pa').value,a=+document.getElementById('al').value,id=document.getElementById('id').value,ia=+document.getElementById('ia').value;if(!(a>0))return;
+var i=p/(a*a),c;
+if(id==='i')c=i<22?'baixo peso':i<=27?'eutrofia':'sobrepeso';
+else c=i<16?'magreza grave':i<17?'magreza moderada':i<18.5?'magreza leve':i<25?'eutrofia':i<30?'sobrepeso':i<35?'obesidade I':i<40?'obesidade II':'obesidade III';
+document.getElementById('imc').textContent=f(i,1);document.getElementById('cl').textContent=c;
+var pi=ia*a*a;document.getElementById('pi').textContent=f(pi,1)+' kg';
+var ad=p/pi*100;document.getElementById('ad').textContent=f(ad,0)+'%';
+document.getElementById('adc').textContent=ad<70?'desnutrição grave':ad<80?'desnutrição moderada':ad<90?'desnutrição leve':ad<=110?'eutrofia':ad<=120?'sobrepeso':'obesidade'}
+['pa','al','id','ia'].forEach(function(x){var e=document.getElementById(x);e.oninput=up;e.onchange=up});up();
+})();
+window.FLASH=[
+["Antropometria","Medidas sistemáticas e padronizadas do corpo, com valores de referência."],
+["Medida primária × secundária","Peso/estatura × combinações como o IMC."],
+["Método direto","Dissecação de cadáver."],
+["Métodos indiretos","Hidrostática, BOD POD, DEXA, tomografia, ressonância."],
+["Duplamente indiretos","Dobras, perímetros, bioimpedância."],
+["DEXA","Separa mineral ósseo, gordura e massa magra; pressupõe hidratação constante."],
+["BOD POD","Deslocamento de ar; sala 21–27 °C, umidade 20–70%."],
+["Massa magra × livre de gordura","Massa magra inclui gordura essencial; a livre de gordura não."],
+["Adipômetro","10 g/mm², até 40 mm, divisões 0,2 mm, calibrar anualmente."],
+["Fita métrica ideal","Inextensível, < 7 mm de largura, ≥ 4 cm antes do zero, retrátil."],
+["Plano de Frankfurt","Posição da cabeça para medir a estatura (olhar reto)."],
+["ISAK","Sociedade que padroniza as medidas antropométricas."],
+["Adequação do peso","Peso atual ÷ peso ideal × 100; > 120% = obesidade."]];
+window.QUIZ=[
+{p:"Dobras cutâneas são um método…",o:["Direto","Indireto","Duplamente indireto","Laboratorial padrão-ouro"],c:2,e:"Prático, barato, validado contra métodos indiretos."},
+{p:"Por que os métodos indiretos são importantes mesmo sendo caros?",o:["Porque são os únicos válidos","Porque servem para validar os duplamente indiretos","Porque dispensam calibração","Porque medem em cadáveres"],c:1,e:"As equações de dobras e bioimpedância nascem deles."},
+{p:"A pressão correta do adipômetro é…",o:["10 g/mm²","10 kg","1 g/mm","100 g/cm"],c:0,e:"Pressão constante por área."},
+{p:"Uma limitação do DEXA é…",o:["Não medir osso","Pressupor hidratação constante da massa magra","Ser impreciso","Exigir mergulho"],c:1,e:"Variações de água afetam a estimativa."},
+{p:"Mulher de 1,60 m e 65 kg, peso ideal 53 kg. Adequação ≈",o:["81%","100%","~123% (obesidade)","65%"],c:2,e:"65 ÷ 53 × 100."},
+{p:"Qual atitude mais estraga a comparação entre avaliações?",o:["Usar o mesmo avaliador","Mudar roupa, horário e aparelho a cada vez","Calibrar a balança","Anotar com cuidado"],c:1,e:"Padronização é tudo."},
+{p:"Massa magra difere da massa livre de gordura porque…",o:["Inclui a gordura essencial","Inclui a gordura de reserva","Exclui o osso","São idênticas"],c:0,e:"A livre de gordura exclui todo lipídio."}];
+</script>
+<script src="app.js"></script>
+</body></html>

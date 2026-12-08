@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 2 · Pontos antropométricos e dobras cutâneas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:640px){.calc{grid-template-columns:1fr 1fr}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.9em;gap:4px}
+.calc input,.calc select{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}@media(max-width:640px){.res{grid-template-columns:1fr}}
+.res div{border-radius:12px;padding:12px;background:#fff6ef;border:1.5px solid #ffd2b5}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.6em;color:var(--or)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.g3{grid-template-columns:1fr}}
+.g3 .box{margin:0}
+.steps{display:grid;gap:8px;counter-reset:s;margin:10px 0}
+.steps div{padding:10px 12px 10px 46px;border:1.5px solid #e4e4e4;border-radius:12px;position:relative}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--or);color:#fff;font-weight:700;text-align:center;line-height:24px}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Composição Corporal</a><span class="sp"></span><b>Aula 2 de 6</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Composição Corporal · Aula 2</div>
+<h1>Pontos antropométricos e dobras cutâneas</h1>
+<p class="lead">Posição anatômica, planos e termos de direção; os pontos anatômicos do padrão ISAK e onde fica cada dobra; a técnica da pinça; indicadores do braço (DCT, CMB, AMB); e como escolher e usar as equações de % de gordura.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 380" role="img" aria-label="Silhueta em vista anterior com os locais das dobras cutâneas: peitoral, axilar média, tríceps e bíceps no braço, subescapular nas costas, supra-ilíaca, abdominal, coxa e panturrilha medial">
+<g fill="none" stroke="currentColor" stroke-width="2.5" opacity=".55">
+<circle cx="260" cy="40" r="24"/>
+<path d="M260 64 L260 74 M215 84 C 235 74, 285 74, 305 84 L320 180 L300 182 L290 110 L288 200 C 290 230, 285 250, 282 262 L292 370 L270 370 L260 270 L250 370 L228 370 L238 262 C 235 250, 230 230, 232 200 L230 110 L220 182 L200 180 Z"/>
+</g>
+<g font-size="12" font-weight="700">
+<circle cx="245" cy="104" r="6" fill="#ff6b1a"/><text x="140" y="100" fill="#ff6b1a">Peitoral</text><line x1="190" y1="97" x2="239" y2="103" stroke="#ff6b1a"/>
+<circle cx="292" cy="132" r="6" fill="#7a3cf0"/><text x="340" y="128" fill="#7a3cf0">Axilar média</text><line x1="298" y1="131" x2="338" y2="126" stroke="#7a3cf0"/>
+<circle cx="211" cy="140" r="6" fill="#2f5fd0"/><text x="110" y="145" fill="#2f5fd0">Bíceps / tríceps</text><line x1="205" y1="141" x2="200" y2="141" stroke="#2f5fd0"/>
+<circle cx="276" cy="190" r="6" fill="#c62839"/><text x="340" y="185" fill="#c62839">Abdominal</text><line x1="282" y1="189" x2="338" y2="183" stroke="#c62839"/>
+<circle cx="290" cy="215" r="6" fill="#f0a030"/><text x="340" y="215" fill="#f0a030">Supra-ilíaca / supraespinal</text><line x1="296" y1="215" x2="338" y2="212" stroke="#f0a030"/>
+<circle cx="272" cy="292" r="6" fill="#1a8a3a"/><text x="340" y="292" fill="#1a8a3a">Coxa</text><line x1="278" y1="292" x2="338" y2="290" stroke="#1a8a3a"/>
+<circle cx="243" cy="335" r="6" fill="#888"/><text x="110" y="338" fill="#666">Panturrilha medial</text><line x1="210" y1="335" x2="237" y2="335" stroke="#888"/>
+<text x="110" y="60" fill="currentColor" font-weight="400">Subescapular: costas,</text><text x="110" y="76" fill="currentColor" font-weight="400">2 cm abaixo da escápula</text>
+</g></svg>
+<figcaption>Todas as medidas do lado <b>direito</b>. Marque todos os pontos primeiro, meça depois.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#posicao">Posição e planos</a><a href="#termos">Termos de direção</a><a href="#pontos">Pontos ISAK</a><a href="#tecnica">Técnica da dobra</a><a href="#locais">Locais das dobras</a><a href="#braco">Indicadores do braço</a><a href="#equacoes">Equações</a><a href="#calc">Calculadora</a><a href="#classif">Classificação</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Tudo parte da <b>posição anatômica</b>. Os pontos ISAK (acromial, radial, subescapular, mesoesternal, iliocristal, iliospinal, trocantérico, tibial lateral, patelar…) são saliências ósseas palpadas e marcadas antes de medir. A dobra é uma <b>pinça de pele + gordura</b> (sem músculo), lado direito, adipômetro 1 cm do dedo, leitura após ~2 s, medidas em <b>ciclos</b>. As equações dão <b>densidade</b> → % de gordura por <b>Siri</b> ou <b>Brozek</b>; escolha a equação feita para uma população parecida com seu avaliado.</div>
+
+<h2 id="posicao">Posição anatômica, planos e eixos</h2>
+<div class="g3">
+<div class="box"><b class="t">Plano sagital (mediano)</b>Divide em direita e esquerda. Eixo <b>látero-lateral</b>. Movimentos: <b>flexão e extensão</b>.</div>
+<div class="box"><b class="t">Plano frontal (coronal)</b>Divide em anterior e posterior. Eixo <b>ântero-posterior</b>. Movimentos: <b>abdução e adução</b>.</div>
+<div class="box"><b class="t">Plano transverso (horizontal)</b>Divide em superior e inferior. Eixo <b>longitudinal</b> (crânio-caudal). Movimentos: <b>rotações</b>.</div></div>
+<p>O plano mediano é o sagital que passa exatamente no meio (metades simétricas); os demais sagitais são paralelos a ele. Posição anatômica: em pé, olhar à frente, braços ao lado do corpo com palmas para a frente, pés paralelos.</p>
+<div class="box prof"><b class="t">Leitura crítica</b>No áudio, os movimentos do plano transverso saíram trocados (“adução e abdução”). No transverso, os movimentos são de <b>rotação</b> (medial/lateral, e no tronco, rotação).</div>
+
+<h2 id="termos">Termos de direção</h2>
+<div class="scroll"><table><tr><th>Par</th><th>Significado</th><th>Exemplo</th></tr>
+<tr><td>Anterior (ventral) × posterior (dorsal)</td><td>À frente × atrás do plano frontal</td><td>Bíceps é anterior; tríceps, posterior</td></tr>
+<tr><td>Superior (cranial) × inferior (caudal)</td><td>Mais perto da cabeça × dos pés</td><td>Ombro é superior ao cotovelo</td></tr>
+<tr><td>Medial × lateral</td><td>Perto × longe do plano mediano</td><td>Epicôndilo lateral do úmero</td></tr>
+<tr><td>Proximal × distal</td><td>Perto × longe da raiz do membro</td><td>Bíceps: origem proximal no processo coracoide; inserção distal na tuberosidade do rádio</td></tr>
+<tr><td>Superficial × profundo</td><td>Perto × longe da superfície</td><td>Músculos profundos do dorso</td></tr>
+<tr><td>Interno × externo</td><td>Para dentro × para fora de uma cavidade</td><td>Intercostais externos</td></tr></table></div>
+
+<h2 id="pontos">Pontos anatômicos (padrão ISAK)</h2>
+<p>São <b>saliências ósseas</b> palpáveis. Palpe com polegar e indicador, com o dedo a ~90° da pele, e marque com caneta dermográfica (traço de ~0,5 cm). Em pessoas com muita gordura a localização é mais difícil — anatomia bem estudada ajuda.</p>
+<div class="scroll"><table><tr><th>Ponto</th><th>Onde</th><th>Serve para</th></tr>
+<tr><td><b>Acromial</b></td><td>Borda superior e mais lateral do acrômio</td><td>Ponto médio do braço</td></tr>
+<tr><td><b>Radial</b></td><td>Borda proximal e lateral da cabeça do rádio</td><td>Ponto médio do braço</td></tr>
+<tr><td><b>Acromial-radial médio</b></td><td>Meio da distância acromial–radial (medir sem contornar o braço com a fita)</td><td>Perímetro do braço, dobras de tríceps e bíceps</td></tr>
+<tr><td><b>Subescapular</b></td><td>Ângulo inferior da escápula (levar o braço para trás ajuda a achar)</td><td>Dobra subescapular</td></tr>
+<tr><td><b>Mesoesternal</b></td><td>Esterno, na altura da 4ª articulação costoesternal</td><td>Perímetro do tórax</td></tr>
+<tr><td><b>Iliocristal</b></td><td>Ponto mais lateral da crista ilíaca</td><td>Dobra de crista ilíaca/supra-ilíaca</td></tr>
+<tr><td><b>Iliospinal</b></td><td>Ponta inferior da espinha ilíaca ântero-superior</td><td>Dobra supraespinal</td></tr>
+<tr><td><b>Trocantérico</b></td><td>Ponto mais superior do trocânter maior do fêmur</td><td>Comprimentos e ponto médio da coxa</td></tr>
+<tr><td><b>Tibial lateral</b></td><td>Borda superior e lateral da cabeça da tíbia</td><td>Ponto médio da coxa</td></tr>
+<tr><td><b>Patelar</b></td><td>Borda superior da patela (sentado, joelho a 90°)</td><td>Dobra da coxa</td></tr></table></div>
+<p>Outras referências citadas: acropódio (ponta do pé), dactílio (ponta do dedo médio), glabela, orbital, trágio (com o orbital, forma o <b>plano de Frankfurt</b>), pternion (ponto mais posterior do calcanhar), linha axilar média, prega inguinal.</p>
+
+<h2 id="tecnica">Técnica da dobra cutânea</h2>
+<div class="steps">
+<div>Conferir o adipômetro (zero, calibração) e <b>marcar todos os pontos</b> do lado direito.</div>
+<div>Pinçar <b>pele + gordura</b> com polegar e indicador (dorso da mão voltado para o avaliador), sem pegar músculo e sem pegar mais do que o necessário.</div>
+<div>Aplicar o adipômetro a <b>~1 cm</b> dos dedos, perpendicular à dobra, com o visor voltado para você, <b>sem soltar a pinça</b>.</div>
+<div>Ler após <b>~2 segundos</b> (o tecido comprime).</div>
+<div>Medir em <b>ciclos</b> (abdominal → coxa → subescapular → … → volta à abdominal), não três vezes seguidas no mesmo ponto: a pele se recupera entre as medidas.</div></div>
+<ul><li>Evitar medir após treino, sauna, banho ou creme (alteram fluxo sanguíneo e deixam a pele escorregadia).</li>
+<li>Erro técnico de medida aceitável: <b>&lt; 5%</b> para dobras — exige treino do avaliador.</li></ul>
+<div class="g3">
+<div class="box"><b class="t">Vantagens</b>Portátil, fácil, não invasivo, baixo custo, quase sem preparo.</div>
+<div class="box"><b class="t">Desvantagens</b>Depende da padronização e prática do avaliador; adipômetro calibrado; difícil em <b>obesos</b> (dobra não se destaca e passa da abertura).</div>
+<div class="box"><b class="t">Não mede</b>A gordura <b>visceral</b> — só a subcutânea.</div></div>
+
+<h2 id="locais">Onde fica cada dobra</h2>
+<div class="scroll"><table><tr><th>Dobra</th><th>Local e direção</th></tr>
+<tr><td><b>Tríceps</b></td><td>Face posterior do braço, no nível do ponto acromial-radial médio; vertical</td></tr>
+<tr><td><b>Bíceps</b></td><td>Face anterior, mesmo nível; vertical</td></tr>
+<tr><td><b>Subescapular</b></td><td>2 cm abaixo do ângulo inferior da escápula, oblíqua a ~45° (seguindo as costelas)</td></tr>
+<tr><td><b>Peitoral</b></td><td>Diagonal, entre a prega axilar anterior e o mamilo</td></tr>
+<tr><td><b>Axilar média</b></td><td>Linha axilar média, na altura do processo xifoide; braço afastado/flexionado, sem inclinar o tronco</td></tr>
+<tr><td><b>Supra-ilíaca / crista ilíaca</b></td><td>Logo acima do iliocristal (oblíqua); braço cruzado à frente</td></tr>
+<tr><td><b>Supraespinal</b></td><td>Interseção da linha iliospinal–borda axilar anterior com a horizontal da crista ilíaca</td></tr>
+<tr><td><b>Abdominal</b></td><td>5 cm à direita da cicatriz umbilical; vertical; abdome relaxado, respiração normal</td></tr>
+<tr><td><b>Coxa</b></td><td>Sentado, joelho a 90°: ponto médio entre a prega inguinal e o patelar; ajuda de um assistente em dobras grossas</td></tr>
+<tr><td><b>Panturrilha medial</b></td><td>Face medial, no nível da maior circunferência; vertical; joelho a 90° com o pé apoiado</td></tr></table></div>
+<div class="box prof"><b class="t">Atenção aos protocolos</b>Supra-ilíaca, abdominal e axilar têm pequenas variações de local entre protocolos (ISAK, Jackson & Pollock etc.). Use <b>o local descrito pela equação</b> que você vai aplicar — e mantenha sempre o mesmo.</div>
+
+<h2 id="braco">Indicadores do braço (uso clínico)</h2>
+<div class="scroll"><table><tr><th>Indicador</th><th>Cálculo</th><th>Leitura</th></tr>
+<tr><td><b>Dobra do tríceps (DCT)</b></td><td>Adequação = DCT ÷ DCT do P50 × 100</td><td>Percentil: &lt; P5 baixo; P5–P95 adequado; &gt; P95 excesso. Fisiculturista em off: ~5–6 mm (abaixo de P5 sem ser doença)</td></tr>
+<tr><td><b>Circunferência muscular do braço (CMB)</b></td><td>CMB (cm) = CB − π × DCT (cm)</td><td>Reserva de proteína muscular. Adequação &lt; 70% grave; 70–80 moderada; 80–90 leve; ≥ 90 eutrofia</td></tr>
+<tr><td><b>Área muscular do braço corrigida (AMBc)</b></td><td>[(CB − π×DCT)² ÷ 4π] − 10 (homens) ou − 6,5 (mulheres), em cm²</td><td>Reflete melhor as mudanças de massa muscular. ≥ P15 normal; P5–P15 depleção leve/moderada; &lt; P5 grave</td></tr></table></div>
+<div class="calc">
+<label>CB — circunferência do braço (cm)<input type="number" id="cb" value="26" step="0.1"></label>
+<label>DCT — dobra do tríceps (mm)<input type="number" id="dct" value="25" step="0.5"></label>
+<label>CMB do P50 (tabela, cm)<input type="number" id="p50" value="21.8" step="0.1"></label></div>
+<div class="res"><div>CMB<b id="cmb">18,1 cm</b></div><div>Adequação CMB<b id="acmb">83%</b><span id="ccmb"></span></div><div>AMB corrigida (mulher)<b id="amb">19,7 cm²</b></div></div>
+<p class="src">Exemplo da aula: CB 26 cm e DCT 25 mm → CMB ≈ 18 cm → adequação ≈ 83% → desnutrição leve. O valor do P50 depende de sexo e idade (tabela de Frisancho); ajuste no campo.</p>
+
+<h2 id="equacoes">Equações: densidade → % de gordura</h2>
+<p>A escolha da equação deve seguir as características da <b>população</b> em que ela foi criada (sexo, idade, etnia, nível de treinamento). Usar equação de sedentários em atleta (ou vice-versa) sub ou superestima.</p>
+<div class="scroll"><table><tr><th>Equação</th><th>População</th><th>Dobras</th></tr>
+<tr><td><b>Durnin & Womersley (1974)</b></td><td>~480 pessoas de 16–72 anos, maioria sedentária</td><td>4: bíceps, tríceps, subescapular, supra-ilíaca</td></tr>
+<tr><td><b>Jackson & Pollock (1978) / Jackson, Pollock & Ward (1980)</b></td><td>Homens 18–61; mulheres 18–55</td><td>3 ou 7 dobras + idade (muito usada em academia; não foi feita em atletas)</td></tr>
+<tr><td><b>Faulkner (1968)</b></td><td>Adaptação de Yuhasz (atletas)</td><td>4: tríceps, subescapular, supra-ilíaca, abdominal → % direto: 5,783 + 0,153 × Σ4</td></tr>
+<tr><td><b>Guedes (1985)</b></td><td>Brasileiros, 18–30 anos</td><td>Homens: tríceps, supra-ilíaca, abdominal; mulheres: subescapular, supra-ilíaca, coxa</td></tr>
+<tr><td><b>Petroski (1995)</b></td><td>Brasileiros adultos</td><td>4 dobras + idade</td></tr>
+<tr><td><b>Evans</b></td><td>Atletas</td><td>3 ou 7 dobras, por sexo</td></tr>
+<tr><td><b>Slaughter (1988)</b></td><td>Crianças e adolescentes 8–18</td><td>Tríceps + subescapular (ou panturrilha), por sexo, maturação e etnia</td></tr>
+<tr><td>Idosos</td><td>Equações específicas (ex.: Visser, ~67 anos)</td><td>4 dobras</td></tr></table></div>
+<div class="g3">
+<div class="box"><b class="t">Siri</b>%G = (495 ÷ D) − 450</div>
+<div class="box"><b class="t">Brozek</b>%G = (457 ÷ D) − 414,2</div>
+<div class="box"><b class="t">Lohman</b>Constantes ajustadas por idade (crianças/adolescentes)</div></div>
+
+<h2 id="calc">Calculadora: Jackson & Pollock 3 dobras + Siri</h2>
+<div class="calc">
+<label>Sexo<select id="sx"><option value="m">Homem (peitoral, abdominal, coxa)</option><option value="f">Mulher (tríceps, supra-ilíaca, coxa)</option></select></label>
+<label>Idade (anos)<input type="number" id="ida" value="25"></label>
+<label>Dobra 1 (mm)<input type="number" id="d1" value="8" step="0.5"></label>
+<label>Dobra 2 (mm)<input type="number" id="d2" value="14" step="0.5"></label>
+<label>Dobra 3 (mm)<input type="number" id="d3" value="12" step="0.5"></label>
+<label>Peso (kg)<input type="number" id="pe" value="80" step="0.1"></label></div>
+<div class="res"><div>Densidade<b id="den">—</b></div><div>% gordura (Siri)<b id="pg">—</b><span id="pgc"></span></div><div>Massa gorda / livre<b id="mg">—</b></div></div>
+
+<h2 id="classif">Classificação do % de gordura</h2>
+<div class="scroll"><table><tr><th>Categoria (ACE)</th><th>Homens</th><th>Mulheres</th></tr>
+<tr><td>Gordura essencial</td><td>2–5%</td><td>10–13%</td></tr>
+<tr><td>Atletas</td><td>6–13%</td><td>14–20%</td></tr>
+<tr><td>Fitness</td><td>14–17%</td><td>21–24%</td></tr>
+<tr><td>Média</td><td>18–24%</td><td>25–31%</td></tr>
+<tr><td>Obesidade</td><td>≥ 25%</td><td>≥ 32%</td></tr></table></div>
+<p>Há várias tabelas (Pollock & Wilmore por idade, ACE, normas policiais/militares). São referências, não verdade absoluta: % muito baixo não é sinônimo de saúde.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Equação certa para a pessoa certa.</b> A dobra mede só a gordura de baixo da pele; a equação “adivinha” o resto com base na população em que foi criada.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-01.html"><small>Anterior</small>Aula 1 — Introdução</a><a href="aula-03.html"><small>Próxima</small>Aula 3 — Circunferências, diâmetros e comprimentos</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Lucas). Coeficientes de Jackson & Pollock e fórmulas de Siri/Brozek conforme a literatura clássica.</p>
+</main>
+<script>
+(function(){
+function f(v,d){return v.toFixed(d).replace('.',',')}
+function br(){var cb=+document.getElementById('cb').value,d=(+document.getElementById('dct').value)/10,p=+document.getElementById('p50').value;var c=cb-Math.PI*d,a=c/p*100,amb=c*c/(4*Math.PI)-6.5;
+document.getElementById('cmb').textContent=f(c,1)+' cm';document.getElementById('acmb').textContent=f(a,0)+'%';
+document.getElementById('ccmb').textContent=a<70?'desnutrição grave':a<80?'desnutrição moderada':a<90?'desnutrição leve':'eutrofia';
+document.getElementById('amb').textContent=f(amb,1)+' cm²'}
+['cb','dct','p50'].forEach(function(i){document.getElementById(i).oninput=br});br();
+function jp(){var s=document.getElementById('sx').value,id=+document.getElementById('ida').value,S=(+document.getElementById('d1').value)+(+document.getElementById('d2').value)+(+document.getElementById('d3').value),pe=+document.getElementById('pe').value,D;
+if(s==='m')D=1.10938-0.0008267*S+0.0000016*S*S-0.0002574*id;else D=1.0994921-0.0009929*S+0.0000023*S*S-0.0001392*id;
+var g=495/D-450;document.getElementById('den').textContent=D.toFixed(4).replace('.',',');document.getElementById('pg').textContent=f(g,1)+'%';
+var c;if(s==='m')c=g<6?'abaixo do essencial/atleta extremo':g<14?'atleta':g<18?'fitness':g<25?'média':'obesidade';else c=g<14?'abaixo do atleta':g<21?'atleta':g<25?'fitness':g<32?'média':'obesidade';
+document.getElementById('pgc').textContent=c+' (ACE) · Σ3 = '+f(S,1)+' mm';
+document.getElementById('mg').textContent=f(pe*g/100,1)+' / '+f(pe*(1-g/100),1)+' kg'}
+['sx','ida','d1','d2','d3','pe'].forEach(function(i){var e=document.getElementById(i);e.oninput=jp;e.onchange=jp});jp();
+})();
+window.FLASH=[
+["Plano sagital","Direita × esquerda; eixo látero-lateral; flexão/extensão."],
+["Plano frontal","Anterior × posterior; eixo ântero-posterior; abdução/adução."],
+["Plano transverso","Superior × inferior; eixo longitudinal; rotações."],
+["Proximal × distal","Perto × longe da raiz do membro."],
+["Acromial-radial médio","Ponto do perímetro do braço e das dobras de tríceps e bíceps."],
+["Subescapular","2 cm abaixo do ângulo inferior da escápula, oblíqua 45°."],
+["Abdominal (ISAK)","5 cm à direita do umbigo, vertical."],
+["Técnica da pinça","Pele + gordura, adipômetro a 1 cm, leitura em ~2 s, em ciclos."],
+["Lado das medidas","Sempre o direito."],
+["CMB","CB − π × DCT (cm)."],
+["Siri","%G = 495/D − 450."],
+["Brozek","%G = 457/D − 414,2."],
+["Guedes","Equação brasileira, 18–30 anos."],
+["Slaughter","Crianças e adolescentes 8–18 anos."]];
+window.QUIZ=[
+{p:"Abdução e adução acontecem no plano…",o:["Sagital","Frontal","Transverso","Mediano"],c:1,e:"Eixo ântero-posterior."},
+{p:"A dobra subescapular é medida…",o:["Na borda do acrômio","2 cm abaixo do ângulo inferior da escápula, oblíqua","5 cm do umbigo","Na axila"],c:1,e:"Seguindo a direção das costelas."},
+{p:"Por que medir em ciclos e não 3 vezes seguidas no mesmo ponto?",o:["Para ganhar tempo","Para a pele e o tecido se recuperarem da compressão","Porque a ISAK proíbe repetir","Não faz diferença"],c:1,e:"Compressões seguidas reduzem a dobra."},
+{p:"Densidade corporal 1,060 pela equação de Siri ≈",o:["6,9%","16,9%","26,9%","10%"],c:1,e:"495/1,060 − 450 ≈ 16,9%."},
+{p:"Qual equação é mais indicada para um universitário brasileiro de 22 anos?",o:["Slaughter","Guedes","Equação de idosos","Nenhuma"],c:1,e:"Criada com brasileiros de 18–30 anos."},
+{p:"Limitação importante das dobras:",o:["Medem gordura visceral demais","Não medem gordura visceral e são difíceis em obesos","São caras","Exigem jejum de 12 h"],c:1,e:"Só subcutânea; dobra pode não caber no adipômetro."},
+{p:"CB 26 cm e DCT 25 mm. CMB ≈",o:["23,5 cm","18,1 cm","1 cm","26 cm"],c:1,e:"26 − 3,1416 × 2,5."}];
+</script>
+<script src="app.js"></script>
+</body></html>

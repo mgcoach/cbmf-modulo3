@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 1 · Mecânica básica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:700px){.calc{grid-template-columns:1fr 1fr}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.88em;gap:4px}
+.calc input{font:inherit;padding:7px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.calc input[type=range]{padding:0;accent-color:var(--or)}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:700px){.res{grid-template-columns:1fr}}
+.res div{border-radius:12px;padding:11px;background:#fff6ef;border:1.5px solid #ffd2b5;font-size:.9em}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.4em;color:var(--or)}
+.mito{display:grid;gap:10px;margin:12px 0}
+.mito details{border:1.5px solid #e4e4e4;border-radius:14px;padding:10px 14px}
+.mito summary{cursor:pointer;font-weight:700}
+.mito summary::before{content:"✗ ";color:#c62839}
+.mito p{margin:8px 0 2px}.mito p::before{content:"✓ ";color:#1a8a3a;font-weight:700}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.tri .box{margin:0}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 1 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 1</div>
+<h1>Mecânica básica: o que todo treinador precisa saber antes de corrigir um exercício</h1>
+<p class="lead">Leis de Newton, força resultante, torque, vantagem mecânica, tipos de resistência e polias. E as “regras de academia” que caem por terra quando você aplica física de verdade.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Torque é força vezes braço de momento: a mesma carga gera torques diferentes conforme a distância perpendicular ao eixo">
+<g font-size="13">
+<circle cx="90" cy="150" r="12" fill="#ff6b1a"/><text x="60" y="185" fill="currentColor">Eixo (articulação)</text>
+<line x1="90" y1="150" x2="430" y2="150" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+<line x1="410" y1="150" x2="410" y2="240" stroke="#c62839" stroke-width="4" marker-end="url(#a)"/>
+<text x="420" y="225" fill="#c62839" font-weight="700">F (peso)</text>
+<line x1="90" y1="118" x2="410" y2="118" stroke="#2f5fd0" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="250" y="108" text-anchor="middle" fill="#2f5fd0" font-weight="700">braço de momento (d⊥)</text>
+<line x1="230" y1="150" x2="230" y2="200" stroke="#888" stroke-width="3" marker-end="url(#b)"/><text x="240" y="196" fill="#888">mesma F, d menor</text>
+<text x="260" y="40" text-anchor="middle" fill="currentColor" font-weight="700" font-size="20">Torque = F × d⊥</text>
+<text x="260" y="64" text-anchor="middle" fill="currentColor">sem distância perpendicular, não há torque</text>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62839"/></marker><marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#888"/></marker></defs>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#mitos">Gafes comuns</a><a href="#newton">Leis de Newton</a><a href="#resultante">Força resultante</a><a href="#torque">Torque</a><a href="#vantagem">Vantagem mecânica</a><a href="#resist">Tipos de resistência</a><a href="#polias">Polias e máquinas</a><a href="#remada">Remada cavalinho</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Estamos na Terra: a gravidade acelera tudo para baixo e <b>toda ação tem reação</b>. Uma força só gira uma articulação se tiver <b>distância perpendicular</b> ao eixo (torque = F × d⊥). Acelerar mais exige mais força (F = m·(g + a)). Ângulo articular sozinho não diz nada; “mais peso na máquina” não significa mais estímulo. Antes de dizer que algo está “errado”, olhe forças, braços de momento e como o torque varia ao longo da amplitude.</div>
+
+<h2 id="mitos">Gafes que a mecânica básica desmonta</h2>
+<div class="mito">
+<details open><summary>“Não passe o joelho da ponta do pé e não incline o tronco.”</summary><p>Fazer as duas coisas ao mesmo tempo joga o centro de massa para trás da base de apoio: a pessoa cai. Para inclinar menos o tronco, o joelho <b>precisa</b> avançar. Inclinar mais o tronco aumenta a distância da carga ao quadril e à coluna; avançar o joelho aumenta o braço de momento do joelho.</p></details>
+<details><summary>Rotação externa de ombro com halter e antebraço na vertical.</summary><p>Se a resistência é paralela ao eixo longitudinal do segmento, não há torque para a rotação. O que trabalha ali é outra ação (flexão do cotovelo contra o peso), não os rotadores.</p></details>
+<details><summary>Abdominal com a anilha sobre o peito “para ficar mais difícil”.</summary><p>Com o peso praticamente em cima do eixo da coluna, quase não há braço de momento para ela, logo quase não há torque. Há, sim, momento extensor no <b>ombro</b> — por isso a pessoa “sente o ombro”.</p></details>
+<details><summary>“Hack ou leg press com o calcanhar fora da plataforma lesiona o joelho.”</summary><p>Sobrecarga é princípio de treino, não sinônimo de lesão. Joelho bem flexionado aumenta o braço de momento: fica <b>mais pesado</b> (menos carga possível), não automaticamente perigoso. O momento no joelho depende de onde e como a força de reação é aplicada (componentes vertical e horizontal, atrito), não do calcanhar sair: alguns centímetros de diferença no ponto de contato não definem lesão.</p></details>
+<details><summary>“Na elevação pélvica o torque é zero, porque a barra está sobre o quadril.”</summary><p>Os momentos articulares saem das <b>forças de reação</b> (pés e apoio das costas, 3ª lei de Newton). Estudos com dinâmica inversa e plataformas de força mostram momentos reais em quadril, joelho e tornozelo.</p></details>
+<details><summary>“Quanto mais peso, melhor para hipertrofia.” / “Caneleira é ruim porque vai pouco peso.”</summary><p>Parte da carga do leg press se dissipa nos trilhos; cada equipamento tem sua mecânica. O número de placas não compara estímulos entre exercícios. Uma rosca com caneleira não é pior que com halter do mesmo peso.</p></details>
+<details><summary>“Elevação lateral com cotovelo flexionado é errada porque diminui a alavanca.”</summary><p>Braço de momento menor = torque menor <b>para o mesmo peso</b> — dá para usar mais peso. Além disso, o torque varia menos ao longo do arco, e diminui a desvantagem mecânica justamente onde o ombro é mais fraco (perto de 90° de abdução).</p></details>
+</div>
+
+<h2 id="newton">As 3 leis de Newton na sala de musculação</h2>
+<div class="tri">
+<div class="box"><b class="t">1ª · Inércia</b>A massa da barra mantém seu estado até que uma força a mude. O peso da carga não aumenta quando você cansa.</div>
+<div class="box"><b class="t">2ª · F = m·a</b>Homem de 80 kg: 80 × 9,807 = <b>784,56 N</b> para baixo.</div>
+<div class="box"><b class="t">3ª · Ação e reação</b>O solo devolve a mesma força, dividida entre os pontos de apoio (dois pés ≈ metade cada, oscilando o tempo todo).</div></div>
+
+<h2 id="resultante">Força resultante: aceleração também pesa</h2>
+<p>Para segurar parado, basta igualar o peso. Para levantar, soma-se a força que acelera: <b>F = m·g + m·a</b>.</p>
+<div class="calc">
+<label>Massa (kg)<input type="number" id="m" value="10"></label>
+<label>Gravidade (m/s²)<input type="number" id="g" value="10" step="0.001"></label>
+<label>Aceleração extra (m/s²): <span id="av">2</span><input type="range" id="a" min="0" max="8" step="0.5" value="2"></label>
+<label>&nbsp;<span class="src">Na aula: 10 kg, g ≈ 10 → 100 N parado; a = 2 → 120 N; a = 4 → 140 N.</span></label></div>
+<div class="res"><div>Peso (parado)<b id="fp">—</b></div><div>Força para acelerar<b id="fa">—</b></div><div>Força resultante necessária<b id="fr">—</b></div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Fadiga não aumenta a carga externa.</b> O peso continua o mesmo; o que cai é a sua capacidade de produzir força. A percepção de esforço sobe, a massa não muda.</div>
+
+<h2 id="torque">Torque: a tendência de girar</h2>
+<ul><li><b>Torque (momento)</b> = força × distância perpendicular ao eixo. É uma <b>tendência</b> rotacional: existe mesmo sem movimento.</li>
+<li>Também τ = I·α, com momento de inércia I = m·r². Ao longo do movimento o torque <b>varia com o ângulo</b>: mudar o segmento de posição muda d⊥.</li>
+<li>O torque é máximo quando o segmento fica perpendicular à força (ex.: braço horizontal na elevação lateral com peso livre).</li></ul>
+<div class="calc">
+<label>Carga (kg)<input type="number" id="tm" value="8"></label>
+<label>Distância ao eixo (cm)<input type="number" id="td" value="60"></label>
+<label>Ângulo do segmento com a vertical: <span id="tav">90</span>°<input type="range" id="ta" min="0" max="180" value="90"></label>
+<label>&nbsp;<span class="src">0° = segmento na vertical (paralelo ao peso)</span></label></div>
+<div class="res"><div>d⊥ (braço de momento)<b id="tdp">—</b></div><div>Torque<b id="tt">—</b></div><div>% do máximo<b id="tp">—</b></div></div>
+
+<h2 id="vantagem">Vantagem e desvantagem mecânica</h2>
+<p>Mede a eficiência com que a força move ou estabiliza a carga: <b>VM = braço de força ÷ braço de resistência</b>. Quanto maior, menos esforço por kg. Nos músculos, o braço de força (inserção) costuma ser bem menor que o da resistência externa: trabalhamos em <b>desvantagem mecânica</b>.</p>
+<svg viewBox="0 0 520 170" role="img" aria-label="Deltoide com braço de força de 10 cm: carga a 50 cm dá VM 0,20; carga a 30 cm dá VM 0,33">
+<g font-size="13">
+<text x="130" y="20" text-anchor="middle" fill="currentColor" font-weight="700">Braço estendido</text>
+<circle cx="20" cy="70" r="8" fill="#ff6b1a"/><line x1="20" y1="70" x2="240" y2="70" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+<line x1="20" y1="92" x2="64" y2="92" stroke="#1a8a3a" stroke-width="4"/><text x="20" y="110" fill="#1a8a3a">BF 10 cm</text>
+<line x1="20" y1="128" x2="240" y2="128" stroke="#c62839" stroke-width="4"/><text x="20" y="148" fill="#c62839">BR 50 cm → VM 0,20</text>
+<text x="390" y="20" text-anchor="middle" fill="currentColor" font-weight="700">Cotovelo flexionado</text>
+<circle cx="290" cy="70" r="8" fill="#ff6b1a"/><line x1="290" y1="70" x2="420" y2="70" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+<line x1="290" y1="92" x2="334" y2="92" stroke="#1a8a3a" stroke-width="4"/><text x="290" y="110" fill="#1a8a3a">BF 10 cm</text>
+<line x1="290" y1="128" x2="420" y2="128" stroke="#c62839" stroke-width="4"/><text x="290" y="148" fill="#c62839">BR 30 cm → VM 0,33</text>
+</g></svg>
+<p>O ombro tem pouca capacidade de produzir torque de abdução perto de 90°, que é justamente onde o braço de resistência é maior. Aproximar a carga do eixo (cotovelo flexionado, caneleira, máquina) <b>reduz a desvantagem</b> nesse trecho.</p>
+
+<h2 id="resist">Tipos de resistência</h2>
+<div class="scroll"><table><tr><th>Tipo</th><th>O que acontece</th><th>Exemplos</th></tr>
+<tr><td><b>Constante</b></td><td>A força peso é sempre a mesma; o torque muda porque o ângulo do segmento muda</td><td>Halteres, barras, anilhas</td></tr>
+<tr><td><b>Acomodativa</b></td><td>O equipamento ajusta a resistência à força produzida, com velocidade constante</td><td>Dinamômetro isocinético (pesquisa)</td></tr>
+<tr><td><b>Variável</b></td><td>A força muda ao longo do movimento</td><td>Elásticos, correntes, polias de raio variável (cames)</td></tr></table></div>
+<p>Em máquinas com <b>polia de raio fixo</b>, o cabo puxa sempre perpendicular à alavanca da máquina: força e torque na máquina ficam constantes. Com <b>raio variável</b>, a distância muda e o torque muda junto.</p>
+
+<h2 id="polias">Sistemas de polias e máquinas articuladas</h2>
+<p><b>F = peso ÷ nº de segmentos de corda</b> que sustentam a carga. Mais polias móveis → menos força, mais corda percorrida. Mesmo número de placas pode pesar diferente em máquinas diferentes.</p>
+<div class="calc"><label>Peso das placas (kg)<input type="number" id="pp" value="40"></label><label>Segmentos de corda<input type="number" id="ps" value="2" min="1" max="8"></label><label>&nbsp;<span class="src">Na aula: P/2, P/4, P/8.</span></label><label>Força percebida<b id="pf" style="font-family:Outfit;font-size:1.3em;color:var(--or)">—</b></label></div>
+<p>Em <b>máquinas articuladas</b> com eixo próprio, não basta saber o torque no eixo da máquina: calcule a força que chega à mão e multiplique pela distância até a <b>articulação</b> do aluno.</p>
+
+<h2 id="remada">Exemplo resolvido: remada cavalinho</h2>
+<p>Barra de 2 m e 20 kg (centro de gravidade a 1 m do apoio), anilha de 20 kg na ponta (2 m), mão a 1,8 m. A barra sobe de 0° a 30° enquanto o ombro estende ~0° a 90° (≈ 3° de ombro por grau de barra, aproximação). Pesos ≈ 200 N cada (g ≈ 10).</p>
+<svg viewBox="0 0 520 250" id="grafico" role="img" aria-label="Curvas de força na mão e torque no ombro na remada cavalinho"></svg>
+<p class="src">Laranja: força na mão pelo modelo da planilha da aula, F = (200·cos θ·1 + 200·cos θ·2) ÷ 1,8. Azul: torque no ombro = F × (comprimento do braço × sen φ), com o braço assumido em 0,6 m (ilustrativo). Cinza tracejado: força vertical por equilíbrio de momentos.</p>
+<ul><li>A <b>força na mão</b> no modelo da aula é <b>descendente</b> (cai com a inclinação da barra), mas isso não é o torque no ombro.</li>
+<li>No início o braço está quase alinhado com a força: d⊥ ≈ 0 → torque ≈ 0. À medida que o ombro estende, d⊥ cresce e o torque sobe mesmo com força igual ou menor.</li>
+<li>Resultado: curva de torque <b>ascendente</b>, parecida com outras remadas com peso livre. O fim da amplitude, onde o torque é maior, coincide com onde temos menos capacidade de produzir força.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>Se a força da mão for vertical, o cos θ aparece nos dois lados do equilíbrio de momentos e se cancela: F = (200·1 + 200·2) ÷ 1,8 ≈ <b>333 N em qualquer ângulo</b> (linha cinza). A força só diminuiria se a mão empurrasse em outra direção. A conclusão da aula não muda: o que manda no ombro é o braço de momento, e o torque cresce ao longo da amplitude. O próprio professor avisa que é uma estimativa (sem atrito, relação barra-ombro tratada como linear).</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="index.html"><small>Voltar</small>Índice da matéria</a><a href="aula-02.html"><small>Próxima</small>Aula 2 — Relação força-comprimento</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}function f(x,d){return x.toFixed(d).replace('.',',')}
+function r(){var m=+$('m').value,g=+$('g').value,a=+$('a').value;$('av').textContent=f(a,1);$('fp').textContent=f(m*g,1)+' N';$('fa').textContent=f(m*a,1)+' N';$('fr').textContent=f(m*(g+a),1)+' N'}
+['m','g','a'].forEach(function(i){$(i).oninput=r});r();
+function t(){var m=+$('tm').value,d=+$('td').value/100,a=+$('ta').value;$('tav').textContent=a;var dp=d*Math.sin(a*Math.PI/180);$('tdp').textContent=f(dp*100,1)+' cm';$('tt').textContent=f(m*9.807*dp,1)+' N·m';$('tp').textContent=f(Math.sin(a*Math.PI/180)*100,0)+'%'}
+['tm','td','ta'].forEach(function(i){$(i).oninput=t});t();
+function p(){$('pf').textContent=f(+$('pp').value/Math.max(1,+$('ps').value),1)+' kg'}['pp','ps'].forEach(function(i){$(i).oninput=p});p();
+var W=520,H=250,L=50,R=470,T=20,B=200,s='',F=[],Tq=[];
+for(var k=0;k<=30;k++){var th=k*Math.PI/180,ph=3*k*Math.PI/180,fm=(200*Math.cos(th)*1+200*Math.cos(th)*2)/1.8;F.push(fm);Tq.push(fm*0.6*Math.sin(ph))}
+function x(k){return L+(R-L)*k/30}function yF(v){return B-(B-T)*v/350}function yT(v){return B-(B-T)*v/210}
+s+='<line x1="'+L+'" y1="'+B+'" x2="'+R+'" y2="'+B+'" stroke="#999"/><line x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+B+'" stroke="#ff6b1a"/><line x1="'+R+'" y1="'+T+'" x2="'+R+'" y2="'+B+'" stroke="#2f5fd0"/>';
+for(var k=0;k<=30;k+=10)s+='<text x="'+x(k)+'" y="'+(B+16)+'" font-size="11" text-anchor="middle" fill="currentColor">'+k+'° barra · '+(3*k)+'° ombro</text>';
+[0,100,200,300].forEach(function(v){s+='<text x="'+(L-6)+'" y="'+(yF(v)+4)+'" font-size="10" text-anchor="end" fill="#ff6b1a">'+v+'</text>'});
+[0,100,200].forEach(function(v){s+='<text x="'+(R+6)+'" y="'+(yT(v)+4)+'" font-size="10" fill="#2f5fd0">'+v+'</text>'});
+s+='<line x1="'+L+'" y1="'+yF(333.3)+'" x2="'+R+'" y2="'+yF(333.3)+'" stroke="#888" stroke-dasharray="6 4"/>';
+s+='<polyline fill="none" stroke="#ff6b1a" stroke-width="3" points="'+F.map(function(v,k){return x(k)+','+yF(v)}).join(' ')+'"/>';
+s+='<polyline fill="none" stroke="#2f5fd0" stroke-width="3" points="'+Tq.map(function(v,k){return x(k)+','+yT(v)}).join(' ')+'"/>';
+s+='<text x="'+(L+8)+'" y="'+(T+10)+'" font-size="12" fill="#ff6b1a" font-weight="700">Força na mão (N)</text><text x="'+(R-8)+'" y="'+(T+10)+'" font-size="12" text-anchor="end" fill="#2f5fd0" font-weight="700">Torque no ombro (N·m)</text>';
+s+='<text x="'+(W/2)+'" y="'+(B+36)+'" font-size="12" text-anchor="middle" fill="currentColor">Inclinação da barra / extensão do ombro</text>';
+$('grafico').innerHTML=s;
+})();
+window.FLASH=[
+["Torque","Força × distância perpendicular ao eixo; tendência de rotação."],
+["Outra forma de torque","τ = I·α, com I = m·r²."],
+["Força resultante para levantar","F = m·(g + a)."],
+["Peso de 80 kg","80 × 9,807 ≈ 784,6 N."],
+["Fadiga aumenta a carga?","Não; a massa é a mesma, cai a capacidade de produzir força."],
+["Vantagem mecânica","Braço de força ÷ braço de resistência."],
+["Resistência constante","Peso livre: força igual, torque varia com o ângulo."],
+["Resistência acomodativa","Isocinético: ajusta a resistência à força."],
+["Resistência variável","Elásticos, correntes, cames."],
+["Polias","F = peso ÷ nº de segmentos de corda."],
+["Elevação pélvica tem torque?","Sim: momentos calculados pelas forças de reação."],
+["Remada cavalinho","Torque no ombro ascendente ao longo da extensão."]];
+window.QUIZ=[
+{p:"Pedir “joelho atrás da ponta do pé” e “tronco ereto” no agachamento livre ao mesmo tempo…",o:["É a técnica ideal","Leva o centro de massa para trás da base: a pessoa cai","Protege o joelho e a coluna","Aumenta o torque no tornozelo"],c:1,e:"Um dos dois precisa ceder."},
+{p:"Anilha apoiada sobre o peito no abdominal (perto do eixo da coluna):",o:["Aumenta muito o torque na coluna","Quase não gera torque na coluna, mas gera no ombro","Gera torque só no quadril","Não muda nada"],c:1,e:"Sem braço de momento para a coluna."},
+{p:"10 kg acelerados a 4 m/s² (g ≈ 10). Força necessária:",o:["40 N","100 N","140 N","400 N"],c:2,e:"10 × (10 + 4)."},
+{p:"Braço de força 10 cm e braço de resistência 50 cm. VM =",o:["5","0,5","0,2","0,33"],c:2,e:"10 ÷ 50."},
+{p:"Polia com 4 segmentos sustentando 80 kg: força para levantar ≈",o:["80 kg","40 kg","20 kg","10 kg"],c:2,e:"80 ÷ 4."},
+{p:"Elevação lateral com o cotovelo flexionado…",o:["Está errada","Diminui o torque para o mesmo peso e permite usar mais carga","Aumenta a desvantagem mecânica","Não trabalha o deltoide"],c:1,e:"Não é erro, é outra estratégia."},
+{p:"Elástico é um exemplo de resistência…",o:["Constante","Acomodativa","Variável","Nula"],c:2,e:"A tensão muda com o estiramento."}];
+</script>
+<script src="app.js"></script>
+</body></html>

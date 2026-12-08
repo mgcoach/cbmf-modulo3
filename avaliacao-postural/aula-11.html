@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 11 · Padrões alterados de movimento (parte 2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab input[type=range]{width:100%;accent-color:#ff6b1a}
+.lab label{display:block;font-weight:700;margin:6px 0 2px}
+.grid2{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:14px;align-items:center}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.big{font-family:Outfit,sans-serif;font-size:2rem;font-weight:700}
+.cmp{width:100%;border-collapse:collapse;margin:10px 0}.cmp th,.cmp td{border:1px solid #ffe0cc;padding:8px;text-align:left;vertical-align:top}.cmp th{background:#fff3ea}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 11 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 11</div>
+<h1>Padrões alterados: o joelho</h1>
+<p class="lead">Anatomia e artrocinemática do joelho, ligamentos e meniscos, ângulo Q e alinhamentos — e os quatro desvios: recurvato, flexo, valgo e varo, até a artrose.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Quatro alinhamentos do joelho: valgo, varo, recurvato e flexo">
+<g font-size="13" font-weight="700" stroke-linecap="round">
+<g stroke="#2f5fd0" stroke-width="10"><line x1="40" y1="30" x2="70" y2="140"/><line x1="70" y1="140" x2="50" y2="250"/><line x1="120" y1="30" x2="90" y2="140"/><line x1="90" y1="140" x2="110" y2="250"/></g>
+<g stroke="#c62839" stroke-width="10"><line x1="170" y1="30" x2="160" y2="140"/><line x1="160" y1="140" x2="175" y2="250"/><line x1="240" y1="30" x2="250" y2="140"/><line x1="250" y1="140" x2="235" y2="250"/></g>
+<g stroke="#f0a030" stroke-width="10"><line x1="330" y1="30" x2="320" y2="140"/><line x1="320" y1="140" x2="335" y2="250"/></g>
+<g stroke="#1a8a3a" stroke-width="10"><line x1="430" y1="30" x2="445" y2="140"/><line x1="445" y1="140" x2="432" y2="250"/></g>
+<text x="80" y="275" text-anchor="middle" fill="#2f5fd0">Valgo (X)</text><text x="205" y="275" text-anchor="middle" fill="#c62839">Varo ( )</text>
+<text x="330" y="275" text-anchor="middle" fill="#f0a030">Recurvato</text><text x="440" y="275" text-anchor="middle" fill="#1a8a3a">Flexo</text>
+<text x="380" y="18" text-anchor="middle" fill="currentColor" font-weight="400" font-size="11">vistas de perfil →</text></g>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#anat">Anatomia</a><a href="#lig">Ligamentos e meniscos</a><a href="#q">Ângulo Q</a><a href="#lab">Laboratório</a><a href="#artro">Artrocinemática</a><a href="#desvios">Desvios</a><a href="#artrose">Artrose</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O joelho é uma dobradiça com rotação: tibiofemoral (a “verdadeira”), patelofemoral e tibiofibular. Colaterais seguram valgo (medial) e varo (lateral); cruzados seguram a tíbia para frente (LCA) e para trás (LCP); meniscos distribuem carga. O <b>ângulo Q</b> é maior em mulheres. Desvios: <b>recurvato</b>, <b>flexo</b>, <b>valgo</b> e <b>varo</b> — cada um com padrão próprio de músculos encurtados e fracos.</div>
+
+<h2 id="anat">Anatomia</h2>
+<ul><li>Côndilos femorais medial e lateral (convexos) apoiados no platô tibial (separado pela eminência intercondilar).</li>
+<li>As diferenças entre os côndilos e entre os lados do platô permitem a <b>rotação</b> que acompanha a flexão.</li></ul>
+
+<h2 id="lig">Ligamentos e meniscos</h2>
+<div class="duo">
+<div class="box"><b class="t">Colaterais</b><b>Medial</b>: resiste ao valgo e ajuda a controlar rotações; tenso em extensão, encurta ~17% na flexão completa. <b>Lateral</b>: resiste ao <b>varo</b>; tenso em extensão, encurta ~25% na flexão.</div>
+<div class="box"><b class="t">Cruzados</b><b>LCA</b>: impede a tíbia de ir para frente; tensiona mais com rotação interna. <b>LCP</b>: impede a tíbia de ir para trás. Fibras diferentes tensionam em ângulos diferentes.</div></div>
+<p><b>Meniscos</b>: fibrocartilagens em “C” que aumentam a área de contato, distribuem forças, absorvem impacto e ajudam na lubrificação.</p>
+
+<h2 id="q">Ângulo Q e alinhamentos</h2>
+<p>Ângulo entre a linha espinha ilíaca anterossuperior → centro da patela e a linha centro da patela → tuberosidade da tíbia. Referências da aula: ~15° em mulheres, ~10–15° em homens. Pelve feminina mais larga e curta (canal de parto) tende a aumentar o ângulo — avalie quadril, altura e proporções antes de rotular “valgo”. Patela centrada no sulco troclear e tíbia paralela à linha mecânica.</p>
+
+<h2 id="lab">Laboratório: ângulo Q</h2>
+<div class="lab">
+<div class="grid2"><svg viewBox="0 0 260 300" id="qs"></svg>
+<div><label>Largura da pelve (posição da espinha ilíaca)</label><input type="range" id="pw" min="0" max="60" value="25">
+<label>Posição da tuberosidade da tíbia</label><input type="range" id="tt" min="-10" max="20" value="4">
+<div class="big" id="qv"></div><p id="qt"></p></div></div>
+</div>
+
+<h2 id="artro">Artrocinemática</h2>
+<ul><li>Cadeia fechada, início da flexão: côndilo medial <b>rola</b> nos primeiros 10–15°, o lateral até ~20°; depois predominam <b>deslizamentos</b>.</li>
+<li>Últimos ~20° de extensão: <b>rotação</b> (“parafusamento”) — em cadeia fechada, o fêmur roda internamente sobre a tíbia.</li>
+<li>Patela: na flexão desce, vai para trás e medializa; na extensão sobe, anterioriza e lateraliza.</li></ul>
+
+<h2 id="desvios">Os quatro desvios</h2>
+<table class="cmp">
+<tr><th>Desvio</th><th>Como se vê</th><th>Encurtados / hiperativos</th><th>Fracos / alongados</th></tr>
+<tr><td><b style="color:#f0a030">Recurvato</b></td><td>Perfil: joelho atrás da linha de prumo; comum com hipermobilidade (crianças); pelve em anteversão.</td><td>Sóleo, reto femoral</td><td>Isquiotibiais, tibial anterior, abdome inferior</td></tr>
+<tr><td><b style="color:#1a8a3a">Flexo</b></td><td>Perfil: joelho levemente dobrado; pode associar-se a varo.</td><td>Isquiotibiais, tríceps sural, reto abdominal inferior</td><td>Reto femoral (distal), iliopsoas, TFL, sartório</td></tr>
+<tr><td><b style="color:#2f5fd0">Valgo</b></td><td>Frente: joelhos para dentro (“X”); mais comum em mulheres; pé pronado no adquirido.</td><td>Rotadores internos do quadril (glúteo mínimo, TFL, fibras anteriores do médio), adutores</td><td>Rotadores externos, fibras posteriores do glúteo médio</td></tr>
+<tr><td><b style="color:#c62839">Varo</b></td><td>Frente: joelhos afastados (“perna de cowboy”); comum em homens e jogadores de futebol.</td><td>Banda iliotibial tensa (dor lateral, pata de ganso)</td><td>—</td></tr>
+</table>
+<p>Cargas: no valgo, o contato lateral do joelho aumenta ~50% com 2,5° e ~75% com 5° de inclinação; no varo, o contato medial aumenta ~70% e ~90%. Desvios estruturais costumam ter uma <b>parte funcional</b> que pode melhorar.</p>
+
+<h2 id="artrose">Artrose do joelho</h2>
+<p>Desgaste da cartilagem com dor, rigidez, inchaço e perda de função; fatores de risco: idade, obesidade, lesões prévias, genética. Para a aula, melhorar alinhamento e cargas vem antes de suplemento ou remédio.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Medial segura o X, lateral segura o ( )”</b> — colateral medial contra valgo, lateral contra varo. <b>“LCA = Anterior: tíbia para frente.”</b></div>
+<div class="box prof"><b class="t">Leitura crítica</b>A aula troca alguns termos (colateral lateral “contra valgo”, LCA × LCP): o certo está acima. Na literatura clássica, a <b>coxa vara</b> (ângulo colo-diáfise menor) se associa ao joelho <b>valgo</b> e a <b>coxa valga</b> ao <b>varo</b> — o inverso do dito. Em crianças, varo até ~2 anos e valgo até ~6–7 anos são fisiológicos; não há boa evidência de que sentar em “W” ou usar andador cause valgo/varo (o andador é desaconselhado por risco de acidentes). A banda iliotibial é rígida demais para ser “solta” ou alongada de forma relevante. E artrose não regride: <b>exercício é tratamento de primeira linha</b>; colágeno e glicosamina têm evidência fraca.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-10.html"><small>Anterior</small>Aula 10 — Padrões alterados (parte 1)</a><a href="aula-12.html"><small>Próxima</small>Aula 12 — Padrões alterados (parte 3)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var pw=document.getElementById('pw'),tt=document.getElementById('tt');
+function u(){var ax=150-(+pw.value)*1.6,ay=30,px=150,py=190,tx=150+(+tt.value),ty=260;
+var a1=Math.atan2(py-ay,px-ax),a2=Math.atan2(ty-py,tx-px),q=Math.abs((a2-a1)*180/Math.PI);q=Math.round(q*10)/10;
+var ex=px+(px-ax)*0.4,ey=py+(py-ay)*0.4,c=q<10?'#2f5fd0':q<=17?'#1a8a3a':'#c62839';
+var h='<path d="M'+(ax-25)+' 20 Q150 0 '+(300-ax+25)+' 20 L'+(300-ax)+' 70 L'+(ax)+' 70 Z" fill="#efe6df" stroke="#d6c9bf"/>';
+h+='<line x1="'+ax+'" y1="'+ay+'" x2="'+px+'" y2="'+py+'" stroke="#e8ddd5" stroke-width="26" stroke-linecap="round"/><line x1="'+px+'" y1="'+py+'" x2="'+tx+'" y2="290" stroke="#e8ddd5" stroke-width="20" stroke-linecap="round"/>';
+h+='<line x1="'+ax+'" y1="'+ay+'" x2="'+ex+'" y2="'+ey+'" stroke="#2f5fd0" stroke-width="3" stroke-dasharray="6 4"/><line x1="'+px+'" y1="'+py+'" x2="'+tx+'" y2="'+ty+'" stroke="#c62839" stroke-width="3"/>';
+h+='<circle cx="'+ax+'" cy="'+ay+'" r="6" fill="#2f5fd0"/><circle cx="'+px+'" cy="'+py+'" r="9" fill="#ff6b1a"/><circle cx="'+tx+'" cy="'+ty+'" r="6" fill="#c62839"/>';
+h+='<text x="'+(ax+10)+'" y="'+(ay+20)+'" font-size="11" font-weight="700" fill="#2f5fd0">EIAS</text><text x="'+(px+14)+'" y="'+py+'" font-size="11" font-weight="700" fill="#ff6b1a">patela</text><text x="'+(tx+10)+'" y="'+(ty+4)+'" font-size="11" font-weight="700" fill="#c62839">tuberosidade</text>';
+document.getElementById('qs').innerHTML=h;var v=document.getElementById('qv');v.textContent='Q = '+q+'°';v.style.color=c;
+document.getElementById('qt').textContent=q<10?'Abaixo da faixa usual.':q<=15?'Faixa usual para homens (e baixa para mulheres).':q<=17?'Faixa usual para mulheres.':'Aumentado: mais tração lateral na patela — olhe pelve, pés e rotação do quadril.'}
+pw.oninput=u;tt.oninput=u;u();
+})();
+window.FLASH=[
+["Articulações do joelho","Tibiofemoral, patelofemoral e tibiofibular."],
+["Colateral medial","Resiste ao valgo."],
+["Colateral lateral","Resiste ao varo."],
+["LCA","Impede a tíbia de ir para frente."],
+["LCP","Impede a tíbia de ir para trás."],
+["Meniscos","Fibrocartilagem em C: distribuem carga e absorvem impacto."],
+["Ângulo Q","EIAS → patela → tuberosidade da tíbia."],
+["Parafusamento","Rotação nos últimos ~20° de extensão."],
+["Joelho valgo","Joelhos para dentro; rotadores internos dominantes."],
+["Joelho varo","Joelhos afastados; carga medial aumenta."],
+["Recurvato","Hiperextensão; joelho atrás da linha de prumo."]];
+window.QUIZ=[
+{p:"Qual ligamento resiste ao varo?",o:["Colateral medial","Colateral lateral","LCA","LCP"],c:1,e:"Fica na face lateral."},
+{p:"O ângulo Q tende a ser maior em…",o:["Homens","Mulheres","Crianças apenas","Atletas de força"],c:1,e:"Pelve mais larga."},
+{p:"Joelho atrás da linha de prumo na vista lateral é…",o:["Flexo","Recurvato","Valgo","Varo"],c:1,e:"Hiperextensão."},
+{p:"Valgo de 5° aumenta o contato lateral em cerca de…",o:["5%","25%","75%","200%"],c:2,e:"Dado citado na aula."},
+{p:"Para artrose de joelho, a melhor evidência apoia…",o:["Colágeno","Glicosamina","Exercício","Repouso total"],c:2,e:"Tratamento de primeira linha."}];
+</script>
+<script src="app.js"></script>
+</body></html>

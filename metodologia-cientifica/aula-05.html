@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 5 · Tipos de variáveis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.tree{grid-template-columns:1fr}}
+.tree .box{margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.seg button{font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--or);background:#fff;color:inherit;cursor:pointer}
+.seg button.on{background:var(--or);color:#fff}
+.vars{display:grid;gap:6px}
+.vars div{padding:8px 12px;border-radius:10px;border-left:6px solid}
+.game{display:grid;gap:8px;margin:10px 0}
+.game .it{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px;border:1.5px solid #e4e4e4;border-radius:12px}
+.game .it b{flex:1 1 220px}
+.game select{font:inherit;padding:6px;border-radius:8px}
+.ok{color:#1a8a3a;font-weight:700}.no{color:#c62839;font-weight:700}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 5 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 5</div>
+<h1>Tipos de variáveis</h1>
+<p class="lead">Qualitativas e quantitativas, e os papéis que uma variável pode ter num estudo: independente, dependente, moderadora, espúria, de controle e interveniente — e como achar cada uma só lendo o título e o resumo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 330" role="img" aria-label="A variável independente age sobre a dependente através da interveniente; a moderadora muda a força dessa relação; a de controle é mantida fixa">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<rect x="10" y="130" width="140" height="70" rx="14" fill="#ff6b1a"/><text x="80" y="160" fill="#fff" font-weight="700">Independente</text><text x="80" y="182" fill="#fff" font-size="12">o que manipulo</text>
+<rect x="190" y="130" width="140" height="70" rx="14" fill="#7a3cf0" opacity=".2" stroke="#7a3cf0"/><text x="260" y="160" font-weight="700">Interveniente</text><text x="260" y="182" font-size="12">o “como/por quê”</text>
+<rect x="370" y="130" width="140" height="70" rx="14" fill="#2f5fd0"/><text x="440" y="160" fill="#fff" font-weight="700">Dependente</text><text x="440" y="182" fill="#fff" font-size="12">o que meço</text>
+<path d="M152 165h34M332 165h34" stroke="currentColor" stroke-width="4"/>
+<rect x="160" y="20" width="200" height="56" rx="14" fill="#f0a030" opacity=".25" stroke="#f0a030"/><text x="260" y="44" font-weight="700">Moderadora</text><text x="260" y="64" font-size="12">para quem / quando o efeito muda</text>
+<path d="M260 78 L260 126" stroke="#f0a030" stroke-width="4" stroke-dasharray="6 4"/>
+<rect x="160" y="250" width="200" height="56" rx="14" fill="#888" opacity=".18" stroke="#888"/><text x="260" y="274" font-weight="700">De controle</text><text x="260" y="294" font-size="12">mantida fixa ou ajustada</text>
+<path d="M260 248 L260 204" stroke="#888" stroke-width="4" stroke-dasharray="2 5"/>
+</g></svg>
+<figcaption>VI → VD é a pergunta do estudo; o resto do mapa diz quanto confiar na resposta.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#oque">O que é variável</a><a href="#hipotese">Hipótese</a><a href="#tipos">Quali × quanti</a><a href="#papeis">Papéis</a><a href="#vivd">VI e VD</a><a href="#outras">Moderadora, espúria, controle, interveniente</a><a href="#titulo">Lendo títulos</a><a href="#jogo">Jogo</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Variável é qualquer característica que assume <b>pelo menos dois valores</b>. Pelo tipo: <b>qualitativa</b> (nominal ou ordinal) ou <b>quantitativa</b> (discreta ou contínua). Pelo papel: a <b>independente</b> é o que o pesquisador manipula (tipo de treino, suplemento, tempo); a <b>dependente</b> é o que ele mede (força, hipertrofia, % de gordura). <b>Moderadora</b> muda o tamanho do efeito, <b>de controle</b> é mantida fixa/ajustada, <b>interveniente</b> está no meio do caminho, e uma relação <b>espúria</b> é coincidência sem causa.</div>
+
+<h2 id="oque">O que é uma variável</h2>
+<p>Eventos, situações, comportamentos ou características individuais que assumem <b>pelo menos dois valores</b> distintos. São elas que permitem ao pesquisador responder ao objetivo e testar a hipótese. Toda variável tem nome, definição, sistema de classificação e uma forma de ser ordenada.</p>
+
+<h2 id="hipotese">Hipótese</h2>
+<p>Uma <b>suposição</b> que pode se mostrar verdadeira ou falsa, apoiada no que já existe na literatura (teorias publicadas) ou, com menos força, em observações. As variáveis medidas no estudo é que vão dizer se a hipótese é aceita ou rejeitada (lembre do falseacionismo da aula 1).</p>
+
+<h2 id="tipos">Qualitativas × quantitativas</h2>
+<div class="tree">
+<div class="box"><b class="t">Qualitativas (categóricas)</b>Características que não se medem numericamente.<br><b>Nominal</b>: sem ordem — cor dos olhos, sexo, estado civil, tipo sanguíneo. Pode ser <b>binomial</b> (2 categorias: homem/mulher) ou <b>polinomial</b> (3+: A, B, AB, O).<br><b>Ordinal</b>: com ordem — escolaridade (fundamental, médio, superior), estágio de doença.</div>
+<div class="box"><b class="t">Quantitativas</b>Valores numéricos, tratáveis por estatística descritiva e inferencial.<br><b>Discreta</b>: números inteiros, contagens — número de filhos, repetições feitas.<br><b>Contínua</b>: aceita casas decimais — estatura, massa corporal, glicemia, 1RM em kg.</div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Discreta</b> = dá para <b>contar nos dedos</b> (ninguém tem 2,5 filhos). <b>Contínua</b> = precisa de <b>régua ou balança</b>. <b>Ordinal</b> = tem <b>ordem</b> (ord-inal).</div>
+
+<h2 id="papeis">Os papéis das variáveis no estudo</h2>
+<div class="vars">
+<div style="border-color:#ff6b1a"><b>Independente (VI)</b> — o fator manipulado pelo pesquisador; a “causa” testada.</div>
+<div style="border-color:#2f5fd0"><b>Dependente (VD)</b> — o desfecho medido; varia conforme a VI é introduzida, retirada ou modificada.</div>
+<div style="border-color:#f0a030"><b>Moderadora</b> — também chamada independente secundária; muda <b>para quem ou quando</b> o efeito é maior ou menor.</div>
+<div style="border-color:#c62839"><b>Espúria</b> — relação acidental: correlação alta sem causa.</div>
+<div style="border-color:#888"><b>De controle</b> — o pesquisador neutraliza (mantém fixa ou ajusta no modelo) para não confundir VI → VD.</div>
+<div style="border-color:#7a3cf0"><b>Interveniente</b> — fica entre VI e VD, explicando o mecanismo; amplia, reduz ou anula o efeito.</div></div>
+
+<h2 id="vivd">Independente e dependente</h2>
+<div class="box ex"><b class="t">O exemplo do professor</b>O personagem de desenho que come espinafre para ficar forte: comer ou não o espinafre é a decisão dele → <b>VI</b>. A força e o tamanho do bíceps, que dá para medir → <b>VD</b>.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na gravação, a definição da VI sai uma vez com o nome “dependente” (deslize de fala). Fixe: <b>independente influencia, dependente é influenciada</b>. E o resumo final “VI ligada a características, VD ligada a números” é só uma tendência: a VI pode ser numérica (dose de cafeína em mg/kg) e a VD pode ser categórica (lesionou: sim/não).</div>
+<p>Na área de treino e saúde, a VI mais comum é o <b>tempo</b> (pré × pós) junto com o <b>grupo/condição</b> (tipo de treino, suplemento × placebo).</p>
+
+<h2 id="outras">Moderadora, espúria, controle e interveniente</h2>
+<h3>Moderadora</h3>
+<p>Esclarece em que condições a relação VI → VD muda. Ex.: o <b>nível de treinamento</b> (iniciante × treinado) ou o <b>sexo</b> podem alterar a magnitude da resposta a um mesmo programa.</p>
+<h3>Espúria</h3>
+<p>Associação forte sem causa — de novo, margarina × divórcios no Maine, r = 0,99. Para reduzir o risco de conclusões espúrias: <b>randomização</b>, <b>grupo controle</b>, <b>pareamento</b> a priori, controle planejado e cuidado com instrumentos e técnicas de medida.</p>
+<h3>De controle</h3>
+<p>Fator que poderia alterar a VD, mas que o pesquisador mantém fixo ou mede e ajusta estatisticamente. Ex.: num estudo de força e hipertrofia, um grupo já começa com 1RM maior → <b>parear</b> os grupos pelo 1RM antes, ou <b>ajustar</b> o modelo estatístico pelo 1RM inicial.</p>
+<h3>Interveniente</h3>
+<p>Elo entre VI e VD: explica <b>como ou por que</b> a VI afeta a VD (o mecanismo). Ex. da aula: calorias ingeridas explicando diferenças de composição corporal entre dois tipos de treino.</p>
+<div class="box prof"><b class="t">Leitura crítica</b>Alimentação, sono e volume de treino aparecem na aula como intervenientes. Muitas vezes eles funcionam como <b>variáveis de confusão</b> (externas, a serem controladas). Para ser interveniente/mediadora, a variável precisa estar no caminho causal: o treino muda a ingestão e a ingestão muda a gordura.</div>
+
+<h2 id="titulo">Achando as variáveis no título e no resumo</h2>
+<p>Escolha um estudo:</p>
+<div class="seg" id="segs"></div>
+<div class="box" id="det"></div>
+<div class="box mem"><b class="t">Gatilho de memória</b>“<b>Efeitos de</b> X” no título = houve intervenção ao longo do tempo → <b>tempo (pré-pós)</b> e <b>X</b> são VIs. O que vem depois de “<b>em/na/no</b>” costuma ser a VD. Se o título não diz, vá ao <b>resumo</b> (objetivo, desfecho primário e secundário) ou aos <b>subtítulos dos resultados</b>.</div>
+
+<h2 id="jogo">Jogo: qual é o papel?</h2>
+<p>Estudo: <i>“Efeito de 12 semanas de corrida intervalada × contínua no % de gordura de homens ativos.”</i></p>
+<div class="game" id="game"></div>
+<p id="placar"></p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-04.html"><small>Anterior</small>Aula 4 — Graus de evidência</a><a href="aula-06.html"><small>Próxima</small>Aula 6 — Busca por evidências confiáveis</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda).</p>
+</main>
+<script>
+(function(){
+var S=[["Corrida intervalada × contínua","<b>Efeito de 12 semanas de corrida intervalada e contínua no % de gordura de homens ativos</b><br>VI: tipo de corrida + tempo (12 semanas) · VD: % de gordura · Moderadora possível: sexo · Controle: calorias ingeridas ajustadas no modelo · Espúria (exemplo absurdo): cor dos olhos × % de gordura."],
+["Variações de agachamento","<b>Efeitos de variações do agachamento na força e hipertrofia do quadríceps em mulheres treinadas</b><br>VI: tipo de agachamento (barra à frente × atrás) + tempo · VD: força e hipertrofia do quadríceps · Moderadora possível: sexo, se incluíssem homens · Controle: 1RM inicial · Espúria (absurdo): comprimento do cabelo × força."],
+["Ômega-3 e depressão","<b>Ômega-3 nos sintomas depressivos e na qualidade de vida de idosas com depressão — duplo-cego, placebo, randomizado</b><br>VI: suplemento (ômega-3 × placebo) + tempo (8 semanas) · VD primária: sintomas depressivos · VD secundária: qualidade de vida relacionada à saúde."],
+["Treino concorrente e recuperação","<b>Efeitos específicos do treino concorrente (aeróbio + força) dependem da duração da recuperação</b><br>Pelo título: VI = tipo/sequência de treino, recuperação e tempo; a VD não aparece. No resumo: parâmetros <b>neuromusculares</b> e <b>aeróbios</b>, medidos antes e depois de 7 semanas — e os resultados vêm separados com esses subtítulos."]];
+var s=document.getElementById('segs'),d=document.getElementById('det');
+S.forEach(function(x){var b=document.createElement('button');b.textContent=x[0];b.onclick=function(){[].forEach.call(s.children,function(y){y.classList.remove('on')});b.classList.add('on');d.innerHTML=x[1]};s.appendChild(b)});s.children[0].click();
+var opts=['Independente','Dependente','Moderadora','De controle','Espúria'];
+var G=[["Tipo de corrida (intervalada × contínua)",0],["% de gordura",1],["Sexo (se o estudo incluísse mulheres)",2],["Calorias ingeridas, ajustadas no modelo",3],["Cor dos olhos correlacionada com % de gordura",4],["Tempo (pré × pós 12 semanas)",0]];
+var g=document.getElementById('game'),pl=document.getElementById('placar');
+function score(){var n=0;[].forEach.call(g.querySelectorAll('select'),function(sel,i){if(+sel.value===G[i][1])n++});pl.innerHTML='Acertos: <b>'+n+' de '+G.length+'</b>'}
+G.forEach(function(x){var r=document.createElement('div');r.className='it';var b=document.createElement('b');b.textContent=x[0];var sel=document.createElement('select');sel.innerHTML='<option value="-1">escolha…</option>'+opts.map(function(o,i){return '<option value="'+i+'">'+o+'</option>'}).join('');var fb=document.createElement('span');sel.onchange=function(){var ok=+sel.value===x[1];fb.className=ok?'ok':'no';fb.textContent=ok?'✓':'✗ é '+opts[x[1]];score()};r.appendChild(b);r.appendChild(sel);r.appendChild(fb);g.appendChild(r)});score();
+})();
+window.FLASH=[
+["Variável","Característica que assume pelo menos dois valores."],
+["Nominal","Categorias sem ordem: cor dos olhos, tipo sanguíneo."],
+["Ordinal","Categorias com ordem: escolaridade, estágio de doença."],
+["Discreta","Números inteiros, contagens."],
+["Contínua","Aceita decimais: massa, estatura, glicemia."],
+["Independente","O que o pesquisador manipula (treino, suplemento, tempo)."],
+["Dependente","O desfecho medido (força, hipertrofia, % de gordura)."],
+["Moderadora","Muda para quem/quando o efeito é maior ou menor."],
+["Espúria","Associação alta sem causa."],
+["De controle","Mantida fixa ou ajustada no modelo estatístico."],
+["Interveniente","Elo entre VI e VD que explica o mecanismo."],
+["Hipótese","Suposição testável, verdadeira ou falsa, apoiada na literatura."]];
+window.QUIZ=[
+{p:"Número de repetições até a falha é uma variável…",o:["Qualitativa nominal","Quantitativa discreta","Quantitativa contínua","Qualitativa ordinal"],c:1,e:"Contagem em números inteiros."},
+{p:"Classificação “iniciante, intermediário, avançado” é…",o:["Nominal","Ordinal","Discreta","Contínua"],c:1,e:"Categorias com ordem."},
+{p:"Creatina × placebo por 8 semanas, medindo 1RM. A VD é…",o:["Creatina","Tempo","1RM","Placebo"],c:2,e:"É o que se mede."},
+{p:"O efeito de um programa é maior em mulheres do que em homens. O sexo é…",o:["Variável espúria","Variável moderadora","Variável dependente","Variável de controle"],c:1,e:"Muda a magnitude do efeito."},
+{p:"Os grupos começaram com 1RM diferente e o pesquisador ajustou isso na análise. O 1RM inicial é…",o:["VD","De controle","Espúria","Moderadora"],c:1,e:"Ajustado para não confundir o efeito."},
+{p:"O que reduz o risco de conclusões espúrias?",o:["Amostra pequena","Randomização e grupo controle","Escolher os grupos a dedo","Só medir pós"],c:1,e:"Também pareamento e bons instrumentos."},
+{p:"“Efeitos de X em Y” no título geralmente indica que…",o:["É transversal","Houve intervenção ao longo do tempo","Não há VD","É revisão narrativa"],c:1,e:"Tempo (pré-pós) e X entram como VIs."}];
+</script>
+<script src="app.js"></script>
+</body></html>

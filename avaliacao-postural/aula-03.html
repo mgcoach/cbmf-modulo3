@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 3 · Posturologia (parte 2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 3 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 3</div>
+<h1>Posturologia: a postura de referência e o bom senso</h1>
+<p class="lead">Como é a postura “padrão” nos três planos, por que quase ninguém a tem, quando um desvio é funcional e o que entra na correção — flexibilidade, força, estabilidade e hábitos do dia.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Pessoa de perfil com a linha de prumo passando do vértice ao meio do pé">
+<g font-size="12">
+<line x1="250" y1="10" x2="250" y2="268" stroke="#ff6b1a" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="250" cy="40" r="22" fill="#e8ddd5"/>
+<path d="M250 62 Q262 110 248 150 Q236 180 250 200 L252 250" fill="none" stroke="#bfb2a8" stroke-width="14" stroke-linecap="round"/>
+<path d="M225 262 L285 262" stroke="#2f5fd0" stroke-width="8" stroke-linecap="round"/>
+<g font-weight="700"><circle cx="250" cy="18" r="5" fill="#c62839"/><text x="275" y="22" fill="#c62839">Vértice</text>
+<circle cx="250" cy="70" r="5" fill="#c62839"/><text x="275" y="74" fill="#c62839">Processo odontoide (C2)</text>
+<circle cx="248" cy="160" r="5" fill="#c62839"/><text x="275" y="164" fill="#c62839">Corpo de L3</text>
+<circle cx="252" cy="262" r="5" fill="#2f5fd0"/><text x="295" y="266" fill="#2f5fd0">Meio do pé (centro da base)</text>
+<text x="40" y="130" fill="#ff6b1a">Linha de prumo</text><text x="40" y="146" fill="currentColor" font-weight="400">vista de perfil</text></g>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#planos">Três planos</a><a href="#lab">Laboratório</a><a href="#ninguem">Quase ninguém é “padrão”</a><a href="#funcional">Desvio funcional</a><a href="#correcao">Correção</a><a href="#habitos">Hábitos do dia</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Segundo Bernard Bricot, a postura de referência é vista em três planos (perfil, frente, de cima). Só ~10% das pessoas se encaixam nela. Não existe postura perfeita única — existe a melhor para cada um, e <b>avaliar não é igual a corrigir</b>. Alguns desvios são <b>funcionais</b> para o esporte (ex.: nadador). A correção combina flexibilidade na medida certa, força, estabilidade e mudança de hábitos.</div>
+
+<h2 id="planos">A postura de referência em três planos</h2>
+<div class="tri">
+<div class="box"><b class="t" style="color:#ff6b1a">Perfil (sagital)</b>A linha passa pelo vértice, pelo processo odontoide de C2 e pelo corpo de L3, projetando-se no centro da base entre os pés (meio do pé). Cinturas escapular e pélvica alinhadas.</div>
+<div class="box"><b class="t" style="color:#2f5fd0">Frente (frontal)</b>Linhas horizontais e paralelas: bipupilar, bitragal (orelhas), bimamilar, biestiloide (punhos), entre os joelhos e bimaleolar. Ombros e pelve sem inclinação ou rotação.</div>
+<div class="box"><b class="t" style="color:#1a8a3a">De cima (transverso)</b>Cinturas escapular e pélvica sem avanço ou recuo de um lado; cabeça sem rotação ou inclinação. Na prática: aluno sentado e você observa de cima, por trás.</div></div>
+
+<h2 id="lab">Laboratório: as linhas de referência</h2>
+<div class="lab">
+<div class="pills" id="pv"><button data-v="0" class="on">Frente</button><button data-v="1">Perfil</button><button data-v="2">De cima</button></div>
+<div class="grid2"><svg viewBox="0 0 260 320" id="fg"></svg><div id="ft"></div></div>
+</div>
+
+<h2 id="ninguem">Quase ninguém é “padrão”</h2>
+<ul><li>~10% da população corresponde aos critérios e raramente tem dores ou desconfortos.</li>
+<li>Mais de 90% têm desequilíbrios, desvios ou compensações — de nascença ou adquiridos (AVC, acidente, doença).</li>
+<li>Não há postura perfeita única: há a <b>postura adequada para cada pessoa</b>. Forçar o “padrão” pode desencadear problemas onde não havia.</li>
+<li>É preciso o histórico da pessoa para chegar a uma conclusão — nem 8 nem 80.</li></ul>
+
+<h2 id="funcional">Desvio funcional × erro de execução</h2>
+<div class="duo">
+<div class="box"><b class="t">Funcional</b>Moldado pela carreira esportiva e útil ao desempenho: ombros protraídos e cabeça projetada no nadador, alinhamentos específicos no ciclista.</div>
+<div class="box"><b class="t">Erro</b>Rosca direta com ombro indo à frente e cotovelo para trás: não é adaptação funcional, é técnica ruim — corrija.</div></div>
+<p><b>Avaliar ≠ olhar</b>: uma atleta pode estar ótima no palco e, ao andar, mostrar o quadril caindo mais de um lado. O olho treinado vira crítico.</p>
+
+<h2 id="correcao">O que entra na correção</h2>
+<ul><li><b>Flexibilidade e mobilidade</b> dentro de uma margem aceitável — sem exagero. A bailarina muito flexível pode ter pouca estabilidade.</li>
+<li>Músculo <b>forte e alongado</b>, nunca mais alongado do que forte.</li>
+<li><b>Estabilidade</b> e propriocepção: exercícios instáveis (bosu, cama elástica, bolsa de água) podem ter seu lugar.</li>
+<li>Ordem dos exercícios respeita a ativação em cadeia da musculatura postural.</li>
+<li>Dicas simples previnem problemas: ombro protraído no supino → ajuste técnico.</li></ul>
+
+<h2 id="habitos">Hábitos do dia</h2>
+<p>De nada adianta o treino se o aluno passa 8–12 h sentado “escorregado” ou apoiado numa perna só. Levantar, caminhar, variar a posição ao longo do dia ajuda — a posturologia estuda também o comportamento postural ao longo do dia e as posturas do ofício.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Vértice, dente, L3, meio do pé”</b> — a linha de perfil. E <b>“10% padrão, 90% gente”</b>.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>Os números (10% × 90%) vêm da tradição da posturologia, não de grandes estudos populacionais. A relação entre desvio postural e dor é fraca, e não há uma postura sentada “correta” comprovada: a recomendação mais aceita hoje é <b>variar de posição e se mover</b>. Valores como “flexibilidade resolve 50% do ajuste” são opinião do professor, não dados.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-02.html"><small>Anterior</small>Aula 2 — Posturologia (parte 1)</a><a href="aula-04.html"><small>Próxima</small>Aula 4 — Neurofisiologia motora (parte 1)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var b='<g fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2">';
+var V=[
+{s:b+'<circle cx="130" cy="40" r="24"/><rect x="95" y="70" width="70" height="110" rx="20"/><rect x="60" y="78" width="22" height="100" rx="10"/><rect x="178" y="78" width="22" height="100" rx="10"/><rect x="100" y="180" width="26" height="120" rx="12"/><rect x="134" y="180" width="26" height="120" rx="12"/></g>'+
+[[34,'#2f5fd0','bipupilar'],[46,'#1a8a3a','bitragal'],[100,'#ff6b1a','bimamilar'],[172,'#c62839','biestiloide'],[240,'#f0a030','joelhos'],[292,'#7a4bd0','bimaleolar']].map(function(l){return '<line x1="40" y1="'+l[0]+'" x2="220" y2="'+l[0]+'" stroke="'+l[1]+'" stroke-width="3"/>'}).join(''),
+t:'<p><b style="color:#2f5fd0">Bipupilar</b>, <b style="color:#1a8a3a">bitragal</b>, <b style="color:#ff6b1a">bimamilar</b>, <b style="color:#c62839">biestiloide</b>, <b style="color:#f0a030">joelhos</b> e <b style="color:#7a4bd0">bimaleolar</b>: todas horizontais e paralelas.</p><p>Uma linha bimamilar inclinada é pista de alteração na coluna (ex.: escoliose).</p>'},
+{s:b+'<circle cx="130" cy="40" r="24"/><rect x="110" y="70" width="44" height="110" rx="18"/><rect x="114" y="180" width="30" height="120" rx="12"/><rect x="104" y="296" width="56" height="12" rx="6"/></g><line x1="130" y1="10" x2="130" y2="312" stroke="#ff6b1a" stroke-width="3" stroke-dasharray="8 5"/>'+
+[[16,'Vértice'],[66,'C2'],[160,'L3'],[302,'Meio do pé']].map(function(p){return '<circle cx="130" cy="'+p[0]+'" r="5" fill="#c62839"/><text x="170" y="'+(p[0]+4)+'" font-size="12" font-weight="700" fill="#c62839">'+p[1]+'</text>'}).join(''),
+t:'<p>Linha de prumo de perfil: <b>vértice → odontoide (C2) → corpo de L3 → centro da base de apoio</b>.</p><p>Procure: cabeça projetada, ombros protraídos, hiperlordose ou hipercifose que afastem os pontos da linha.</p>'},
+{s:'<ellipse cx="130" cy="160" rx="110" ry="40" fill="#e8ddd5" stroke="#bfb2a8" stroke-width="2"/><ellipse cx="130" cy="230" rx="70" ry="30" fill="#f1e6de" stroke="#bfb2a8" stroke-width="2"/><circle cx="130" cy="160" r="26" fill="#d9cbc0" stroke="#bfb2a8" stroke-width="2"/><polygon points="130,124 122,136 138,136" fill="#c62839"/>'+
+'<line x1="20" y1="160" x2="240" y2="160" stroke="#2f5fd0" stroke-width="3"/><line x1="60" y1="230" x2="200" y2="230" stroke="#1a8a3a" stroke-width="3"/>'+
+'<text x="130" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#2f5fd0">cintura escapular</text><text x="130" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1a8a3a">cintura pélvica</text><text x="130" y="116" text-anchor="middle" font-size="11" fill="#c62839">nariz</text>',
+t:'<p>Vista de cima: ombros e pelve <b>sem avanço ou recuo</b> de um lado e cabeça sem rotação.</p><p>Na prática: aluno sentado, avaliador em pé numa cadeira atrás dele.</p>'}];
+var bs=document.querySelectorAll('#pv button');
+function s(i){bs.forEach(function(x){x.classList.toggle('on',+x.dataset.v===i)});document.getElementById('fg').innerHTML=V[i].s;document.getElementById('ft').innerHTML=V[i].t}
+bs.forEach(function(x){x.onclick=function(){s(+x.dataset.v)}});s(0);
+})();
+window.FLASH=[
+["Linha de perfil","Vértice, odontoide de C2, corpo de L3, meio do pé."],
+["Linhas de frente","Bipupilar, bitragal, bimamilar, biestiloide, joelhos, bimaleolar."],
+["Vista de cima","Cinturas sem avanço/recuo; cabeça sem rotação."],
+["Quantos são “padrão”","~10% (posturologia clássica)."],
+["Postura ideal","A adequada para cada pessoa."],
+["Desvio funcional","Adaptação útil ao esporte (ex.: nadador)."],
+["Flexibilidade","Na medida certa: forte e alongado, nunca mais alongado que forte."],
+["Hábitos","Variar a posição e se mover ao longo do dia."]];
+window.QUIZ=[
+{p:"Na vista de perfil, a linha de referência passa por…",o:["Ombro, quadril e joelho","Vértice, C2, L3 e meio do pé","Nariz e umbigo","Calcanhar e nuca"],c:1,e:"Referência de Bricot."},
+{p:"A linha bimamilar inclinada sugere…",o:["Pé chato","Alteração na coluna","Joelho valgo","Nada"],c:1,e:"Pista de escoliose."},
+{p:"Ombros protraídos num nadador de elite são…",o:["Sempre erro a corrigir","Possivelmente um desvio funcional","Lesão grave","Impossíveis"],c:1,e:"Moldados pela carreira."},
+{p:"Qual a ideia correta sobre flexibilidade?",o:["Quanto mais, melhor","Na medida certa, com força e estabilidade","Desnecessária","Só para idosos"],c:1,e:"A bailarina hiperflexível pode perder estabilidade."},
+{p:"A recomendação mais aceita para quem passa o dia sentado é…",o:["Uma postura fixa “perfeita”","Variar a posição e se mover","Nunca se encostar","Ficar de pé o dia todo"],c:1,e:"Não há postura sentada única comprovada."}];
+</script>
+<script src="app.js"></script>
+</body></html>

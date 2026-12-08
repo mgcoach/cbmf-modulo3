@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 6 · Busca por evidências confiáveis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.92em;gap:4px}
+.calc input{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px}
+.big{font-family:Outfit,sans-serif;font-size:2em;font-weight:700;color:var(--or)}
+.steps{display:grid;gap:8px;counter-reset:s;margin:10px 0}
+.steps div{padding:10px 12px 10px 46px;border:1.5px solid #e4e4e4;border-radius:12px;position:relative}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--or);color:#fff;font-weight:700;text-align:center;line-height:24px}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 6 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 6</div>
+<h1>Busca por evidências confiáveis</h1>
+<p class="lead">Fontes primárias × secundárias, artigo original × revisão, e como julgar uma revista: Qualis CAPES, revisão por pares, indexação, fator de impacto e quartis. No fim: como conseguir o artigo de graça, sem pirataria.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 340" role="img" aria-label="Filtro de confiabilidade: redes sociais e Wikipédia no topo, passando por revistas revisadas por pares e indexadas, até o artigo bem desenhado">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<polygon points="20,20 500,20 400,110 120,110" fill="#2f5fd0" opacity=".14" stroke="#2f5fd0"/>
+<text x="260" y="52" font-weight="700">Fontes secundárias</text><text x="260" y="74" font-size="12">Google, Wikipédia, redes sociais, revistas leigas</text><text x="260" y="94" font-size="12">→ checar a fonte que citam</text>
+<polygon points="120,118 400,118 340,208 180,208" fill="#ff6b1a" opacity=".2" stroke="#ff6b1a"/>
+<text x="260" y="150" font-weight="700">Fontes primárias</text><text x="260" y="172" font-size="12">artigos, dissertações, teses</text><text x="260" y="192" font-size="12">revista com pares + indexação</text>
+<polygon points="180,216 340,216 290,306 230,306" fill="#c62839"/>
+<text x="260" y="252" fill="#fff" font-weight="700" font-size="13">Rigor do</text><text x="260" y="270" fill="#fff" font-weight="700" font-size="13">próprio</text><text x="260" y="288" fill="#fff" font-weight="700" font-size="13">estudo</text>
+<text x="260" y="330" font-size="12">Revista boa ajuda, mas quem decide é o método do artigo.</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#porque">Por que buscar</a><a href="#fontes">Primárias × secundárias</a><a href="#tipos">Original × revisão</a><a href="#cuidado">Cuidado com</a><a href="#revistas">Como julgar a revista</a><a href="#fi">Fator de impacto</a><a href="#quartis">Quartis</a><a href="#qualis">Qualis</a><a href="#acesso">Acesso gratuito</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Para ensinar alunos ou postar conteúdo, apoie-se em <b>fontes primárias</b> (artigos, dissertações, teses) publicadas em revistas com <b>revisão por pares</b>, <b>indexadas</b> (PubMed, Web of Science, SciELO) e bem classificadas (<b>Qualis A</b>, <b>Q1/Q2</b>, bom <b>fator de impacto</b>). Mas a classificação da revista é só um indício: o que manda é o <b>rigor metodológico do estudo</b>. Fontes secundárias (Google, Wikipédia, redes) exigem checar a fonte original.</div>
+
+<h2 id="porque">Por que buscar evidência</h2>
+<ul><li>Identificar problemas, criar hipóteses e métodos, discutir resultados — e, para o treinador, <b>resolver problemas práticos</b> com mais assertividade.</li>
+<li>Levar o aluno ao objetivo mais rápido e melhor.</li>
+<li>Em conteúdo nas redes, você vai ser cobrado: “de onde veio isso?”. Postar com base em evidência mostra que você está atualizado.</li></ul>
+
+<h2 id="fontes">Fontes primárias × secundárias</h2>
+<div class="duo">
+<div class="box"><b class="t">Primárias</b>Estudos originais, vindos de coleta de dados: <b>artigos científicos</b>, <b>dissertações</b> de mestrado, <b>teses</b> de doutorado. Mesmo assim, nem tudo que é publicado tem qualidade.</div>
+<div class="box"><b class="t">Secundárias</b>Visão geral: enciclopédias, Google, sites, redes sociais. Úteis para se situar, mas nem sempre corretas.</div></div>
+
+<h2 id="tipos">Artigo original × artigo de revisão</h2>
+<div class="duo">
+<div class="box ex"><b class="t">Revisão sistemática com metanálise</b>Treino de força pesado × pliometria na economia de corrida e no contrarrelógio de 10 km.<br>Bases: PubMed, Web of Science, SPORTDiscus → 831 artigos → −391 duplicados → título e resumo → +1 artigo conhecido pelos autores / das referências → texto completo → <b>22 estudos</b>. Excluídos: sem corredores, sem grupo de força ou pliometria, volume de corrida diferente entre grupos, sem economia/contrarrelógio, treino mal descrito, <b>sem grupo controle</b>.</div>
+<div class="box ex"><b class="t">Artigo original</b>Estudo do mestrado do prof. Alisson (docente do curso): 31 homens treinados, 12 semanas; grupos sem aumento de séries, +4 séries semanais a cada 2 semanas e +6 a cada 2 semanas. Medidas: 1RM e espessura muscular por ultrassom. Pergunta: progredir mais o volume dá mais força e hipertrofia?</div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Original</b> = o pesquisador recruta pessoas e coleta dados. <b>Revisão</b> = o pesquisador “recruta” artigos e junta os resultados.</div>
+
+<h2 id="cuidado">Cuidado com</h2>
+<ul><li><b>Sites e redes de profissionais</b> (educadores físicos, nutricionistas, fisioterapeutas, pesquisadores): cheque a fonte citada, <b>leia</b> e veja se ela diz mesmo aquilo e se cabe na sua prática.</li>
+<li><b>Enciclopédias editáveis</b> (Wikipédia): qualquer pessoa pode alterar.</li>
+<li>Matérias de revistas leigas, resenhas, entrevistas em jornal.</li></ul>
+
+<h2 id="revistas">Como julgar uma revista científica</h2>
+<div class="steps">
+<div><b>Corpo editorial</b>: o editor-chefe ou de seção avalia se o artigo tem rigor, novidade e contribuição antes de mandar para revisão.</div>
+<div><b>Revisão por pares cega</b>: em geral 2 revisores especialistas; nas melhores, revisores não sabem quem são os autores e vice-versa (menos conflito de interesse).</div>
+<div><b>Periodicidade</b>: mensal, trimestral, semestral.</div>
+<div><b>Indexação</b> em boas bases: PubMed, Web of Science, SciELO.</div>
+<div><b>Métricas</b>: fator de impacto, quartil (SCImago) e Qualis CAPES.</div></div>
+<p>Revista melhor <b>tende</b> a publicar artigos melhores — não é regra.</p>
+
+<h2 id="fi">Fator de impacto</h2>
+<p>Métrica aceita no mundo todo. O fator de impacto de um ano = <b>citações recebidas naquele ano</b> por artigos publicados nos <b>2 anos anteriores</b> ÷ <b>número de artigos</b> publicados nesses 2 anos. Teste:</p>
+<div class="calc">
+<label>Citações no ano (de artigos dos 2 anos anteriores)<input type="number" id="ci" value="125" min="0"></label>
+<label>Artigos publicados nos 2 anos anteriores<input type="number" id="ar" value="37" min="1"></label></div>
+<div class="box"><span class="big" id="fiv">3,38</span><br><span id="fit"></span></div>
+<div class="box prof"><b class="t">Leitura crítica</b>No exemplo do slide (50 + 75 = 125 citações; 25 + 12 artigos), o total de artigos é <b>37</b>, o que dá ≈ <b>3,4</b>; na fala aparecem “57 artigos” e “3,8”, números que não fecham entre si. Fique com a fórmula. Para achar listas de fator de impacto: busque “impact factor list 2024” ou use o ResearchGate.</div>
+
+<h2 id="quartis">Quartis (SCImago — SJR)</h2>
+<p>As revistas de uma área são ordenadas e divididas em 4 faixas de 25%: <b>Q1</b> (melhores 25%), Q2, Q3, Q4. Q1 e Q2 tendem a ter mais rigor. No site do SCImago, busque pelo nome ou <b>ISSN</b> (o “RG” da revista) e veja o quartil por área — uma mesma revista pode ser Q1 numa área e Q2 em outra.</p>
+
+<h2 id="qualis">Qualis CAPES (Brasil)</h2>
+<ul><li>Consulta na <b>Plataforma Sucupira</b>: escolha o quadriênio mais recente (ex.: 2017–2020; atualiza a cada 4 anos), a área de avaliação (Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional; às vezes Nutrição) e o ISSN ou título.</li>
+<li>Estratos <b>A1 a A4</b> (maior qualidade, A1 no topo) e <b>B1 a B4</b> (bem menor rigor).</li>
+<li>É <b>uma</b> classificação adotada no Brasil, não necessariamente a melhor.</li></ul>
+
+<h2 id="acesso">Como acessar artigos sem pagar</h2>
+<ol><li><b>E-mail ao autor correspondente</b>: está nos dados dos autores do artigo; peça uma cópia (em inglês se o autor for de fora).</li>
+<li><b>ResearchGate</b>: a “rede social dos pesquisadores” — muitos autores sobem o PDF; se não, há botão para pedir ao autor. Também traz listas de fator de impacto.</li>
+<li>O <b>DOI</b> é o “CPF” do artigo: clicar nele leva direto à página na revista.</li></ol>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-05.html"><small>Anterior</small>Aula 5 — Tipos de variáveis</a><a href="aula-07.html"><small>Próxima</small>Aula 7 — Bases, descritores e booleanos</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda).</p>
+</main>
+<script>
+(function(){
+var ci=document.getElementById('ci'),ar=document.getElementById('ar'),v=document.getElementById('fiv'),t=document.getElementById('fit');
+function up(){var c=+ci.value||0,a=+ar.value||1,f=c/a;v.textContent=f.toFixed(2).replace('.',',');t.textContent='Em média, cada artigo publicado nos dois anos anteriores foi citado '+f.toFixed(1).replace('.',',')+' vezes neste ano.'}
+ci.oninput=up;ar.oninput=up;up();
+})();
+window.FLASH=[
+["Fonte primária","Estudo original: artigo, dissertação, tese."],
+["Fonte secundária","Visão geral: Google, Wikipédia, sites, redes."],
+["Artigo original","Recruta pessoas e coleta dados."],
+["Artigo de revisão","Reúne artigos originais para um resultado mais robusto."],
+["Revisão por pares cega","Especialistas avaliam o artigo sem saber quem são os autores."],
+["Fator de impacto","Citações do ano ÷ artigos dos 2 anos anteriores."],
+["Quartil","Divisão das revistas da área em 4 faixas de 25% (Q1 = topo)."],
+["Qualis CAPES","A1–A4 (melhores) e B1–B4; consulta na Sucupira."],
+["ISSN","Número de identificação da revista."],
+["DOI","Identificador do artigo; leva à página na revista."],
+["ResearchGate","Rede de pesquisadores; PDFs e pedido ao autor."],
+["Autor correspondente","Quem submeteu; e-mail para pedir o artigo."]];
+window.QUIZ=[
+{p:"Qual é fonte primária?",o:["Post de um influenciador","Wikipédia","Dissertação de mestrado","Matéria de revista leiga"],c:2,e:"Estudo original com coleta de dados."},
+{p:"Uma revista recebeu 200 citações em 2024 por artigos de 2022–2023, quando publicou 50 artigos. Fator de impacto 2024:",o:["2","4","10","250"],c:1,e:"200 ÷ 50 = 4."},
+{p:"Q1 no SCImago significa…",o:["Primeira revista criada","Entre as 25% melhores da área","Qualis A1","Revista brasileira"],c:1,e:"Primeiro quartil."},
+{p:"Onde consultar o Qualis?",o:["PubMed","Plataforma Sucupira","Google Acadêmico","ResearchGate"],c:1,e:"Plataforma da CAPES."},
+{p:"Artigo publicado em revista A1 é automaticamente de alta qualidade?",o:["Sim, sempre","Não: o rigor do próprio estudo é o que importa","Só se for brasileiro","Só se for revisão"],c:1,e:"A revista é um indício; leia os métodos."},
+{p:"Jeito legítimo de conseguir um artigo pago:",o:["Pedir ao autor correspondente por e-mail","Copiar de um blog","Usar o resumo como se fosse o artigo","Não ler"],c:0,e:"Ou baixar a versão que o autor colocou no ResearchGate."},
+{p:"Na revisão sobre força × pliometria, por que excluíram estudos sem grupo controle?",o:["Porque eram caros","Sem controle não dá para saber se o efeito veio do treino","Porque eram antigos","Porque eram brasileiros"],c:1,e:"Controle é o que permite atribuir o efeito à intervenção."}];
+</script>
+<script src="app.js"></script>
+</body></html>

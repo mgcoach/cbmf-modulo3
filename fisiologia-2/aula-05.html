@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 5 · Débito cardíaco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+@media(max-width:560px){.calc{grid-template-columns:1fr}}
+.calc label{font-size:14px;color:var(--mute);display:block}
+.calc input{width:100%;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.res{font-family:Outfit;font-size:clamp(28px,5vw,40px);font-weight:700;color:var(--or);margin:12px 0 2px}
+.dist{display:grid;gap:6px;margin:10px 0}
+.dist div{display:grid;grid-template-columns:110px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:14.5px}
+.bar{height:16px;border-radius:6px;background:var(--soft);overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}
+.tg{display:flex;gap:8px;margin:8px 0}.tg button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:44px}
+.tg button[aria-pressed=true]{border-color:var(--or);background:var(--orsoft)}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 5 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Cardiovascular · Aula 5</div>
+<h1>Débito cardíaco</h1>
+<p class="lead">Quanto sangue o coração entrega por minuto, do que isso depende (frequência, pré-carga, pós-carga) e por que o coração treinado faz o mesmo trabalho batendo menos.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 380" role="img" aria-label="Mapa do débito cardíaco: DC = FC × VS com seus determinantes">
+<g font-family="Outfit" text-anchor="middle">
+<rect x="160" y="20" width="200" height="64" rx="16" fill="#ff6b1a"/><text x="260" y="50" font-size="24" font-weight="700" fill="#fff">DC = FC × VS</text><text x="260" y="72" font-size="13" fill="#fff">litros por minuto</text>
+<rect x="30" y="140" width="190" height="56" rx="14" fill="#2f5fd0"/><text x="125" y="166" font-size="17" font-weight="700" fill="#fff">Frequência cardíaca</text><text x="125" y="185" font-size="12" fill="#fff">batimentos/min</text>
+<rect x="300" y="140" width="190" height="56" rx="14" fill="#c62839"/><text x="395" y="166" font-size="17" font-weight="700" fill="#fff">Volume sistólico</text><text x="395" y="185" font-size="12" fill="#fff">mL por batimento</text>
+</g>
+<g stroke="currentColor" opacity=".35" stroke-width="2" fill="none"><path d="M220 84 L125 140"/><path d="M300 84 L395 140"/><path d="M125 196 L80 250"/><path d="M125 196 L170 250"/><path d="M395 196 L320 250"/><path d="M395 196 L410 250"/><path d="M395 196 L490 250"/></g>
+<g font-size="13" text-anchor="middle" fill="currentColor">
+<rect x="20" y="250" width="120" height="48" rx="10" fill="#2f5fd0" opacity=".12"/><text x="80" y="270">Simpático +</text><text x="80" y="288">catecolaminas</text>
+<rect x="115" y="250" width="110" height="48" rx="10" fill="#2f5fd0" opacity=".12"/><text x="170" y="270">Parassimpático</text><text x="170" y="288">(freia)</text>
+<rect x="268" y="250" width="104" height="48" rx="10" fill="#c62839" opacity=".12"/><text x="320" y="270">Pré-carga</text><text x="320" y="288">retorno venoso</text>
+<rect x="376" y="250" width="70" height="48" rx="10" fill="#c62839" opacity=".12"/><text x="411" y="270">Força de</text><text x="411" y="288">contração</text>
+<rect x="450" y="250" width="66" height="48" rx="10" fill="#c62839" opacity=".12"/><text x="483" y="270">Pós-</text><text x="483" y="288">carga</text>
+<text x="260" y="340" font-size="14" opacity=".8">Repouso: ~5 L/min · Exercício intenso: até ~25 L/min</text></g>
+</svg>
+<figcaption>O professor recomenda estudar esta aula como mapa conceitual: cada caixa com uma explicação curta e setas de causa.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#def">Definição</a><a href="#calc">Calculadora</a><a href="#inversa">FC × VS</a><a href="#fc">Frequência cardíaca</a><a href="#pre">Pré-carga</a><a href="#pos">Pós-carga</a><a href="#exerc">No exercício</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Débito cardíaco (DC)</b> = sangue ejetado por <b>um</b> ventrículo em <b>1 minuto</b> = <b>FC × VS</b>. Repouso: ~4–6 L/min. A FC depende do <b>sistema excitocondutor + autônomo</b>; o VS depende da <b>força de contração</b>, da <b>pré-carga</b> (quanto sangue chega — retorno venoso, Frank-Starling) e da <b>pós-carga</b> (contra o que o ventrículo empurra — PA e resistência periférica). O treinado mantém o mesmo DC com <b>FC menor e VS maior</b>.</div>
+
+<h2 id="def">O que é e por que importa</h2>
+<p>Até aqui vimos <b>um batimento</b> (~120 mL chegam, ~70–80 mL saem). Débito cardíaco é o mesmo raciocínio em <b>60 segundos</b>. Os dois ventrículos ejetam a mesma quantidade. Esse fluxo nutre o corpo inteiro: se o DC não acompanha a demanda, falta O₂, o metabolismo apela para vias anaeróbias, sobe o lactato e vem acidose e fadiga.</p>
+<div class="box ex"><b class="t">Provocação do professor</b>Uma pessoa com obesidade grave, de centenas de quilos, ou um fisiculturista de 180 kg no off-season: o coração dá conta de manter o débito para toda essa massa? Ou mantém “a qualquer custo”, batendo mais e se remodelando? Guarde a pergunta para o fim da aula.</div>
+<p>Dica de estudo: <b>mapa mental</b> (palavras soltas) ou <b>mapa conceitual</b> (caixa + explicação + setas). Vale até para planejar periodização: mapa primeiro, tabela depois.</p>
+
+<h2 id="calc">Calculadora: DC = FC × VS</h2>
+<div class="box">
+<div class="tg" id="pres"><button aria-pressed="true" data-f="70" data-v="71">Sedentário</button><button aria-pressed="false" data-f="50" data-v="100">Treinado</button><button aria-pressed="false" data-f="180" data-v="140">Exercício intenso</button></div>
+<div class="calc">
+<div><label for="fc">FC (bpm)</label><input id="fc" type="number" inputmode="numeric" value="70" min="30" max="220"></div>
+<div><label for="vs">VS (mL)</label><input id="vs" type="number" inputmode="numeric" value="71" min="20" max="220"></div>
+<div><div class="res" id="dc">5,0 L/min</div></div>
+</div>
+<p id="dcmsg" style="margin:6px 0 0;color:var(--mute)"></p>
+</div>
+<p>Repare no exemplo da aula: sedentário e treinado têm o <b>mesmo débito (~5 L/min)</b> em repouso, mas o coração do sedentário precisa bater 70 vezes; o do treinado, 50 — <b>bomba mais eficiente</b>.</p>
+
+<h2 id="inversa">No repouso, FC e VS andam em sentidos opostos</h2>
+<p>O ventrículo enche na <b>diástole</b>. Quanto mais rápido o coração bate, menos tempo de diástole:</p>
+<table><tr><th>FC</th><th>Duração de cada ciclo</th><th>Consequência</th></tr>
+<tr><td>60 bpm</td><td>1 s (≈ 0,5 s de diástole na conta do professor)</td><td>Tempo de sobra para encher</td></tr>
+<tr><td>120 bpm</td><td>0,5 s</td><td>Enchimento encurta muito</td></tr>
+<tr><td>180 bpm</td><td>0,33 s</td><td>Enchimento bem comprometido</td></tr></table>
+<div class="box mem"><b class="t">Gatilho de memória</b>FC de repouso alta = coração “correndo para encher a jarra” e enchendo menos. Indicador de saúde citado: <b>FC de repouso abaixo de 80 bpm</b> — quanto mais baixa (por condicionamento), melhor.</div>
+
+<h2 id="fc">Frequência cardíaca</h2>
+<p>Depende do <b>sistema excitocondutor</b> e dos neurotransmissores/hormônios: <b>adrenalina, noradrenalina, dopamina</b> (aceleram) e <b>acetilcolina</b> (freia).</p>
+<ul><li>No repouso, simpático e parassimpático disparam em <b>equilíbrio</b> sobre o nó sinusal: FC basal.</li>
+<li>Começou o exercício (até o aquecimento): <b>primeiro o parassimpático sai de cena</b>. Só isso já leva a FC de 60–80 para 100–110 bpm, antes de o simpático aumentar.</li>
+<li>Só de <b>pensar</b> em treinar o balanço autonômico já muda — o mesmo vale para a crise de ansiedade, comandada pelo simpático.</li></ul>
+<div class="box prof"><b class="t">O professor destacou — aquecimento e volta à calma</b>Entrar direto na série pesada aumenta a percepção de esforço e a descarga de adrenalina, que pode “esgotar” cedo e derrubar a sessão — típico do iniciante, que libera adrenalina demais para o mesmo esforço. Com adaptação, o mesmo esforço pede menos adrenalina. No fim do treino, faça <b>volta à calma</b>: esteira leve em <b>ritmo de conversa</b> por 10–15 min, reduzindo até a <b>FC ficar abaixo de ~100 bpm</b> antes de o aluno ir embora.</div>
+<ul><li><b>Pré-treino com cafeína</b> aumenta a FC.</li>
+<li>A FC tem <b>teto</b> (FC máxima): só se mede de verdade em teste de esforço máximo, em ambiente médico, com desfibrilador por perto. Fórmulas estimam com erro. Treinar o tempo todo no teto não é interessante.</li>
+<li>“O treinador inteligente treina os músculos sem esquecer do coração”: aeróbio e força devem andar juntos — o aeróbio não “mata” a hipertrofia.</li></ul>
+
+<h2 id="pre">Volume sistólico 1: pré-carga</h2>
+<p>O VS depende da <b>força de contração</b> — cicatriz de infarto e doença de Chagas derrubam o VS. E de duas cargas:</p>
+<p><b>Pré-carga</b> = quanto sangue chega ao ventrículo no enchimento = <b>volume diastólico final</b> (como o “crédito pré-pago” do celular: quanto você colocou antes de usar). Ela depende do <b>retorno venoso</b>:</p>
+<ul><li><b>Bomba muscular</b>: o músculo contraindo espreme as veias — no aeróbio e na musculação.</li>
+<li><b>Bomba respiratória</b>: a pressão negativa no tórax na inspiração puxa sangue de volta.</li>
+<li><b>Venoconstrição</b>: veia contraída aumenta a pressão e dificulta o fluxo; veia dilatada facilita.</li>
+<li>Cerca de <b>60% do sangue</b> do corpo está no sistema venoso.</li></ul>
+<div class="box ex"><b class="t">Qual exercício aumenta mais a pré-carga?</b>Agachamento livre a 60% de 1RM ou <b>leg press inclinado</b> a 50% da contração máxima? Pelo raciocínio do professor, o leg press: a perna fica elevada e o sangue “escorre” do pé em direção ao abdome.</div>
+<h3>Lei de Frank-Starling</h3>
+<p>Mais sangue chegando = mais <b>estiramento</b> do miocárdio = contração mais forte. O ventrículo funciona como um <b>elástico</b>: carrega energia ao estirar e devolve na contração — desde que actina e miosina continuem acopladas. Estirou demais, desacopla e a força cai.</p>
+<figure class="fig wide"><svg viewBox="0 0 760 260" role="img" aria-label="Curva de Frank-Starling: volume ejetado em função do volume que chega">
+<g font-size="13" fill="currentColor">
+<line x1="70" y1="210" x2="730" y2="210" stroke="currentColor" opacity=".35"/><line x1="70" y1="30" x2="70" y2="210" stroke="currentColor" opacity=".35"/>
+<text x="400" y="245" text-anchor="middle">Pré-carga — volume que chega ao ventrículo (mL)</text>
+<text x="22" y="120" transform="rotate(-90 22 120)" text-anchor="middle">Volume ejetado (mL)</text>
+<path d="M90 200 C 180 150, 260 110, 360 85 C 450 62, 520 55, 560 57 C 610 62, 660 95, 720 150" fill="none" stroke="#c62839" stroke-width="4"/>
+<circle cx="200" cy="141" r="6" fill="#ff6b1a"/><text x="210" y="168">135 → ~70</text>
+<circle cx="330" cy="92" r="6" fill="#ff6b1a"/><text x="340" y="120">200 → ~100</text>
+<circle cx="520" cy="56" r="6" fill="#ff6b1a"/><text x="470" y="40">~300 → ~150 (topo)</text>
+<text x="610" y="130" fill="#c62839" font-weight="700">estirou demais: cai</text>
+</g></svg><figcaption>Valores aproximados do gráfico mostrado em aula.</figcaption></figure>
+<div class="box prof"><b class="t">O professor destacou — o “pump”</b>As veias saltadas no braço durante o treino mostram que o músculo está recebendo mais sangue e devolvendo mais sangue. <i>Complemento:</i> o inchaço do pump vem principalmente do acúmulo de líquido no músculo; as veias superficiais ficam mais visíveis porque estão drenando esse volume maior.</div>
+<p><b>Por que a pré-carga cai?</b> Na academia, o motivo nº 1 é <b>desidratação</b> (o professor lembra que mulheres no período menstrual devem reforçar a hidratação). No extremo, a hemorragia causa <b>choque hipovolêmico</b>: chega tão pouco sangue que o DC não se mantém e os tecidos mais dependentes de O₂ morrem.</p>
+
+<h2 id="pos">Volume sistólico 2: pós-carga</h2>
+<p><b>Pós-carga</b> = a força que o ventrículo precisa fazer para vencer a <b>pressão arterial</b> e a <b>resistência vascular periférica</b> e abrir as semilunares.</p>
+<ul><li><b>PA baixa</b> (≤ ~110×70) → pós-carga baixa → o ventrículo ejeta mais rápido e mais fácil. Um hipertenso a 140×90 empurra contra mais força.</li>
+<li><b>Resistência vascular periférica</b>: soma do “aperto” das <b>arteríolas</b> do corpo todo. Constrição generalizada → a dificuldade se propaga até a aorta → sobe a PA.</li>
+<li><b>Pressão arterial média</b> (média entre sistólica e diastólica): acima da faixa normal (o professor cita ~90–100 mmHg como limite) já pesa na pós-carga.</li>
+<li>A aorta é <b>elástica</b>: estica com cada sístole e volta, ajudando a empurrar o sangue.</li></ul>
+<div class="box ex"><b class="t">Por que fisiculturistas grandes costumam ter PA mais alta</b>Músculo muito volumoso comprime os vasos que passam por baixo dele (ex.: bíceps sobre a artéria braquial), elevando a pressão local. Para baixar a PA, <b>dieta + aeróbio</b> têm efeito mais forte; a musculação também ajuda, mas menos.</div>
+<p><b>Durante o exercício</b>: na região que trabalha há <b>vasodilatação</b> (cai a resistência local) e nas outras mantém ou contrai. A PA sobe na execução mais pela <b>compressão mecânica</b> do músculo sobre os vasos. Problema é <b>depois</b>: se adrenalina e cortisol continuam altos sem o músculo precisar de tanto sangue, a resistência periférica sobe e o VS cai.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Pré</b>-carga = o que <b>entra</b> (enche e estica). <b>Pós</b>-carga = o que o ventrículo precisa <b>vencer</b> para sair. Pré-carga muito baixa também prejudica tudo o que vem depois.</div>
+
+<h2 id="exerc">O débito no exercício</h2>
+<div class="box">
+<div class="tg" id="tdist"><button aria-pressed="true" data-k="r">Repouso ~5 L/min</button><button aria-pressed="false" data-k="e">Exercício ~25 L/min</button></div>
+<div class="dist" id="dist"></div>
+<p style="margin:6px 0 0;font-size:14px;color:var(--mute)">Valores aproximados das figuras de Guyton/McArdle usadas na aula.</p>
+</div>
+<p>No exercício, o músculo leva quase tudo; o encéfalo mantém o seu; o próprio coração aumenta muito o consumo; a pele dobra o fluxo para dissipar calor; rins e vísceras recebem menos.</p>
+<div class="box prof"><b class="t">O professor destacou</b>Em esforços de endurance muito intensos o miocárdio pode ficar no limite de irrigação. <i>Leitura crítica:</i> provas longas podem elevar marcadores de lesão cardíaca de forma transitória; chamar isso de “microinfarto” é exagero para a maioria dos atletas saudáveis, mas reforça a importância de dosar a intensidade em quem tem fatores de risco.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-04.html"><small>Anterior</small>Aula 4 — Ciclo cardíaco</a><a href="aula-06.html"><small>Próxima</small>Aula 6 — Vasos sanguíneos</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (referências: Moore, Guyton e McArdle), com notas de leitura crítica.</p>
+</main>
+<script>
+{
+const fc=document.getElementById('fc'),vs=document.getElementById('vs'),dc=document.getElementById('dc'),msg=document.getElementById('dcmsg');
+const upd=()=>{const f=+fc.value||0,v=+vs.value||0,l=f*v/1000;dc.textContent=l.toLocaleString('pt-BR',{maximumFractionDigits:1,minimumFractionDigits:1})+' L/min';
+msg.textContent=l<4?'Abaixo da faixa de repouso (4–6 L/min).':l<=6.5?'Faixa típica de repouso.':'Débito de exercício.';};
+fc.addEventListener('input',upd);vs.addEventListener('input',upd);
+const pr=document.getElementById('pres');pr.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fc.value=b.dataset.f;vs.value=b.dataset.v;pr.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()});upd();
+const D={r:[["Músculos",1000],["Fígado/vísceras",1350],["Rins",1100],["Encéfalo",700],["Pele",300],["Coração",200]],e:[["Músculos",21000],["Fígado/vísceras",600],["Rins",600],["Encéfalo",900],["Pele",600],["Coração",1000]]};
+const C=["#ff6b1a","#7a3cf0","#2f5fd0","#11804a","#e4a11b","#c62839"];
+const dist=document.getElementById('dist');
+const draw=k=>{const m=k==='e'?21000:1400;dist.innerHTML=D[k].map(([n,v],i)=>`<div><span>${n}</span><span class="bar"><i style="width:${Math.max(2,v/m*100)}%;background:${C[i]}"></i></span><span style="text-align:right">${(v/1000).toLocaleString('pt-BR',{maximumFractionDigits:1})} L</span></div>`).join('')};
+const t=document.getElementById('tdist');t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.k)});draw('r');
+}
+window.FLASH=[
+["Débito cardíaco","Sangue ejetado por um ventrículo em 1 minuto: DC = FC × VS."],
+["DC de repouso","~4 a 6 L/min."],
+["FC e VS no repouso","Inversamente proporcionais: FC alta encurta a diástole e reduz o enchimento."],
+["Primeira coisa que acontece ao iniciar o exercício","O parassimpático reduz sua atividade — a FC sobe antes mesmo do simpático."],
+["Pré-carga","Volume que chega ao ventrículo no enchimento (volume diastólico final)."],
+["3 mecanismos do retorno venoso","Bomba muscular, bomba respiratória e venoconstrição/venodilatação."],
+["Lei de Frank-Starling","Mais estiramento (até o limite) = contração mais forte = maior VS."],
+["Pós-carga","Força para vencer a PA e a resistência vascular periférica e abrir as semilunares."],
+["Quem gera a resistência vascular periférica","As arteríolas (soma do corpo todo)."],
+["Causa nº 1 de pré-carga baixa na academia","Desidratação."],
+["Volta à calma","Esteira leve em ritmo de conversa até a FC ficar abaixo de ~100 bpm."],
+["Treinado x sedentário em repouso","Mesmo DC; o treinado com FC menor e VS maior."]];
+window.QUIZ=[
+{p:"FC 50 bpm e VS 100 mL. Qual o débito?",o:["2,5 L/min","5 L/min","10 L/min","50 L/min"],c:1,e:"50 × 100 mL = 5.000 mL = 5 L/min."},
+{p:"Por que FC de repouso alta reduz o volume sistólico?",o:["Aumenta a pós-carga","Encurta a diástole e o tempo de enchimento","Fecha as semilunares","Reduz o simpático"],c:1,e:"Menos tempo de diástole = menos sangue chegando = menos para ejetar."},
+{p:"Qual destes NÃO aumenta o retorno venoso?",o:["Contração muscular","Inspiração","Venoconstrição intensa","Leg press com pernas elevadas"],c:2,e:"Veia contraída aumenta a pressão e dificulta o fluxo de volta."},
+{p:"A pós-carga depende principalmente de…",o:["Retorno venoso","PA e resistência vascular periférica","FC máxima","Volume diastólico final"],c:1,e:"É contra a PA e a resistência das arteríolas que o ventrículo empurra."},
+{p:"Segundo Frank-Starling, o que acontece se o ventrículo estirar demais?",o:["Contrai cada vez mais forte","Actina e miosina desacoplam e a força cai","A FC dobra","A pós-carga zera"],c:1,e:"Como elástico estirado além do ponto: perde força."},
+{p:"Durante o exercício intenso, quem recebe a maior parte do débito?",o:["Rins","Fígado","Músculos esqueléticos","Encéfalo"],c:2,e:"Até ~21 de ~25 L/min vão para o músculo."},
+{p:"O que fazer antes de liberar o aluno após o treino?",o:["Série máxima final","Volta à calma até a FC baixar de ~100 bpm","Sauna","Nada"],c:1,e:"Sair com a FC dentro do normal é a recomendação da aula."}];
+</script>
+<script src="app.js"></script>
+</body></html>

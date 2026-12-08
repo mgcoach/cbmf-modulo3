@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 6 · Aula prática — avaliação completa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:10px 0}@media(max-width:760px){.calc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.85em;gap:4px}
+.calc input,.calc select{font:inherit;padding:7px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:760px){.res{grid-template-columns:1fr 1fr}}
+.res div{border-radius:12px;padding:11px;background:#fff6ef;border:1.5px solid #ffd2b5;font-size:.9em}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.4em;color:var(--or)}
+.stack{display:flex;height:40px;border-radius:10px;overflow:hidden;margin:10px 0;font-size:.78em;font-weight:700;color:#fff}
+.stack i{display:flex;align-items:center;justify-content:center;font-style:normal;white-space:nowrap;overflow:hidden;transition:flex .3s}
+.bars{display:grid;gap:8px;margin:10px 0}
+.bars div{display:grid;grid-template-columns:150px 1fr 60px;align-items:center;gap:8px;font-size:.9em}
+.bars span.t{height:22px;border-radius:6px;background:var(--or);transition:width .3s}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.flow b{background:#fff6ef;border:1.5px solid #ffd2b5;border-radius:12px;padding:8px 12px;font-weight:700}
+.flow i{color:var(--or);font-style:normal;font-weight:700}
+.chk{display:grid;gap:6px;margin:10px 0}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1.5px solid #e4e4e4;border-radius:12px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--or);flex:none;margin-top:2px}
+h4{margin:14px 0 4px;font-family:Outfit,sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Composição Corporal</a><span class="sp"></span><b>Aula 6 de 6</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Composição Corporal · Aula 6</div>
+<h1>Aula prática: a avaliação completa, do início ao laudo</h1>
+<p class="lead">Um homem de 27 anos, 101,3 kg e 1,83 m: IMC de “obesidade grau 1” e só ~6% de gordura. A aula mostra a ordem das medidas, os cuidados de técnica e como transformar os números em um fracionamento de 4 componentes — e você refaz tudo na calculadora abaixo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Fracionamento do peso de 101,3 kg: massa muscular 58 kg, residual 24,4 kg, óssea 11,9 kg e gorda 7 kg">
+<g font-size="13" text-anchor="middle">
+<text x="260" y="24" fill="currentColor" font-weight="700">101,3 kg divididos em 4 componentes</text>
+<rect x="30" y="50" width="264" height="150" rx="10" fill="#c62839"/><text x="162" y="120" fill="#fff" font-weight="700" font-size="17">Muscular</text><text x="162" y="142" fill="#fff" font-size="15">58 kg</text>
+<rect x="300" y="50" width="111" height="150" rx="10" fill="#2f5fd0"/><text x="355" y="120" fill="#fff" font-weight="700">Residual</text><text x="355" y="140" fill="#fff">24,4 kg</text>
+<rect x="417" y="50" width="54" height="150" rx="10" fill="#888"/><text x="444" y="120" fill="#fff" font-weight="700" font-size="11">Óssea</text><text x="444" y="138" fill="#fff" font-size="11">11,9</text>
+<rect x="477" y="50" width="32" height="150" rx="10" fill="#ff6b1a"/><text x="493" y="120" fill="#fff" font-weight="700" font-size="11">MG</text><text x="493" y="138" fill="#fff" font-size="11">7</text>
+<text x="260" y="232" fill="currentColor">IMC 30,2 → “obesidade grau 1”… com ~6% de gordura</text>
+<text x="260" y="256" fill="currentColor" font-size="12">O IMC não separa músculo de gordura</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#roteiro">Roteiro</a><a href="#tecnica">Técnica</a><a href="#condicoes">Condições</a><a href="#dados">Dados do avaliado</a><a href="#calc">Calculadora</a><a href="#laudo">Interpretação</a><a href="#casos">Casos especiais</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Marque os pontos anatômicos → meça as dobras em <b>ciclos</b> (todas uma vez, depois todas de novo; 3ª medida se a diferença passar de 5%) → circunferências e diâmetros → peso e estatura. Lado <b>direito</b> como padrão. Avalie sempre nas <b>mesmas condições</b>. Com as dobras, calcule densidade e % de gordura; com diâmetros de punho e fêmur, a massa óssea; a residual por constante; o que sobra é massa muscular.</div>
+
+<h2 id="roteiro">O roteiro da avaliação</h2>
+<div class="flow"><b>1. Pontos de referência</b><i>→</i><b>2. Pontos das dobras</b><i>→</i><b>3. Dobras (2–3 ciclos)</b><i>→</i><b>4. Circunferências</b><i>→</i><b>5. Diâmetros</b><i>→</i><b>6. Cálculos e laudo</b></div>
+<ul><li><b>Referências</b>: acromial, radial, ponto médio acromial-radial (serve para a circunferência do braço e para as dobras do tríceps e do bíceps), ângulo inferior da escápula, crista ilíaca, ponto médio da coxa, patela.</li>
+<li><b>Pontos das dobras</b>: subescapular 2 cm abaixo do ângulo inferior da escápula, na diagonal de 45°; axilar média no nível do processo xifoide; supra-ilíaca logo acima da crista; coxa no ponto médio entre a prega inguinal e a borda superior da patela.</li>
+<li>Pode marcar tudo de uma vez ou por etapas — o professor costuma fazer por partes para focar em cada bloco. Com a prática, muitos avaliadores deixam de marcar a pele.</li>
+<li><b>Sequência usada</b> (a mesma da ficha): peitoral → abdominal → axilar média → supra-ilíaca → subescapular → tríceps → coxa (as 7 de Pollock). Extras se quiser: bíceps, supraespinal e panturrilha.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Marca, pinça, mede e repete o ciclo.”</b> Nunca pince o mesmo ponto várias vezes seguidas: o tecido comprime e o valor cai.</div>
+
+<h2 id="tecnica">Técnica de pinçamento</h2>
+<ul><li>Polegar e indicador pegam <b>só pele e gordura</b>; em pessoas musculosas, cuidado redobrado para não puxar músculo.</li>
+<li>Palma virada para o avaliado; o mostrador do adipômetro sempre virado para você (gire a mão se o modelo tiver o mostrador do outro lado).</li>
+<li>Leitura cerca de <b>2 segundos</b> após soltar as hastes.</li>
+<li>Segure a dobra com firmeza, sem apertar a ponto de machucar — quem faz a pressão é o adipômetro.</li>
+<li>Pele limpa: sem creme ou hidratante; roupa que não cubra os pontos (calça escorregadia atrapalha a pinça).</li>
+<li><b>Lado direito</b> como padrão (dobras e circunferências). Se não der (edema, amputação, cirurgia), use o esquerdo, anote e mantenha nas próximas avaliações.</li></ul>
+<div class="box ex"><b class="t">Variação entre medidas</b>Tríceps: 1ª medida 10 mm, 2ª 11 mm → diferença de 10% (&gt; 5%) → faça a 3ª. Com 10, 11 e 10,5, use a média ou a mediana (10,5 mm).</div>
+
+<h2 id="condicoes">Condições que mudam o resultado</h2>
+<ul><li>Horário, jejum ou alimentado, treino no mesmo dia: sempre repetir as <b>mesmas condições</b>, no mesmo local e horário.</li>
+<li>Dieta muito restrita: glicogênio baixo → músculo “murcho” → menos massa magra e % de gordura aparentemente maior. Por isso o professor pede a atletas um dia de carboidrato alto antes de avaliar.</li>
+<li>Por quê: cada grama de glicogênio armazena água junto; reservas cheias = mais peso magro.</li>
+<li>Mulheres: evitar o período menstrual.</li>
+<li>Ambiente climatizado e confortável, tapete no chão, explicar o que será feito e onde vai pinçar. Ter um short à disposição ajuda.</li>
+<li>Se a pessoa recusar as dobras, ao menos meça a cintura para ter uma referência.</li></ul>
+
+<h2 id="dados">Dados do avaliado (homem, 27 anos)</h2>
+<div class="scroll"><table>
+<tr><th colspan="2">Básico</th><th colspan="2">Dobras (mm)</th><th colspan="2">Circunferências (cm)</th></tr>
+<tr><td>Peso</td><td>101,3 kg</td><td>Peitoral</td><td>2,7</td><td>Ombro</td><td>138</td></tr>
+<tr><td>Estatura</td><td>1,83 m</td><td>Abdominal</td><td>6,5</td><td>Tórax</td><td>116</td></tr>
+<tr><td>Punho (biestiloide)</td><td>5,5 cm</td><td>Supra-ilíaca</td><td>7,5</td><td>Cintura</td><td>86</td></tr>
+<tr><td>Fêmur (biepicondiliano)</td><td>9,3 cm</td><td>Axilar média</td><td>4,5</td><td>Abdominal</td><td>88</td></tr>
+<tr><td></td><td></td><td>Subescapular</td><td>8,5</td><td>Quadril</td><td>110</td></tr>
+<tr><td></td><td></td><td>Tríceps</td><td>3,2</td><td>Braço relaxado / contraído</td><td>40,5 / 43</td></tr>
+<tr><td></td><td></td><td>Bíceps</td><td>2,5</td><td>Antebraço</td><td>33</td></tr>
+<tr><td></td><td></td><td>Coxa</td><td>7,8</td><td>Coxa</td><td>57</td></tr>
+<tr><td></td><td></td><td>Panturrilha</td><td>8,2</td><td>Panturrilha</td><td>43</td></tr></table></div>
+
+<h2 id="calc">Calculadora: refaça a avaliação</h2>
+<p>Os campos já vêm com os dados da aula. Troque pelos de um aluno seu e veja tudo se recalcular.</p>
+<div class="calc">
+<label>Sexo<select id="sx"><option value="m">Homem</option><option value="f">Mulher</option></select></label>
+<label>Idade<input type="number" id="ida" value="27"></label>
+<label>Peso (kg)<input type="number" id="pe" value="101.3" step="0.1"></label>
+<label>Estatura (cm)<input type="number" id="es" value="183" step="0.5"></label>
+<label>Fórmula da % G<select id="fo"><option value="b">Brozek</option><option value="s">Siri</option></select></label>
+<label>Peitoral<input type="number" id="pt" value="2.7" step="0.1"></label>
+<label>Abdominal<input type="number" id="ab" value="6.5" step="0.1"></label>
+<label>Supra-ilíaca<input type="number" id="si" value="7.5" step="0.1"></label>
+<label>Axilar média<input type="number" id="ax" value="4.5" step="0.1"></label>
+<label>Subescapular<input type="number" id="se" value="8.5" step="0.1"></label>
+<label>Tríceps<input type="number" id="tr" value="3.2" step="0.1"></label>
+<label>Coxa<input type="number" id="cx" value="7.8" step="0.1"></label>
+<label>Punho (cm)<input type="number" id="pu" value="5.5" step="0.1"></label>
+<label>Fêmur (cm)<input type="number" id="fe" value="9.3" step="0.1"></label>
+<label>Braço relaxado (cm)<input type="number" id="br" value="40.5" step="0.1"></label>
+<label>Cintura (cm)<input type="number" id="ci" value="86" step="0.5"></label>
+<label>Quadril (cm)<input type="number" id="qu" value="110" step="0.5"></label>
+<label>Panturrilha (cm)<input type="number" id="pa" value="43" step="0.5"></label>
+<label>CMB de referência P50 (cm)<input type="number" id="ref" value="28" step="0.1"></label></div>
+
+<h4>% de gordura por protocolo</h4>
+<div class="bars" id="bars"></div>
+<div class="res">
+<div>IMC<b id="imc">—</b><span id="imcc"></span></div>
+<div>RCQ<b id="rcq">—</b><span id="rcqc"></span></div>
+<div>CMB<b id="cmb">—</b><span id="cmbc"></span></div>
+<div>Densidade (Pollock 7)<b id="dc">—</b></div></div>
+<h4>Fracionamento em 4 componentes (usa Pollock 7)</h4>
+<div class="stack" id="stack"></div>
+<div class="res">
+<div>Massa gorda<b id="mg">—</b></div><div>Massa residual<b id="mr">—</b><span>Würch: 24,1% H / 20,9% M</span></div><div>Massa óssea<b id="mo">—</b><span>Von Döbeln mod. Rocha</span></div><div>Massa muscular<b id="mm">—</b><span>peso − (MG + MR + MO)</span></div></div>
+<p class="src">Pollock 7 dobras: H DC = 1,112 − 0,00043499·Σ7 + 0,00000055·Σ7² − 0,00028826·idade; M DC = 1,097 − 0,00046971·Σ7 + 0,00000056·Σ7² − 0,00012828·idade. Guedes 3 dobras: H DC = 1,17136 − 0,06706·log Σ(tríceps, supra-ilíaca, abdominal); M DC = 1,1665 − 0,07063·log Σ(coxa, supra-ilíaca, subescapular). Evans 7 dobras (atletas): %G = 10,566 + 0,12077·Σ7 − 8,057·sexo (H = 1, M = 0), equação para brancos. Brozek: %G = (4,57/DC − 4,142)·100; Siri: (4,95/DC − 4,50)·100. Massa óssea = 3,02·(E²·punho·fêmur·400)^0,712, com E, punho e fêmur em metros. CMB = CB − π·DCT (cm).</p>
+
+<h2 id="laudo">Interpretando o caso</h2>
+<ul><li><b>IMC 30,2</b> = “obesidade grau 1” (≥ 30), mas com ~6% de gordura. Exemplo clássico de por que o IMC não serve sozinho para gente muito musculosa.</li>
+<li><b>Cintura 86 cm</b>, abaixo do ponto de risco aumentado para homens (≥ 94 cm). <b>RCQ 0,78</b>: baixo risco — quanto mais perto de 1, pior.</li>
+<li><b>Panturrilha 43 cm</b>: muito acima de 31 cm (abaixo disso, sinal de pouca massa muscular, usado sobretudo em idosos).</li>
+<li><b>CMB 39,5 cm</b> → adequação de ~141% em relação ao percentil 50. Essa classificação só aponta déficit ou adequação; não existe “excesso” de músculo.</li>
+<li><b>% de gordura</b>: na aula, Pollock ≈ 6,1% e Guedes ≈ 5,6% (protocolo brasileiro), com densidade ~1,088 (alta — o comum fica perto de 1,05–1,06). Para 27 anos, &lt; 8% já é gordura “muito baixa”.</li>
+<li>Por ter estrutura de atleta, o professor considera usar <b>Evans</b> como referência.</li>
+<li><b>Fracionamento</b>: MLG 94,3 kg; MG 7 kg; residual 24,4; óssea 11,9; muscular <b>58 kg</b>.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>Com 6,1% de 101,3 kg, a massa gorda seria ~6,2 kg; o slide mostra 7 kg (≈ 6,9%), por isso a calculadora dá números um pouco diferentes dos do slide. A equação de Evans muda bastante com a variável de raça: para brancos, os dados dão ~7,4%; o valor mais baixo citado na aula (~4,9%) corresponde à versão para negros. E Brozek × Siri: em pessoas muito magras, Siri tende a dar valores menores — escolha uma e mantenha nas reavaliações.</div>
+
+<h2 id="casos">Casos especiais</h2>
+<ul><li><b>Obesos</b>: dobras grandes são imprecisas (a pinça abre demais ou nem fecha). Use protocolos com menos dobras e, mesmo sem calcular % de gordura, <b>acompanhe as dobras brutas</b> (tríceps 30 → 25 → 20 mm já mostra o resultado).</li>
+<li><b>Crianças</b>: priorize peso, estatura e IMC para idade; registre as dobras para comparar depois.</li>
+<li><b>Mulheres</b>: o procedimento é praticamente o mesmo.</li>
+<li><b>Diâmetros ósseos</b>: o paquímetro é barato e permite fechar o fracionamento. Em adultos jovens, repetir a cada 6–12 meses basta (osso muda pouco).</li></ul>
+<h3>Checklist do dia da avaliação</h3>
+<div class="chk">
+<label><input type="checkbox"> Mesmo horário e condições das avaliações anteriores</label>
+<label><input type="checkbox"> Pele sem creme; short e top (ou short oferecido por você)</label>
+<label><input type="checkbox"> Sala climatizada e tapete; explicar o que vai medir e onde</label>
+<label><input type="checkbox"> Perguntar como está a dieta (restrição? recarga de carboidrato?)</label>
+<label><input type="checkbox"> Marcar pontos → dobras em 2–3 ciclos → circunferências → diâmetros</label>
+<label><input type="checkbox"> Lado direito; anotar qualquer exceção</label></div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-05.html"><small>Anterior</small>Aula 5 — Populações especiais</a><a href="index.html"><small>Voltar</small>Índice da matéria</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Lucas).</p>
+</main>
+<script>
+(function(){
+function v(i){return +document.getElementById(i).value}
+function f(x,d){return x.toFixed(d).replace('.',',')}
+function pg(dc){return document.getElementById('fo').value==='b'?(4.57/dc-4.142)*100:(4.95/dc-4.5)*100}
+function go(){var h=document.getElementById('sx').value==='m',id=v('ida'),p=v('pe'),e=v('es')/100;
+var S7=v('pt')+v('ab')+v('si')+v('ax')+v('se')+v('tr')+v('cx');
+var dp=h?1.112-0.00043499*S7+0.00000055*S7*S7-0.00028826*id:1.097-0.00046971*S7+0.00000056*S7*S7-0.00012828*id;
+var dg=h?1.17136-0.06706*Math.log10(v('tr')+v('si')+v('ab')):1.1665-0.07063*Math.log10(v('cx')+v('si')+v('se'));
+var gp=pg(dp),gg=pg(dg),ge=10.566+0.12077*S7-8.057*(h?1:0);
+var L=[['Pollock 7 dobras',gp],['Guedes 3 dobras',gg],['Evans 7 dobras',ge]],mx=Math.max(15,gp,gg,ge);
+document.getElementById('bars').innerHTML=L.map(function(x){return '<div><span>'+x[0]+'</span><span class="t" style="width:'+(x[1]/mx*100)+'%"></span><b>'+f(x[1],1)+'%</b></div>'}).join('');
+var imc=p/(e*e);document.getElementById('imc').textContent=f(imc,1);
+document.getElementById('imcc').textContent=imc<18.5?'baixo peso':imc<25?'eutrofia':imc<30?'sobrepeso':imc<35?'obesidade grau 1':imc<40?'obesidade grau 2':'obesidade grau 3';
+var r=v('ci')/v('qu');document.getElementById('rcq').textContent=f(r,2);
+document.getElementById('rcqc').textContent=(h?(r<0.9?'baixo risco':'risco aumentado'):(r<0.85?'baixo risco':'risco aumentado'))+' · cintura '+(v('ci')>=(h?94:80)?'acima':'abaixo')+' do corte';
+var cmb=v('br')-Math.PI*v('tr')/10,ad=cmb/v('ref')*100;document.getElementById('cmb').textContent=f(cmb,1)+' cm';
+document.getElementById('cmbc').textContent='adequação '+f(ad,0)+'% · '+(ad<70?'depleção grave':ad<80?'depleção moderada':ad<90?'depleção leve':'adequado');
+document.getElementById('dc').textContent=f(dp,4);
+var mg=p*gp/100,mr=p*(h?0.241:0.209),mo=3.02*Math.pow(e*e*v('pu')/100*v('fe')/100*400,0.712),mm=p-mg-mr-mo;
+document.getElementById('mg').textContent=f(mg,1)+' kg';document.getElementById('mr').textContent=f(mr,1)+' kg';document.getElementById('mo').textContent=f(mo,1)+' kg';document.getElementById('mm').textContent=f(mm,1)+' kg';
+document.getElementById('stack').innerHTML='<i style="flex:'+mm+';background:#c62839">Muscular '+f(mm/p*100,0)+'%</i><i style="flex:'+mr+';background:#2f5fd0">Residual '+f(mr/p*100,0)+'%</i><i style="flex:'+mo+';background:#888">Óssea</i><i style="flex:'+mg+';background:#ff6b1a">MG</i>'}
+document.querySelectorAll('.calc input,.calc select').forEach(function(el){el.oninput=go;el.onchange=go});go();
+})();
+window.FLASH=[
+["Ordem da avaliação","Pontos de referência → pontos das dobras → dobras em ciclos → circunferências → diâmetros."],
+["Quando fazer a 3ª medida","Diferença maior que 5% entre as duas primeiras."],
+["Por que medir em ciclos","Pinçar o mesmo ponto várias vezes seguidas comprime o tecido e o valor cai."],
+["Lado padrão","Direito; se impossível, esquerdo, anotado e mantido."],
+["Tempo de leitura","Cerca de 2 s após soltar o adipômetro."],
+["7 dobras de Pollock","Peitoral, abdominal, axilar média, supra-ilíaca, subescapular, tríceps, coxa."],
+["Guedes (H)","Tríceps + supra-ilíaca + abdominal."],
+["Dieta restrita na avaliação","Glicogênio baixo → menos massa magra e % G aparentemente maior."],
+["IMC 30 com 6% de gordura","O IMC não diferencia músculo de gordura."],
+["Massa muscular no fracionamento","Peso − (MG + residual + óssea)."],
+["Avaliando obesos","Poucas dobras e acompanhar os valores brutos."],
+["Diâmetros ósseos","Repetir a cada 6–12 meses em adultos."]];
+window.QUIZ=[
+{p:"Tríceps: 12 e 13 mm. O que fazer?",o:["Usar 13","Fazer a 3ª medida","Usar 12","Medir o lado esquerdo"],c:1,e:"Diferença de ~8%, acima de 5%."},
+{p:"Como repetir as medidas de dobras?",o:["3× seguidas no mesmo ponto","Em ciclos: todas as dobras, depois todas de novo","Só uma vez","Alternar os lados"],c:1,e:"Evita a compressão do tecido."},
+{p:"Atleta em dieta muito restrita: o que pode acontecer na avaliação?",o:["% G subestimada","Massa magra subestimada e % G maior","Nada","Massa óssea menor"],c:1,e:"Glicogênio e água em baixa."},
+{p:"Homem com cintura de 86 cm e RCQ 0,78 tem…",o:["Risco alto","Baixo risco metabólico","Obesidade abdominal","Sarcopenia"],c:1,e:"Corte de cintura de 94 cm; RCQ bem abaixo de 0,9."},
+{p:"Peso 100 kg, MG 8, residual 24,1, óssea 12. Massa muscular:",o:["92 kg","55,9 kg","68 kg","76 kg"],c:1,e:"100 − 8 − 24,1 − 12 = 55,9."},
+{p:"Com obesos em que a pinça não fecha, o melhor é…",o:["Não avaliar","Forçar a pinça","Usar poucas dobras e comparar os valores brutos","Usar só o IMC"],c:2,e:"Mesmo sem % G, a evolução das dobras mostra o resultado."},
+{p:"Qual dobra NÃO faz parte das 7 de Pollock?",o:["Axilar média","Bíceps","Coxa","Peitoral"],c:1,e:"Bíceps é extra."}];
+</script>
+<script src="app.js"></script>
+</body></html>

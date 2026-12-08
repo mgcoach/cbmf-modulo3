@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 2 · Imagem corporal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{color:#fff}
+.bars div{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:8px;margin:6px 0}
+.bars i{display:block;height:18px;border-radius:999px}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Eletiva: Corpo e Mente</a><span class="sp"></span><b>Aula 2 de 4</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Eletiva · Aula 2</div>
+<h1>Imagem corporal: o prédio que a gente constrói desde bebê</h1>
+<p class="lead">Esquema × imagem corporal, as fontes pessoal, social e cultural, como a imagem se forma da infância à vida adulta e o que um estudo com crianças de 9 a 14 anos mostrou sobre peso e percepção do corpo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 300" role="img" aria-label="Prédio em camadas: fundação, base, paredes e móveis, com balões de eventos emocionais">
+<g font-size="13" font-weight="700">
+<rect x="150" y="236" width="220" height="40" fill="#5a3b2a"/>
+<text x="260" y="261" text-anchor="middle" fill="#fff">Fundação · 0–8 anos</text>
+<rect x="160" y="190" width="200" height="46" fill="#8a4fd6"/>
+<text x="260" y="218" text-anchor="middle" fill="#fff">Base · 8 anos → puberdade</text>
+<rect x="170" y="126" width="180" height="64" fill="#2f5fd0"/>
+<text x="260" y="162" text-anchor="middle" fill="#fff">Paredes · adolescência</text>
+<rect x="180" y="72" width="160" height="54" fill="#ff6b1a"/>
+<text x="260" y="104" text-anchor="middle" fill="#fff">Móveis · vida adulta</text>
+<path d="M170 72 L260 30 L350 72 Z" fill="#ffb07a"/>
+<line x1="160" y1="190" x2="360" y2="190" stroke="#fff" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="372" y="194" fill="#c62839" font-size="12">ruptura da puberdade</text>
+<g fill="#c62839" opacity=".85"><circle cx="90" cy="110" r="14"/><circle cx="60" cy="160" r="11"/><circle cx="105" cy="200" r="9"/></g>
+<g fill="#1f9d6b" opacity=".85"><circle cx="440" cy="80" r="12"/><circle cx="470" cy="130" r="9"/></g>
+<g stroke="#bfb2a8"><line x1="90" y1="124" x2="150" y2="250"/><line x1="60" y1="171" x2="150" y2="255"/><line x1="440" y1="92" x2="370" y2="250"/></g>
+<text x="40" y="70" fill="currentColor" font-weight="400" font-size="12">balões = eventos</text>
+<text x="40" y="86" fill="currentColor" font-weight="400" font-size="12">com carga emocional</text></g>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#carro">Emoções no carro</a><a href="#esquema">Esquema × imagem</a><a href="#social">Corpo social</a><a href="#lab">Laboratório: o prédio</a><a href="#estudo">O estudo</a><a href="#treino">No treino</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Só existimos através do outro: a <b>relacionalidade</b> molda até a forma como vemos o corpo. O <b>esquema corporal</b> é o mapa automático do corpo (onde estão braço e perna, até onde alcanço); a <b>imagem corporal</b> é como vejo e sinto meu corpo, construída por experiências pessoais, sociais e culturais. Ela se forma em camadas, como um prédio: fundação na primeira infância, ruptura na puberdade e camadas na vida adulta. Num estudo com jovens de 9 a 14 anos, os que tinham sobrepeso mostraram mais desconexão com o próprio corpo.</div>
+
+<h2 id="carro">Emoções: crianças no banco de trás</h2>
+<div class="duo">
+<div class="box"><b class="t" style="color:#c62839">Nem no volante…</b>Emoção não dirige o carro: agir só pelo impulso tira o controle.</div>
+<div class="box"><b class="t" style="color:#2f5fd0">…nem no porta-malas</b>Esconder e reprimir a emoção gera outros problemas (lembra dos sintomas de Freud?). O lugar dela é o banco de trás: presente, ouvida e cuidada.</div></div>
+<p>Com Freud, a frase muda de “penso, logo existo” para algo como <b>“sinto, logo existo”</b>.</p>
+
+<h2 id="esquema">Esquema corporal × imagem corporal</h2>
+<figure class="fig wide">
+<svg viewBox="0 0 640 220" role="img" aria-label="Comparação: esquema corporal (mapa automático) e imagem corporal (como vejo e sinto o corpo)">
+<g font-size="14" font-weight="700">
+<rect x="10" y="10" width="300" height="200" rx="18" fill="#eaf3ff"/>
+<rect x="330" y="10" width="300" height="200" rx="18" fill="#fff1e8"/>
+<text x="160" y="40" text-anchor="middle" fill="#2f5fd0">ESQUEMA CORPORAL</text>
+<text x="480" y="40" text-anchor="middle" fill="#ff6b1a">IMAGEM CORPORAL</text>
+<g transform="translate(100,60)" fill="none" stroke="#2f5fd0" stroke-width="3">
+<circle cx="0" cy="14" r="12"/><line x1="0" y1="26" x2="0" y2="80"/><line x1="0" y1="40" x2="40" y2="20"/><line x1="0" y1="40" x2="-30" y2="60"/><line x1="0" y1="80" x2="-20" y2="125"/><line x1="0" y1="80" x2="20" y2="125"/>
+<rect x="44" y="6" width="14" height="24" rx="4" fill="#2f5fd0" opacity=".3"/></g>
+<text x="200" y="100" fill="currentColor" font-weight="400" font-size="12">alcanço a garrafa?</text>
+<text x="200" y="118" fill="currentColor" font-weight="400" font-size="12">equilíbrio, tamanho,</text>
+<text x="200" y="136" fill="currentColor" font-weight="400" font-size="12">posição — automático</text>
+<text x="200" y="164" fill="currentColor" font-weight="400" font-size="12">ex.: a cambalhota</text>
+<g transform="translate(410,60)">
+<rect x="-28" y="0" width="56" height="130" rx="8" fill="#fff" stroke="#bfb2a8" stroke-width="3"/>
+<ellipse cx="0" cy="65" rx="16" ry="44" fill="#ffb07a"/><circle cx="0" cy="24" r="10" fill="#ff6b1a"/></g>
+<text x="460" y="90" fill="currentColor" font-weight="400" font-size="12">como me vejo e sinto</text>
+<text x="460" y="108" fill="currentColor" font-weight="400" font-size="12">dados objetivos</text>
+<text x="460" y="126" fill="currentColor" font-weight="400" font-size="12">+ subjetivos</text>
+<text x="460" y="154" fill="currentColor" font-weight="400" font-size="12">pessoal · social · cultural</text></g>
+</svg></figure>
+<div class="tri">
+<div class="box"><b class="t" style="color:#ff6b1a">Pessoal</b>O que percebo, sinto e penso do meu corpo, inclusive no espelho.</div>
+<div class="box"><b class="t" style="color:#2f5fd0">Social</b>Como os cuidadores falam do próprio corpo e do da criança (“está magro”, “está grande”), e a comparação com os amigos.</div>
+<div class="box"><b class="t" style="color:#8a4fd6">Cultural</b>O que a sociedade, a mídia e as redes dizem que o corpo deve ser — hoje desde muito cedo.</div></div>
+<p><b>Objetivo × subjetivo:</b> um IMC de sobrepeso é um dado objetivo. Uma criança pode viver isso sem sofrer; outra pode se isolar, se pesar o tempo todo e ter problemas com a comida. O dado é o mesmo; a <b>interpretação</b> muda tudo.</p>
+<p>A <b>pele</b> é a fronteira entre o eu e o mundo. Não por acaso, várias doenças de pele pioram com estresse, burnout e ansiedade.</p>
+
+<h2 id="social">O corpo social</h2>
+<ul><li><b>Pierre Bourdieu</b> (sociólogo): o corpo não é uma tela passiva — ele internaliza e reflete normas e valores da sociedade.</li>
+<li><b>Mary Douglas</b> (antropóloga): o corpo como metáfora da sociedade; tatuagens, cicatrizes e rituais expressam as crenças de uma comunidade.</li>
+<li>Compare fotos de praia dos anos 1970 com as de hoje: os corpos refletem a época (mais ultraprocessados, mais tempo sentado, menos tempo, mais ansiedade).</li>
+<li>O ambiente influencia, para o bem ou para o mal, o conforto, a autonomia, o cuidado e o risco de o corpo virar mercadoria ou imagem para a rede social.</li></ul>
+
+<h2 id="lab">Laboratório: construindo o prédio</h2>
+<p>Ficam gravados os eventos com grande <b>carga emocional</b> (bons ou ruins). Eles funcionam como fotografias, não como o vídeo inteiro: são recortes editados.</p>
+<div class="lab">
+<div class="pills" id="fs"><button data-v="0">Primeira infância</button><button data-v="1">Segunda infância</button><button data-v="2">Puberdade e adolescência</button><button data-v="3">Vida adulta</button></div>
+<h3 id="ft" style="margin:6px 0"></h3>
+<p id="fd"></p>
+</div>
+
+<div class="box ex"><b class="t">Reflexão (pause aqui)</b>Na adolescência, como você via seu corpo? Hoje você está confortável na própria pele? Quanto disso é seu, e quanto é demanda da mídia e dos padrões? Onde fica o meio-termo entre o seu cuidado e o que vem de fora?</div>
+
+<h2 id="estudo">O estudo: o desenho do próprio corpo</h2>
+<p>Estudo em escolas do interior de São Paulo com jovens de <b>9 a 14 anos</b>, meninos e meninas, com IMC normal ou com sobrepeso/obesidade, acompanhados por profissionais de educação física. A hipótese: quanto mais estruturado o ego (a “fundação”), mais integrada a percepção do corpo, independentemente do peso.</p>
+<p>Os jovens desenharam uma pessoa livremente e marcaram partes do corpo. Os avaliadores analisaram:</p>
+<div class="tri">
+<div class="box"><b class="t">Controle corporal</b>Como o corpo ocupa o espaço da folha (fronteiras).</div>
+<div class="box"><b class="t">Integração</b>Simetria e proporção entre as partes (adolescentes tendem a desenhar corpo grande e cabeça pequena).</div>
+<div class="box"><b class="t">Eixo e traço</b>Alinhamento em relação à linha média; força e estilo do traço (tensão).</div></div>
+<h3>Desconexão de postura e contorno corporal</h3>
+<div class="bars">
+<div><span>Com sobrepeso</span><i style="width:100%;background:#c62839"></i><b>100%</b></div>
+<div><span>Meninas, IMC normal</span><i style="width:57%;background:#ff6b1a"></i><b>57%</b></div>
+<div><span>Meninos, IMC normal</span><i style="width:45%;background:#2f5fd0"></i><b>45%</b></div></div>
+<ul><li>Meninas com obesidade mostraram mais alteração de percepção e limites corporais mais indefinidos — possivelmente pela maior cobrança estética sobre elas.</li>
+<li>Meninos com sobrepeso tiveram postura corporal mais fechada.</li></ul>
+
+<h2 id="treino">E no treino?</h2>
+<p>O aluno chega com um dado objetivo (“preciso perder peso”) e uma relação subjetiva com o corpo e a comida, construída ao longo de anos. Existe quem se sente gordo sendo magro, e quem se sente fraco sendo forte. Nem sempre o que a pessoa pede é o que ela precisa: escute o que não está sendo dito.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Esquema = GPS; imagem = espelho.”</b> O GPS diz onde as partes estão; o espelho mostra como me sinto. E o prédio: <b>fundação, base, paredes, móveis</b> = 0–8 anos, até a puberdade, adolescência, adulto.</div>
+
+<div class="box prof"><b class="t">Leitura crítica</b>
+<b>1.</b> A aula chama o esquema corporal de “percepção consciente”, mas a definição mais aceita é o contrário: o esquema é <b>sensório-motor e majoritariamente automático</b> (como a própria aula descreve depois). A imagem corporal é que envolve percepção consciente, sentimentos e atitudes.<br>
+<b>2.</b> “O açúcar é a pior droga, pior que álcool ou cocaína” é exagero. O excesso de açúcar e de ultraprocessados pesa na obesidade, mas a obesidade é multifatorial (genética, ambiente, sono, renda, atividade). Não há evidência de que o açúcar vicie como as drogas em humanos.<br>
+<b>3.</b> Sobre “deixar o bebê chorar”: estudos com técnicas graduais de sono a partir de cerca de 6 meses não mostraram prejuízo ao vínculo nem ao comportamento a longo prazo. A resposta rápida e o colo são essenciais no início, mas o tema tem nuances.<br>
+<b>4.</b> Tratar a obesidade como “sintoma de que algo não vai bem na família” pode virar estigma. O estudo é transversal: mostra associação, não causa. E testes projetivos de desenho têm validade limitada.<br>
+<b>5.</b> A ideia da pele como fronteira psíquica é mais associada a Didier Anzieu (“Eu-pele”) do que a Jung.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-01.html"><small>Anterior</small>Aula 1 — Corpo e mente</a><a href="aula-03.html"><small>Próxima</small>Aula 3 — Transtorno de imagem</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var C=['#5a3b2a','#8a4fd6','#2f5fd0','#ff6b1a'];
+var V=[
+['Fundação · 0 a 8 anos','Na visão de Winnicott, o bebê começa se sentindo “um só” com a mãe. Ele chora e alguém vem: colo, leite, toque. As pequenas falhas naturais da mãe ensinam que ela é outra pessoa, mas uma base segura. O toque (“cadê o pezinho?”) desenha os limites do corpo. Depois vem a linguagem: a criança absorve como os pais falam de corpo, beleza e padrões, e forma seus ideais (o pai “super-herói”). Na escola, ela compara e percebe as diferenças.'],
+['Base · 8 anos até a puberdade','O corpo ainda é infantil. A criança já entende a rotina, os cuidadores e a escola, e se posiciona entre os colegas. Os “balões” emocionais continuam se acumulando, muitos sem lembrança consciente.'],
+['Paredes · puberdade e adolescência','Ruptura: menarca (cerca de 11–13 anos), estirão, pelos, mudança de forma. É preciso viver o luto do corpo infantil e reconstruir o esquema e a imagem corporal. Moletom no calor de 35 °C: vontade de esconder o corpo. Grupo, experimentação, drogas, sexualidade. Muitos transtornos mentais começam aqui, e uma fundação frágil faz o prédio balançar.'],
+['Móveis · vida adulta','Pintar paredes, mobiliar, decorar: novas camadas sobre a estrutura que já existe. O adulto chega com tudo acumulado. Pelas relações, dá para descobrir o que está saudável e ganhar flexibilidade, com uma vida menos sofrida.']];
+var b=document.querySelectorAll('#fs button');
+function s(i){b.forEach(function(x){var on=+x.dataset.v===i;x.classList.toggle('on',on);x.style.background=on?C[+x.dataset.v]:'#fff';x.style.borderColor=C[+x.dataset.v]});
+var t=document.getElementById('ft');t.textContent=V[i][0];t.style.color=C[i];document.getElementById('fd').textContent=V[i][1]}
+b.forEach(function(x){x.onclick=function(){s(+x.dataset.v)}});s(0);
+})();
+window.FLASH=[
+["Relacionalidade","Só existimos através do outro."],
+["Esquema corporal","Mapa sensório-motor automático: posição, tamanho, alcance."],
+["Imagem corporal","Como vejo e sinto o corpo: pessoal + social + cultural."],
+["Objetivo × subjetivo","O mesmo IMC, interpretações diferentes."],
+["Bourdieu","O corpo internaliza e reflete as normas sociais."],
+["Mary Douglas","O corpo como metáfora da sociedade."],
+["Winnicott","Bebê “um só” com a mãe; o toque delimita o corpo."],
+["Luto do corpo infantil","Ruptura da puberdade; reconstruir esquema e imagem."],
+["Memória emocional","Fica a carga emocional: foto, não vídeo."],
+["Estudo DPC","Desconexão: 100% com sobrepeso × 45–57% com IMC normal."]];
+window.QUIZ=[
+{p:"Saber se você alcança a garrafa sem pensar é função do…",o:["Imagem corporal","Esquema corporal","Superego","Corpo social"],c:1,e:"Mapa sensório-motor automático."},
+{p:"Na metáfora do carro, as emoções devem ficar…",o:["No volante","No porta-malas","No banco de trás","Fora do carro"],c:2,e:"Presentes e cuidadas, sem dirigir."},
+{p:"A “ruptura” do prédio acontece na…",o:["Primeira infância","Puberdade","Vida adulta","Velhice"],c:1,e:"Luto do corpo infantil."},
+{p:"No estudo, quem mostrou maior desconexão de postura e contorno?",o:["Meninos com IMC normal","Meninas com IMC normal","Jovens com sobrepeso","Ninguém"],c:2,e:"100% entre os com sobrepeso."},
+{p:"Qual frase está correta?",o:["Açúcar vicia como cocaína","Obesidade tem uma causa única","Associação em estudo transversal não prova causa","Esquema corporal é sempre consciente"],c:2,e:"Leitura crítica."}];
+</script>
+<script src="app.js"></script>
+</body></html>

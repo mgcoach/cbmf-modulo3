@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 11 · Estatística 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:640px){.calc{grid-template-columns:1fr 1fr}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.9em;gap:4px}
+.calc input{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.big{font-family:Outfit,sans-serif;font-size:2em;font-weight:700;color:var(--or)}
+.scale{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:8px 0}
+.scale i{flex:1}
+.mark{position:relative;height:14px}
+.mark b{position:absolute;top:0;width:3px;height:14px;background:#222;transform:translateX(-1px)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 11 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 11</div>
+<h1>Estatística 1</h1>
+<p class="lead">O mínimo de estatística para não cair em pegadinha: medidas descritivas, tamanho de efeito, correlação, valor de p e hipótese nula, cálculo amostral, e como saber se um teste é reprodutível e válido.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 320" role="img" aria-label="Três perguntas da estatística num estudo: existe diferença (valor de p), qual o tamanho (tamanho de efeito) e a medida é confiável (reprodutibilidade e validade)">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<circle cx="110" cy="120" r="85" fill="#2f5fd0" opacity=".16" stroke="#2f5fd0" stroke-width="2"/><text x="110" y="105" font-weight="700" fill="#2f5fd0">Existe?</text><text x="110" y="128">valor de p</text><text x="110" y="148" font-size="12">hipótese nula</text>
+<circle cx="260" cy="120" r="85" fill="#ff6b1a" opacity=".18" stroke="#ff6b1a" stroke-width="2"/><text x="260" y="105" font-weight="700" fill="#ff6b1a">Quanto?</text><text x="260" y="128">tamanho de efeito</text><text x="260" y="148" font-size="12">d de Cohen, kg, %</text>
+<circle cx="410" cy="120" r="85" fill="#c62839" opacity=".13" stroke="#c62839" stroke-width="2"/><text x="410" y="105" font-weight="700" fill="#c62839">Confio?</text><text x="410" y="128">reprodutibilidade</text><text x="410" y="148" font-size="12">e validade</text>
+<text x="260" y="250" font-size="13">p pequeno não quer dizer efeito grande.</text>
+<text x="260" y="272" font-size="13">Efeito grande não vale nada se a medida não é confiável.</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#descritiva">Descritiva</a><a href="#efeito">Tamanho de efeito</a><a href="#correlacao">Correlação</a><a href="#p">Valor de p</a><a href="#amostra">Tamanho da amostra</a><a href="#reprod">Reprodutibilidade</a><a href="#tabela">CV, ETM, CCI, Bland-Altman</a><a href="#validade">Validade</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O <b>valor de p</b> diz se a diferença é estatisticamente detectável (rejeita ou não a hipótese nula); o <b>tamanho de efeito</b> diz <b>quanto</b> mudou. <b>Correlação</b> (r de −1 a +1) mede associação. O <b>cálculo amostral</b> usa α = 0,05, poder de 80% e um tamanho de efeito da variável principal. Antes de confiar num resultado, o teste precisa ser <b>reprodutível</b> (CV, erro típico, CCI, Bland-Altman) e <b>válido</b> (lógica, critério — concorrente/preditiva —, construto).</div>
+
+<h2 id="descritiva">Estatística descritiva (revisão rápida)</h2>
+<ul><li><b>Média</b>: soma ÷ n — o centro dos dados.</li>
+<li><b>Desvio padrão</b>: quanto os valores reais se afastam da média (ex. do slide: número de amigos de cada professor em torno da média).</li>
+<li><b>IC 95%</b>: se repetíssemos a amostragem 100 vezes, cerca de 95 intervalos conteriam a média da população (ex.: pesquisas de intenção de voto).</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>De novo o erro padrão aparece como “o desvio padrão da população”. O correto: EP = DP ÷ √n, a <b>precisão da média</b> (veja a aula 10). Um trecho da gravação ficou ilegível logo depois do IC 95%.</div>
+
+<h2 id="efeito">Tamanho de efeito: a magnitude</h2>
+<div class="duo">
+<div class="box"><b class="t">Bruto</b>Na unidade da variável: diferença média pós − pré do 1RM = +12 kg; espessura muscular +2 mm. Fácil de entender na prática.</div>
+<div class="box"><b class="t">Padronizado</b>Sem unidade (d de Cohen, g de Hedges…): diferença ÷ desvio padrão. Permite comparar estudos e variáveis diferentes, com faixas de pequeno, moderado e grande.</div></div>
+<p>Calcule um d de Cohen:</p>
+<div class="calc">
+<label>Média grupo A (ou pós)<input type="number" id="m1" value="110"></label>
+<label>Média grupo B (ou pré)<input type="number" id="m2" value="100"></label>
+<label>Desvio padrão (agrupado)<input type="number" id="dp" value="15" min="0.01" step="0.1"></label></div>
+<div class="box"><span class="big" id="dv">0,67</span> <b id="dc"></b>
+<div class="scale"><i style="background:#ddd"></i><i style="background:#ffd2b5"></i><i style="background:#ffa66b"></i><i style="background:#ff6b1a"></i></div>
+<div class="mark"><b id="dm"></b></div>
+<small>Referências de Cohen: &lt; 0,2 trivial · 0,2 pequeno · 0,5 moderado · ≥ 0,8 grande</small></div>
+<div class="box prof"><b class="t">Leitura crítica</b>A aula sugere que efeito grande significa “grande chance de repetir o resultado”. Não é isso: tamanho de efeito é <b>magnitude</b>. A chance de replicar depende também do tamanho da amostra, da precisão e da qualidade do estudo.</div>
+
+<h2 id="correlacao">Correlação de Pearson</h2>
+<ul><li>Mede a força da associação entre <b>duas variáveis quantitativas</b>; r vai de −1 a +1.</li>
+<li>Positiva: uma sobe, a outra sobe. Negativa: uma sobe, a outra desce. Perto de 0: sem relação linear.</li>
+<li>Também se reporta o p da correlação (p ≤ 0,05).</li></ul>
+<div class="box ex"><b class="t">Exemplo da aula</b>Um estudo encontrou que o aumento agudo da espessura muscular após a 1ª sessão (o “pump”) acompanhou a hipertrofia após 6 semanas: quanto maior um, maior o outro. Correlação, lembre, não prova causa.</div>
+
+<h2 id="p">Valor de p e hipótese nula</h2>
+<ul><li><b>H0 (nula)</b>: não há efeito/diferença (ex.: cafeína = placebo). <b>H1</b>: há efeito.</li>
+<li>Definição: probabilidade de obter um resultado <b>pelo menos tão extremo</b> quanto o observado, <b>se a H0 e os pressupostos do modelo forem verdadeiros</b>.</li>
+<li>Regra da área: α = 0,05. Se p ≤ 0,05 → rejeita H0 (diferença estatisticamente significativa).</li></ul>
+<div class="box ex"><b class="t">Cafeína × placebo: p = 0,03</b>Leitura correta: <b>se a cafeína não tivesse efeito nenhum</b>, haveria só 3% de chance de ver uma diferença igual ou maior apenas por acaso. Como 0,03 &lt; 0,05, rejeita-se H0.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>Na fala, a interpretação sai invertida (“se a hipótese não é verdadeira, ou seja, o suplemento tem efeito”). O cálculo do p sempre supõe a <b>H0 verdadeira</b> — o slide está certo. E p não é “a chance de a hipótese estar certa”, nem mede o tamanho do efeito.</div>
+<div class="box mem"><b class="t">Gatilho de memória</b>p = “<b>quão surpreso</b> eu ficaria com esse resultado se nada estivesse acontecendo”. Muito surpreso (p pequeno) → desconfio do “nada”.</div>
+
+<h2 id="amostra">Cálculo do tamanho da amostra</h2>
+<ul><li>Programas como o <b>G*Power</b>, com <b>α = 0,05</b> e <b>poder (1 − β) = 0,80</b>.</li>
+<li>Tamanho de efeito tirado de estudos parecidos, da <b>variável primária</b> (hipertrofia → estudos de hipertrofia), e de preferência <b>medida do mesmo jeito</b> (ultrassom × área de secção transversa…).</li>
+<li>Quanto maior a variabilidade dos dados, menor o efeito padronizado e <b>maior a amostra necessária</b>.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>No slide aparece “beta 0,80”. Tecnicamente, β é o erro tipo II (≈ 0,20) e 0,80 é o <b>poder</b> (1 − β).</div>
+
+<h2 id="reprod">Reprodutibilidade (teste-reteste)</h2>
+<p>O quanto um teste repetido dá o mesmo resultado. Erros podem vir do <b>avaliador</b>, do <b>avaliado</b> ou do <b>instrumento</b>. Ex.: o 1RM de manhã e à noite dá igual? É o <b>primeiro critério</b> a checar — se o teste não é reprodutível, nem adianta seguir.</p>
+
+<h2 id="tabela">CV, erro típico, CCI e Bland-Altman</h2>
+<div class="scroll"><table><tr><th>Teste</th><th>O que mede</th><th>Para que serve</th><th>Unidade</th></tr>
+<tr><td><b>Coeficiente de variação (CV)</b></td><td>Variabilidade relativa à média</td><td>Comparar variabilidade entre conjuntos</td><td>%</td></tr>
+<tr><td><b>Erro típico de medida (ETM)</b></td><td>Variação esperada entre medidas repetidas</td><td>Confiabilidade/repetibilidade (menor = melhor)</td><td>A da variável</td></tr>
+<tr><td><b>Correlação intraclasse (CCI)</b></td><td>Consistência entre medidas, avaliadores ou instrumentos</td><td>Confiabilidade de testes e avaliadores</td><td>0 a 1 (perto de 1 = melhor)</td></tr>
+<tr><td><b>Bland-Altman</b></td><td>Diferença entre dois métodos: viés e limites de concordância</td><td>Concordância com o padrão-ouro</td><td>A da variável</td></tr></table></div>
+<div class="box ex"><b class="t">Bland-Altman no remo</b>Potência média no contrarrelógio de 2.000 m × potência pico em testes incrementais com estágios de 1 min e de 3 min: os painéis mostram se cada par concorda (viés perto de zero, pontos dentro dos limites).</div>
+
+<h2 id="validade">Validade: o teste mede o que diz medir?</h2>
+<div class="scroll"><table><tr><th>Tipo</th><th>Pergunta</th><th>Exemplo</th></tr>
+<tr><td><b>Lógica</b> (de conteúdo)</td><td>Mede o que supostamente deveria?</td><td>Questionário de estresse com perguntas sobre eventos traumáticos, carga de trabalho…</td></tr>
+<tr><td><b>De critério</b></td><td>Concorda com um padrão-ouro?</td><td>Correlação, Bland-Altman, erro típico</td></tr>
+<tr><td>· Concorrente</td><td>Concorda quando medidos ao mesmo tempo?</td><td>Glicosímetro portátil × glicose de laboratório</td></tr>
+<tr><td>· Preditiva</td><td>Consegue prever o desempenho/desfecho?</td><td>Regressão: a progressão do volume-carga previu a hipertrofia (estudo da UFSCar comparando progredir por zona de RM × por %1RM)</td></tr>
+<tr><td><b>De construto</b></td><td>Discrimina grupos que deveriam ser diferentes?</td><td>O teste separa corredores amadores, recreacionais e de elite?</td></tr></table></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Reprodutível</b> = acerta <b>sempre no mesmo lugar</b>. <b>Válido</b> = acerta <b>o alvo</b>. Um teste pode ser reprodutível e inválido (sempre erra igual); sem reprodutibilidade, não há como ser válido.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-10.html"><small>Anterior</small>Aula 10 — Interpretação de gráficos</a><a href="aula-12.html"><small>Próxima</small>Aula 12 — Estatística 2</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda). Um pequeno trecho do áudio após o IC 95% ficou ilegível na transcrição.</p>
+</main>
+<script>
+(function(){
+function up(){var a=+document.getElementById('m1').value,b=+document.getElementById('m2').value,s=Math.max(+document.getElementById('dp').value,0.01),d=(a-b)/s,ad=Math.abs(d);
+document.getElementById('dv').textContent=d.toFixed(2).replace('.',',');
+document.getElementById('dc').textContent=ad<0.2?'trivial':ad<0.5?'pequeno':ad<0.8?'moderado':'grande';
+document.getElementById('dm').style.left=Math.min(ad/1.2,1)*100+'%'}
+['m1','m2','dp'].forEach(function(i){document.getElementById(i).oninput=up});up();
+})();
+window.FLASH=[
+["Tamanho de efeito bruto","Diferença na unidade da variável (kg, mm)."],
+["d de Cohen","Diferença ÷ desvio padrão: 0,2 pequeno, 0,5 moderado, 0,8 grande."],
+["Correlação de Pearson","Associação entre duas variáveis quantitativas, de −1 a +1."],
+["Hipótese nula","Não há efeito nem diferença."],
+["Valor de p","Chance de um resultado tão extremo se H0 for verdadeira."],
+["p ≤ 0,05","Rejeita H0: diferença estatisticamente significativa."],
+["Cálculo amostral","α 0,05, poder 80%, efeito da variável primária (G*Power)."],
+["Reprodutibilidade","Teste-reteste dá o mesmo resultado."],
+["Erro típico de medida","Variação entre medidas repetidas; quanto menor, melhor."],
+["CCI","Confiabilidade de 0 a 1."],
+["Validade concorrente","Concorda com o padrão-ouro medido ao mesmo tempo."],
+["Validade de construto","Discrimina grupos diferentes."],
+["Validade preditiva","Prevê desempenho ou desfecho."]];
+window.QUIZ=[
+{p:"Cafeína × placebo, p = 0,03. Interpretação correta:",o:["97% de chance de a cafeína funcionar","Se a cafeína não tivesse efeito, só 3% de chance de ver diferença igual ou maior por acaso","O efeito é grande","3% dos atletas melhoraram"],c:1,e:"O p supõe H0 verdadeira."},
+{p:"Pré 100 kg, pós 110 kg, DP 15. d de Cohen ≈",o:["0,15","0,67 (moderado)","1,5","10"],c:1,e:"10 ÷ 15 = 0,67."},
+{p:"Qual medida diz se dois avaliadores concordam entre si, de 0 a 1?",o:["CV","CCI","Valor de p","Média"],c:1,e:"Correlação intraclasse."},
+{p:"Um glicosímetro comparado com a dosagem de laboratório no mesmo momento testa a validade…",o:["De construto","Concorrente","Lógica","Preditiva"],c:1,e:"Critério medido simultaneamente."},
+{p:"Um teste que separa corredores de elite de amadores tem validade…",o:["Lógica","De construto","Concorrente","Nenhuma"],c:1,e:"Discrimina grupos."},
+{p:"No cálculo amostral, 0,80 normalmente representa…",o:["O alfa","O poder (1 − β)","O p","O tamanho de efeito"],c:1,e:"β ≈ 0,20."},
+{p:"Qual vem primeiro ao avaliar um teste novo?",o:["Validade preditiva","Reprodutibilidade","Construto","Publicação"],c:1,e:"Sem reprodutibilidade, o resto não se sustenta."}];
+</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eletiva: Corpo e Mente · CBMF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lista{display:grid;gap:10px;margin:20px 0}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none}
+a.item:hover{border-color:var(--or)}
+.item .n{font-family:Outfit;font-weight:700;font-size:26px;color:var(--or);text-align:center}
+.item .t{font-weight:600}.item .d{display:block;color:var(--mute);font-size:15px;font-weight:400}
+.tag{font-size:13px;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ok{background:color-mix(in srgb,var(--or) 16%,var(--bg));color:var(--or)}.wait{background:var(--soft);color:var(--mute)}
+div.item{opacity:.7}
+</style></head><body>
+<div class="top"><div class="in"><a href="../">← Módulo 3 · CBMF</a></div></div>
+<header class="hero">
+<div><div class="kick">CBMF · Módulo 3 · Saúde e Gestão · Eletiva</div>
+<h1>Corpo e mente</h1>
+<p class="lead">Imagem corporal, transtornos de imagem e a construção de uma relação saudável entre corpo e mente — o lado psicológico que todo treinador encontra na prática.</p></div>
+<figure class="fig"><svg viewBox="0 0 520 300" role="img" aria-label="Pessoa diante do espelho: corpo real e imagem percebida">
+<g font-family="Outfit" font-weight="600" font-size="14">
+<rect x="300" y="40" width="160" height="230" rx="80" fill="none" stroke="#bfb2a8" stroke-width="6"/>
+<g fill="#e8ddd5"><circle cx="160" cy="90" r="26"/><rect x="128" y="122" width="64" height="110" rx="24"/></g>
+<g fill="#ff6b1a" opacity=".55"><circle cx="380" cy="100" r="30"/><rect x="336" y="134" width="88" height="110" rx="32"/></g>
+<text x="160" y="270" text-anchor="middle" fill="currentColor">corpo real</text>
+<text x="380" y="290" text-anchor="middle" fill="#ff6b1a">imagem percebida</text>
+</g></svg></figure></header>
+<main>
+<div class="lista" id="l1"></div>
+<p class="src">Material de estudo pessoal a partir das aulas do curso CBMF. Status atualizado conforme cada aula é transcrita e montada.</p>
+</main>
+<script>
+{
+const A=[
+[1,"Corpo e mente","Psique e soma: Freud, Panksepp e a teoria polivagal"],
+[2,"Imagem corporal","Esquema × imagem, o prédio da infância e o estudo do desenho do corpo"],
+[3,"Transtorno de imagem","TDC, vigorexia, ortorexia, bulimia, anorexia e o papel do treinador"],
+[4,"Relação saudável corpo e mente","Seis caminhos, três exercícios de autopercepção e respiração guiada"]];
+const pronto=[1,2,3,4];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const row=([n,t,d])=>{const ok=pronto.includes(n);const nn=String(n).padStart(2,'0');
+return ok?`<a class="item" href="aula-${nn}.html"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag ok">Pronto</span></a>`
+:`<div class="item"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag wait">Em produção</span></div>`};
+document.getElementById('l1').innerHTML=A.map(row).join('');
+}
+</script>
+</body></html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 3 · Diagrama de corpo livre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.tri .box{margin:0}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.sim{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.sim label{display:block;font-weight:700;margin:6px 0}
+.sim input[type=range]{width:100%;accent-color:var(--or)}
+.sim input[type=number]{font:inherit;padding:6px;border:1.5px solid #ddd;border-radius:10px;width:110px}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:700px){.res{grid-template-columns:1fr}}
+.res div{border-radius:12px;padding:11px;background:#fff;border:1.5px solid #ffd2b5;font-size:.9em}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.4em;color:var(--or)}
+.tabs{display:flex;gap:8px;margin:10px 0}.tabs button{font:inherit;font-weight:700;border:1.5px solid #ffd2b5;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}.tabs button.on{background:var(--or);color:#fff;border-color:var(--or)}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 3 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 3</div>
+<h1>Diagrama de corpo livre</h1>
+<p class="lead">O desenho que transforma um exercício em um problema de física: o objeto, as forças que agem sobre ele e uma referência. Com ele, você compara exercícios parecidos, entende a elevação pélvica e resolve forças em cabos com o teorema de Lamy.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Diagrama de corpo livre de um ponto com três forças: peso para baixo e duas trações de cabos">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<g font-size="14">
+<line x1="40" y1="230" x2="480" y2="230" stroke="#ccc"/><line x1="260" y1="30" x2="260" y2="250" stroke="#ccc"/>
+<text x="470" y="222" fill="#999">x</text><text x="266" y="40" fill="#999">y</text>
+<circle cx="260" cy="150" r="9" fill="currentColor"/>
+<line x1="260" y1="150" x2="260" y2="240" stroke="#c62839" stroke-width="4" marker-end="url(#ar)"/><text x="270" y="232" fill="#c62839" font-weight="700">R = 100 N</text>
+<line x1="260" y1="150" x2="174" y2="60" stroke="#2f5fd0" stroke-width="4" marker-end="url(#ar)"/><text x="120" y="56" fill="#2f5fd0" font-weight="700">T</text>
+<line x1="260" y1="150" x2="340" y2="104" stroke="#1a8a3a" stroke-width="4" marker-end="url(#ar)"/><text x="350" y="100" fill="#1a8a3a" font-weight="700">T′</text>
+<text x="260" y="22" text-anchor="middle" fill="currentColor" font-weight="700">Objeto + forças + referência</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#oque">O que é</a><a href="#cinemat">Mesma cinemática, outra cinética</a><a href="#exemplos">Exemplos rápidos</a><a href="#pelvica">Elevação pélvica</a><a href="#euler">Ângulos de Euler</a><a href="#lamy">Teorema de Lamy</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O diagrama de corpo livre (DCL) é um desenho simplificado com <b>todas as forças</b> sobre um objeto (o corpo ou um segmento). Não precisa de números: algumas linhas sobre o eixo articular, a resistência e a reação do solo já mostram onde o braço de momento é maior. Exercícios com o mesmo movimento podem ter torques bem diferentes. Na elevação pélvica, o torque no quadril é <b>maior embaixo</b>; em cima cresce o do joelho.</div>
+
+<h2 id="oque">O que é e para que serve</h2>
+<div class="tri">
+<div class="box"><b class="t">1 · Objeto</b>O que está sendo estudado, em contorno simples: uma barra, uma máquina, o corpo ou um segmento.</div>
+<div class="box"><b class="t">2 · Forças</b>Setas (vetores) com direção, sentido e magnitude: peso, reações, atrito, trações.</div>
+<div class="box"><b class="t">3 · Referência</b>Um sistema de coordenadas (x, y, z) para medir ângulos e decompor forças.</div></div>
+<ul><li>Mostra a <b>magnitude</b> de cada força em equilíbrio.</li>
+<li>Permite aplicar as leis de Newton a problemas de estática e dinâmica.</li>
+<li>Deixa visível a interação das forças em exercícios complexos.</li>
+<li>Prevê como o objeto vai se comportar.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Desenhou, entendeu.”</b> O DCL existe para <b>simplificar</b>. Na prática, filmar o aluno de lado e traçar 3 linhas (eixo articular, resistência, reação do solo) já é um DCL.</div>
+
+<h2 id="cinemat">Mesmo movimento, forças diferentes</h2>
+<p>Três extensões de quadril com o joelho flexionado podem ter a mesma amplitude (cinemática) e perfis de torque diferentes (cinética).</p>
+<div class="tabs" id="tabs"><button class="on" data-k="0">Peso livre / caneleira</button><button data-k="1">Polia</button><button data-k="2">Máquina de alavanca circular</button></div>
+<svg viewBox="0 0 520 220" id="perfil" role="img" aria-label="Torque ao longo da extensão do quadril conforme o tipo de resistência"></svg>
+<p id="perfiltx" class="src"></p>
+
+<h2 id="exemplos">DCLs simples que resolvem dúvidas</h2>
+<div class="duo">
+<div class="box"><b class="t">Stiff × bom-dia</b>No bom-dia a barra nas costas fica mais longe do quadril e da lombar, e o braço de momento atua sobre <b>toda a coluna</b> (torácica e cervical incluídas). No stiff, com a barra nas mãos, a parte alta da coluna não recebe esse braço de momento.</div>
+<div class="box"><b class="t">Agachamento: tênis, descalço ou anilha no calcanhar</b>Cada opção muda a flexão de joelho e quadril e, com isso, a distância da barra e da reação do solo a cada articulação.</div>
+<div class="box"><b class="t">Hack machine</b>Reação orientada pela plataforma + componente horizontal de <b>atrito</b> no pé. Os dois juntos definem os momentos em joelho e quadril.</div>
+<div class="box"><b class="t">Reação do solo</b>Em quase todos os exercícios com peso livre, representada como vertical (o corpo mantém o centro de massa sobre a base). Atenção a exercícios em que o atrito pesa.</div></div>
+
+<h2 id="pelvica">Elevação pélvica: onde está o torque?</h2>
+<p>A barra fica praticamente sobre o quadril; por isso os momentos <b>não</b> se calculam pela barra, e sim pelas <b>forças de reação</b> (3ª lei de Newton).</p>
+<ul><li>Apoios: banco nas costas e pés no chão. O pé recebe mais força, porque o centro de massa fica mais perto dele.</li>
+<li><b>Atrito</b>: as costas tendem a escorregar para trás e o pé para a frente. O atrito impede, criando componentes horizontais.</li>
+<li>Somando o componente vertical com o horizontal (vetores ponta a ponta), sai a <b>resultante</b>: é ela que define os momentos.</li></ul>
+<div class="tabs" id="ptabs"><button class="on" data-k="0">Fase baixa</button><button data-k="1">Fase alta</button></div>
+<svg viewBox="0 0 520 250" id="pelv" role="img" aria-label="Elevação pélvica: resultante da reação no pé e braços de momento para quadril e joelho"></svg>
+<div class="res"><div>Braço de momento quadril<b id="bq">—</b></div><div>Braço de momento joelho<b id="bj">—</b></div><div>Quem é mais exigido<b id="qm">—</b></div></div>
+<div class="box ex"><b class="t">“Mas eu sinto mais difícil em cima!”</b>Sentir mais difícil não é ter mais torque. Em cima o glúteo está encurtado, com menor capacidade de produzir força (relação força-comprimento). Pelo DCL, o momento extensor do quadril é <b>maior na fase baixa</b>; na alta, a resultante se afasta do joelho e a exigência do joelho cresce.</div>
+<p class="src">Esquema qualitativo, sem magnitudes reais. A análise quantitativa citada na aula (Brazil e colaboradores) usou homens treinados a ~70% de 1RM, 15 câmeras, 26 marcadores reflexivos e 3 plataformas de força, com dinâmica inversa para obter momentos, velocidade angular e potência em quadril, joelho e tornozelo.</p>
+
+<h2 id="euler">Ângulos de Euler (Newton-Euler), sem drama</h2>
+<ul><li>Descrevem a <b>orientação de um corpo no espaço</b> em relação a eixos de referência (x, y e z). Astrônomos usam a mesma lógica para orientar planetas sem ir até eles.</li>
+<li>Numa imagem 2D (vídeo), a profundidade aparece pela mudança de tamanho dos vetores. Ex.: quando alguém gira o rosto, um lado “encolhe” em relação aos pontos de referência.</li>
+<li>Nos estudos de biomecânica, as câmeras (dados cinemáticos) + plataformas de força (cinéticos) + esses cálculos dão os momentos articulares em 3D.</li></ul>
+
+<h2 id="lamy">Teorema de Lamy: forças em cabos sem decompor vetores</h2>
+<p>Se um ponto está em equilíbrio sob <b>três forças coplanares</b>, cada força dividida pelo seno do ângulo <b>oposto</b> a ela (o ângulo entre as outras duas) dá o mesmo valor:</p>
+<p style="text-align:center;font-family:Outfit;font-size:1.2em;font-weight:700">R ÷ sen(α) = T ÷ sen(β) = T′ ÷ sen(γ)</p>
+<div class="sim">
+<label>Resultante R (N): <input type="number" id="lr" value="100"></label>
+<label>Ângulo do cabo T com a linha de R: <span id="lav">30</span>°<input type="range" id="la" min="5" max="85" value="30"></label>
+<label>Ângulo do cabo T′ com a linha de R: <span id="lbv">60</span>°<input type="range" id="lb" min="5" max="85" value="60"></label>
+<svg viewBox="0 0 520 220" id="lamyfig" role="img" aria-label="Duas trações equilibrando a resultante"></svg>
+<div class="res"><div>Ângulo entre os cabos<b id="lab">—</b></div><div>Tração T<b id="lt">—</b></div><div>Tração T′<b id="lt2">—</b></div></div>
+</div>
+<div class="box ex"><b class="t">O exemplo da aula</b>Dois cabos puxando a perna em extensão + abdução de quadril, resultante de 100 N. Ângulos opostos: 90° (a R), 120° (a T) e 150° (a T′). T = 100 × sen 120° ≈ <b>86,6 N</b>; T′ = 100 × sen 150° = <b>50 N</b>. Por que 86,6 + 50 ≠ 100? Porque os cabos não estão alinhados com R: só parte de cada força contribui para a resultante.</div>
+<p>Com a força em mãos, o torque em cada articulação = força × distância perpendicular ao eixo (quadril, joelho…). O mesmo DCL vale para a remada cavalinho da <a href="aula-01.html#remada">aula 1</a>.</p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-02.html"><small>Anterior</small>Aula 2 — Relação força-comprimento</a><a href="aula-04.html"><small>Próxima</small>Aula 4 — Torque e ângulos de resistência (parte 1)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}function f(x,d){return x.toFixed(d).replace('.',',')}
+// perfis
+var P=[{n:'Peso livre / caneleira',fn:function(h){return Math.sin((h+0)*Math.PI/180)},tx:'Pico quando a coxa fica perpendicular à vertical (força peso): o maior braço de momento acontece nesse ponto e cai nas extremidades.'},
+{n:'Polia',fn:function(h){return Math.max(0,Math.cos((h-60)*Math.PI/180))},tx:'Pico quando o fêmur forma 90° com o cabo — aqui, perto de 60° de flexão do quadril (depende da altura da polia).'},
+{n:'Máquina de alavanca circular',fn:function(){return .8},tx:'Força sempre perpendicular à alavanca (raio fixo): torque praticamente constante na amplitude.'}];
+function perf(k){var s='',L=50,R=490,T=20,B=170;s+='<line x1="'+L+'" y1="'+B+'" x2="'+R+'" y2="'+B+'" stroke="#999"/><line x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+B+'" stroke="#999"/>';
+var pts=[];for(var h=120;h>=0;h-=4){var x=L+(R-L)*(120-h)/120;pts.push(x+','+(B-(B-T)*P[k].fn(h)))}
+s+='<polyline fill="none" stroke="#ff6b1a" stroke-width="4" points="'+pts.join(' ')+'"/>';
+[120,90,60,30,0].forEach(function(h){var x=L+(R-L)*(120-h)/120;s+='<text x="'+x+'" y="'+(B+16)+'" font-size="11" text-anchor="middle" fill="currentColor">'+h+'°</text>'});
+s+='<text x="'+((L+R)/2)+'" y="'+(B+36)+'" font-size="12" text-anchor="middle" fill="currentColor">Flexão do quadril (extensão →)</text><text x="'+(L+6)+'" y="'+(T+6)+'" font-size="12" fill="#ff6b1a" font-weight="700">Torque relativo</text>';
+$('perfil').innerHTML=s;$('perfiltx').textContent=P[k].tx;
+document.querySelectorAll('#tabs button').forEach(function(b){b.className=+b.dataset.k===k?'on':''})}
+document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){perf(+b.dataset.k)}});perf(0);
+// pelvica
+var F=[{q:[230,150],j:[340,120],t:[410,205],o:[120,110],dq:92,dj:12},{q:[240,95],j:[350,105],t:[410,205],o:[120,110],dq:40,dj:48}];
+function pel(k){var c=F[k],s='<defs><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62839"/></marker></defs>';
+s+='<rect x="60" y="120" width="90" height="16" rx="4" fill="#ddd"/><text x="105" y="152" text-anchor="middle" font-size="11" fill="#888">banco</text><line x1="20" y1="215" x2="500" y2="215" stroke="#bbb"/>';
+s+='<polyline fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="'+c.o[0]+','+c.o[1]+' '+c.q[0]+','+c.q[1]+' '+c.j[0]+','+c.j[1]+' '+c.t[0]+','+c.t[1]+'"/>';
+s+='<circle cx="'+c.q[0]+'" cy="'+(c.q[1]-14)+'" r="12" fill="#888"/><text x="'+c.q[0]+'" y="'+(c.q[1]-32)+'" text-anchor="middle" font-size="11" fill="#888">barra</text>';
+[['q','Quadril'],['j','Joelho']].forEach(function(p){var o=c[p[0]];s+='<circle cx="'+o[0]+'" cy="'+o[1]+'" r="7" fill="#ff6b1a"/><text x="'+o[0]+'" y="'+(o[1]+24)+'" text-anchor="middle" font-size="12" font-weight="700" fill="#ff6b1a">'+p[1]+'</text>'});
+var fx=c.t[0],fy=c.t[1]+8,ang=k?-1.92:-2.05,ex=fx+Math.cos(ang)*230,ey=fy+Math.sin(ang)*230;
+s+='<line x1="'+fx+'" y1="'+fy+'" x2="'+ex+'" y2="'+ey+'" stroke="#c62839" stroke-width="4" marker-end="url(#m2)"/><text x="'+(fx+8)+'" y="'+(fy-8)+'" font-size="12" font-weight="700" fill="#c62839">Resultante (vertical + atrito)</text>';
+$('pelv').innerHTML=s;$('bq').textContent=k?'menor':'grande';$('bj').textContent=k?'maior':'quase zero';$('qm').textContent=k?'Joelho ganha participação':'Quadril (glúteos)';
+document.querySelectorAll('#ptabs button').forEach(function(b){b.className=+b.dataset.k===k?'on':''})}
+document.querySelectorAll('#ptabs button').forEach(function(b){b.onclick=function(){pel(+b.dataset.k)}});pel(0);
+// lamy
+function lamy(){var R=+$('lr').value,a=+$('la').value,b=+$('lb').value;$('lav').textContent=a;$('lbv').textContent=b;
+var r=Math.PI/180,T=R*Math.sin(b*r)/Math.sin((a+b)*r),T2=R*Math.sin(a*r)/Math.sin((a+b)*r);
+$('lab').textContent=(a+b)+'°';$('lt').textContent=f(T,1)+' N';$('lt2').textContent=f(T2,1)+' N';
+var cx=260,cy=120,s='<defs><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>',sc=0.9;
+s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+cx+'" y2="'+(cy+R*sc*.9)+'" stroke="#c62839" stroke-width="4" marker-end="url(#m3)"/><text x="'+(cx+8)+'" y="'+(cy+60)+'" fill="#c62839" font-weight="700" font-size="13">R</text>';
+var x1=cx-Math.sin(a*r)*T*sc,y1=cy-Math.cos(a*r)*T*sc,x2=cx+Math.sin(b*r)*T2*sc,y2=cy-Math.cos(b*r)*T2*sc;
+s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x1+'" y2="'+y1+'" stroke="#2f5fd0" stroke-width="4" marker-end="url(#m3)"/><text x="'+(x1-14)+'" y="'+(y1-4)+'" fill="#2f5fd0" font-weight="700" font-size="13">T</text>';
+s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x2+'" y2="'+y2+'" stroke="#1a8a3a" stroke-width="4" marker-end="url(#m3)"/><text x="'+(x2+6)+'" y="'+(y2-4)+'" fill="#1a8a3a" font-weight="700" font-size="13">T′</text>';
+s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+cx+'" y2="10" stroke="#bbb" stroke-dasharray="4 4"/><circle cx="'+cx+'" cy="'+cy+'" r="6" fill="currentColor"/>';
+$('lamyfig').innerHTML=s}
+['lr','la','lb'].forEach(function(i){$(i).oninput=lamy});lamy();
+})();
+window.FLASH=[
+["Diagrama de corpo livre","Desenho de todas as forças que agem sobre um objeto."],
+["3 componentes do DCL","Objeto, forças (vetores) e referência (coordenadas)."],
+["Cinemática × cinética","Mesmo movimento pode ter forças e torques diferentes."],
+["Pico com peso livre","Segmento perpendicular à vertical."],
+["Pico com polia","Segmento perpendicular ao cabo."],
+["Máquina de raio fixo","Força perpendicular à alavanca: torque ~constante."],
+["Elevação pélvica — fase baixa","Torque grande no quadril, quase nenhum no joelho."],
+["Elevação pélvica — fase alta","Menos quadril, mais joelho."],
+["Atrito na elevação pélvica","Costas tendem para trás, pés para frente: componentes horizontais."],
+["Ângulos de Euler","Orientação de um corpo no espaço (x, y, z)."],
+["Teorema de Lamy","F ÷ sen(ângulo oposto) constante, para 3 forças coplanares em equilíbrio."],
+["Exemplo de Lamy","R 100 N; T = 86,6 N; T′ = 50 N."]];
+window.QUIZ=[
+{p:"Qual NÃO é um componente do diagrama de corpo livre?",o:["Objeto","Forças","Referência","Percepção de esforço"],c:3,e:"Objeto, forças e referência."},
+{p:"Na elevação pélvica, os momentos articulares devem ser estimados a partir…",o:["Da barra sobre o quadril","Das forças de reação (banco e pés), com atrito","Da amplitude articular","Da sensação do aluno"],c:1,e:"A barra fica quase sobre o eixo."},
+{p:"Onde é maior o momento extensor de quadril na elevação pélvica?",o:["Fase alta","Fase baixa","Igual","Não há"],c:1,e:"A resultante passa longe do quadril e perto do joelho."},
+{p:"No bom-dia, comparado ao stiff…",o:["A coluna inteira recebe braço de momento","Não há torque na coluna","O torque no quadril é menor","A barra fica mais perto do quadril"],c:0,e:"A barra fica nas costas, longe dos eixos."},
+{p:"Lamy: R = 100 N, ângulo oposto a R = 90°, ângulo oposto a T = 120°. T ≈",o:["50 N","86,6 N","100 N","120 N"],c:1,e:"100 × sen 120°."},
+{p:"Em máquina com alavanca de raio fixo, o torque na máquina tende a ser…",o:["Crescente","Decrescente","Constante","Zero"],c:2,e:"Força sempre perpendicular à alavanca."}];
+</script>
+<script src="app.js"></script>
+</body></html>

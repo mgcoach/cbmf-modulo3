@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 24 · Aula prática (parte 9)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.tri .box,.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.bar{height:16px;border-radius:999px;background:#f1e6de;overflow:hidden;margin:4px 0 10px}.bar i{display:block;height:100%;border-radius:999px;transition:width .3s}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 24 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 24 · Prática</div>
+<h1>Braços e escápulas: alongar com direção e mover com controle</h1>
+<p class="lead">Flexores e extensores do punho, bíceps, tríceps × escápula, alongamentos uni e bilaterais da cintura escapular, serrátil anterior e por que, na correção, movimento vem antes da carga.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Push-up de serrátil: braços estendidos, escápulas protraem e retraem">
+<g font-size="13" font-weight="700">
+<line x1="40" y1="240" x2="480" y2="240" stroke="#bfb2a8" stroke-width="4"/>
+<path d="M120 236 L200 180 L360 165" fill="none" stroke="#e8ddd5" stroke-width="20" stroke-linecap="round"/>
+<circle cx="380" cy="150" r="18" fill="#e8ddd5"/>
+<line x1="340" y1="170" x2="345" y2="236" stroke="#e8ddd5" stroke-width="12" stroke-linecap="round"/>
+<path d="M300 150 Q320 120 345 150" fill="none" stroke="#ff6b1a" stroke-width="6"/>
+<path d="M300 135 L300 110 M345 135 L345 110" stroke="#2f5fd0" stroke-width="3"/>
+<path d="M290 108 L310 108 L300 96 Z M335 108 L355 108 L345 96 Z" fill="#2f5fd0"/>
+<text x="250" y="80" fill="#2f5fd0">protração ↑ / retração ↓</text>
+<text x="380" y="210" fill="currentColor" font-weight="400">cotovelos estendidos</text>
+<text x="60" y="200" fill="currentColor" font-weight="400">apoio nos joelhos</text></g>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#punho">Punho</a><a href="#biceps">Bíceps</a><a href="#triceps">Tríceps × escápula</a><a href="#lab">Laboratório</a><a href="#escap">Escápulas</a><a href="#serratil">Serrátil</a><a href="#carga">Movimento × carga</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Todo músculo tem componentes tônicos e fásicos, então também se alonga o que “não precisa tanto”. O segredo é <b>direcionar</b>: mudar o ângulo de cotovelo e ombro muda o que alonga (tríceps ou escápula). Alongamentos podem ser uni ou bilaterais conforme o desvio. Para o serrátil, <b>push-up de serrátil</b> e flexão total com retração. Na correção, primeiro <b>movimento controlado</b>, depois carga.</div>
+
+<h2 id="punho">Flexores e extensores do punho</h2>
+<p>Comuns em quem digita o dia todo. <b>Flexores</b>: braço estendido, palma para frente, puxar mão e dedos para trás. <b>Extensores</b>: puxar o dorso da mão em direção ao antebraço. Variações com rotação interna do braço.</p>
+
+<h2 id="biceps">Bíceps</h2>
+<ul><li>Braço atrás da linha do ombro (extensão) já alonga; elevar a mão aumenta.</li>
+<li>Com bastão atrás do corpo, pegada na largura dos ombros.</li>
+<li>Na parede/batente, em extensão simples ou em abdução + extensão: para o bíceps é igual; a escolha depende do conforto do ombro.</li></ul>
+
+<h2 id="triceps">Tríceps × escápula: direcione</h2>
+<div class="duo">
+<div class="box"><b class="t" style="color:#2f5fd0">Foco no tríceps</b>Ombro flexionado e <b>cotovelo bem flexionado</b> (mão perto do trapézio); puxar o cotovelo.</div>
+<div class="box"><b class="t" style="color:#c62839">Foco na escápula</b>Menos flexão do cotovelo e puxar o cotovelo para o lado oposto: a tensão vai para a rotação da escápula e o grande dorsal.</div></div>
+<p>Pergunte ao aluno onde sente — é assim que se ajusta o alvo.</p>
+
+<h2 id="lab">Laboratório: onde o alongamento vai</h2>
+<div class="lab">
+<div class="pills" id="tc"><button data-v="0" class="on">Cotovelo bem flexionado</button><button data-v="1">Cotovelo pouco flexionado</button></div>
+<div>Tríceps</div><div class="bar"><i id="b1" style="background:#2f5fd0"></i></div>
+<div>Escápula / grande dorsal</div><div class="bar"><i id="b2" style="background:#c62839"></i></div>
+<p id="bt"></p>
+</div>
+
+<h2 id="escap">Alongamentos da cintura escapular</h2>
+<ul><li><b>Bilateral</b> (excesso de retração): abraçar os próprios ombros e apertar — afasta as escápulas.</li>
+<li><b>Unilateral</b>: braço estendido cruzando o peito, puxado pelo cotovelo/abaixo do ombro. Rotação externa ou interna do braço mudam a região mais alongada.</li>
+<li>Com desvio de um lado só: lado comprometido 2–3 séries; o outro, 1 de manutenção.</li>
+<li>Antes de alongar escápulas, confira se o problema não é <b>peitoral</b> tenso puxando a escápula.</li></ul>
+
+<h2 id="serratil">Serrátil anterior</h2>
+<div class="duo">
+<div class="box"><b class="t">Push-up de serrátil</b>Apoio (joelhos no chão, se preciso), cotovelos estendidos: só a escápula se move — retrair e protrair. 12–20 repetições, controlando.</div>
+<div class="box"><b class="t">Flexão total com retração</b>Toalha ou bastão, pegada supinada na largura dos ombros: manter escápulas retraídas e elevar os braços até a flexão total; voltar.</div></div>
+
+<h2 id="carga">Movimento antes da carga</h2>
+<p>Na correção de ritmos (escapular, lombopélvico), o foco é o padrão. Carga alta cedo demais pode gerar compensações. Depois que o movimento está limpo, a carga entra para fortalecer.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Cotovelo dobrado = tríceps; cotovelo solto = escápula.”</b> E <b>“primeiro o padrão, depois o peso”</b>.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>Escápula alada costuma vir de <b>fraqueza</b> (ou lesão nervosa) do serrátil anterior, não de serrátil “forte demais” ou encurtado, como sugerido na aula — o push-up de serrátil é justamente um exercício de <b>fortalecimento</b>. Também não há evidência de que trapézio superior grande signifique músculo “alongado e fraco”. E carga não é inimiga da correção: com técnica e progressão, o treino de força melhora controle e tolerância — apenas comece leve.</div>
+
+<div class="box resumo" style="margin-top:20px"><b class="t">Fim da disciplina 🎉</b>Você percorreu fundamentos (posturologia, neurofisiologia), avaliação estática e dinâmica, padrões alterados do pé à cabeça e a parte prática. Releia as <b>leituras críticas</b>: elas separam o que é prática clínica útil do que ainda é hipótese.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-23.html"><small>Anterior</small>Aula 23 — Aula prática (parte 8)</a><a href="index.html"><small>Fim da disciplina</small>Voltar ao índice</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var V=[[90,30,'Cotovelo bem flexionado: tríceps muito alongado (aluno sente no braço).'],[30,85,'Cotovelo pouco flexionado e puxado para o lado oposto: tensão vai para a escápula e o grande dorsal.']];
+var b=document.querySelectorAll('#tc button');
+function s(i){b.forEach(function(x){x.classList.toggle('on',+x.dataset.v===i)});document.getElementById('b1').style.width=V[i][0]+'%';document.getElementById('b2').style.width=V[i][1]+'%';document.getElementById('bt').textContent=V[i][2]}
+b.forEach(function(x){x.onclick=function(){s(+x.dataset.v)}});s(0);
+})();
+window.FLASH=[
+["Flexores do punho","Palma para frente, puxar mão e dedos para trás."],
+["Extensores do punho","Puxar o dorso da mão para o antebraço."],
+["Bíceps","Braço atrás da linha do ombro (extensão)."],
+["Tríceps","Ombro flexionado e cotovelo bem flexionado."],
+["Escápula/dorsal","Cotovelo pouco flexionado, puxado ao lado oposto."],
+["Excesso de retração","Abraçar os ombros (bilateral)."],
+["Push-up de serrátil","Cotovelos estendidos; só a escápula move."],
+["Na correção","Movimento controlado antes da carga."]];
+window.QUIZ=[
+{p:"Para direcionar o alongamento ao tríceps, o cotovelo deve estar…",o:["Estendido","Bem flexionado","Em pronação","Apoiado na parede"],c:1,e:"Afasta origem e inserção."},
+{p:"No push-up de serrátil, o que se move?",o:["Cotovelos","Só as escápulas","Quadril","Punho"],c:1,e:"Protração e retração."},
+{p:"Escápula alada costuma estar ligada a…",o:["Serrátil anterior forte demais","Fraqueza ou lesão nervosa do serrátil anterior","Bíceps encurtado","Tríceps fraco"],c:1,e:"Nervo torácico longo."},
+{p:"Desvio só de um lado: como dosar?",o:["Igual nos dois","Lado comprometido 2–3 séries; outro 1","Só o lado bom","Nenhum"],c:1,e:"Individualizar."}];
+</script>
+<script src="app.js"></script>
+</body></html>

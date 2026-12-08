@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 3 · Pequena e grande circulação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 3 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Cardiovascular · Aula 3</div>
+<h1>Circulação pulmonar e sistêmica</h1>
+<p class="lead">O trajeto completo de uma gota de sangue — do ventrículo direito ao pulmão, do ventrículo esquerdo ao músculo — e o que ela ganha e perde em cada parada.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 440" role="img" aria-label="Circuito em oito: circulação pulmonar em cima e sistêmica embaixo, com as câmaras numeradas">
+<rect x="150" y="30" width="220" height="70" rx="35" fill="#2f5fd0" opacity=".14" stroke="#2f5fd0"/>
+<text x="260" y="62" text-anchor="middle" font-size="16" font-weight="700" fill="currentColor">Pulmões</text><text x="260" y="82" text-anchor="middle" font-size="13" fill="currentColor">hematose: entra O₂, sai CO₂</text>
+<rect x="110" y="340" width="300" height="74" rx="37" fill="#ff6b1a" opacity=".16" stroke="#ff6b1a"/>
+<text x="260" y="372" text-anchor="middle" font-size="16" font-weight="700" fill="currentColor">Tecidos (ex.: músculo)</text><text x="260" y="393" text-anchor="middle" font-size="13" fill="currentColor">entrega O₂ e nutrientes, recolhe CO₂ e metabólitos</text>
+<rect x="150" y="170" width="100" height="56" rx="10" fill="#2f5fd0"/><text x="200" y="196" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">1 · AD</text><text x="200" y="214" text-anchor="middle" fill="#fff" font-size="12">recebe do corpo</text>
+<rect x="150" y="236" width="100" height="56" rx="10" fill="#2f5fd0"/><text x="200" y="262" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">2 · VD</text><text x="200" y="280" text-anchor="middle" fill="#fff" font-size="12">40 → pulmão</text>
+<rect x="270" y="170" width="100" height="56" rx="10" fill="#c62839"/><text x="320" y="196" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">6 · AE</text><text x="320" y="214" text-anchor="middle" fill="#fff" font-size="12">recebe do pulmão</text>
+<rect x="270" y="236" width="100" height="56" rx="10" fill="#c62839"/><text x="320" y="262" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">7 · VE</text><text x="320" y="280" text-anchor="middle" fill="#fff" font-size="12">120 → corpo</text>
+<g fill="none" stroke-width="5" stroke-linecap="round">
+<path d="M150 264 C 90 260, 90 120, 165 92" stroke="#2f5fd0"/>
+<path d="M355 92 C 430 120, 430 170, 372 196" stroke="#c62839"/>
+<path d="M372 264 C 450 280, 450 330, 395 352" stroke="#c62839"/>
+<path d="M125 352 C 70 330, 70 220, 148 198" stroke="#2f5fd0"/></g>
+<text x="40" y="160" font-size="13" fill="#2f5fd0" font-weight="700">3 · tronco e</text><text x="40" y="176" font-size="13" fill="#2f5fd0" font-weight="700">artérias pulmonares</text>
+<text x="400" y="140" font-size="13" fill="#c62839" font-weight="700">5 · veias</text><text x="400" y="156" font-size="13" fill="#c62839" font-weight="700">pulmonares</text>
+<text x="430" y="300" font-size="13" fill="#c62839" font-weight="700">8 · aorta</text>
+<text x="30" y="300" font-size="13" fill="#2f5fd0" font-weight="700">veias cavas</text>
+</svg>
+<figcaption>Azul = pobre em O₂, vermelho = rico em O₂. Repare: a artéria pulmonar é azul e as veias pulmonares são vermelhas — a exceção que mais confunde.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#morfo">Revisão do coração</a><a href="#trajeto">Trajeto completo</a><a href="#simult">Dois lados ao mesmo tempo</a><a href="#pequena">Pequena circulação</a><a href="#grande">Grande circulação</a><a href="#pressao">Pressões</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Pequena (pulmonar)</b>: VD → tronco pulmonar → pulmões (hematose) → veias pulmonares → AE. Fica no tórax. <b>Grande (sistêmica)</b>: VE → aorta → artérias → capilares dos tecidos (entrega O₂ e nutrientes) → veias → cavas → AD. As duas acontecem <b>ao mesmo tempo</b>, e o sangue sempre corre da <b>pressão alta para a baixa</b>.</div>
+
+<h2 id="morfo">Relembrando o interior do coração</h2>
+<ul><li>Dois átrios e dois ventrículos; o <b>VE tem mais miocárdio</b> — é assim que você identifica os lados em qualquer corte.</li>
+<li>Ventrículos separados pelo <b>septo</b> (muscular); átrios separados por septo mais fino.</li>
+<li>Valva AV direita = <b>tricúspide</b>; esquerda = <b>bicúspide ou mitral</b> (lembra a mitra, o chapéu do bispo).</li>
+<li>As valvas AV ficam presas por <b>cordas tendíneas</b> aos <b>músculos papilares</b> — impedem que a valva vire para dentro do átrio quando o ventrículo contrai.</li>
+<li>“Aorta” não tem H.</li></ul>
+
+<h2 id="trajeto">O trajeto completo, em 10 passos</h2>
+<ol>
+<li><b>Átrio direito</b> recebe sangue pobre em O₂ das cavas.</li>
+<li>Passa pela tricúspide ao <b>ventrículo direito</b>.</li>
+<li>É ejetado no <b>tronco pulmonar</b> → artérias pulmonares D e E.</li>
+<li>Arteríolas → <b>capilares pulmonares</b> em volta dos alvéolos: <b>hematose</b> (entra O₂, sai CO₂ para ser expirado).</li>
+<li>Vênulas → <b>4 veias pulmonares</b>.</li>
+<li><b>Átrio esquerdo</b>.</li>
+<li>Pela mitral ao <b>ventrículo esquerdo</b>.</li>
+<li><b>Aorta</b> → artérias → arteríolas.</li>
+<li><b>Capilares dos tecidos</b>: o sangue perde O₂ para, por exemplo, o músculo esquelético.</li>
+<li>Vênulas → veias → <b>veias cavas</b> → de volta ao átrio direito.</li></ol>
+<div class="box mem"><b class="t">Gatilho de memória</b>O nome do vaso segue a <b>direção</b>, não a cor. Saiu do coração = artéria, mesmo azul (artéria pulmonar). Voltou ao coração = veia, mesmo vermelha (veia pulmonar). Só no circuito pulmonar isso “inverte”.</div>
+<p>Dica do professor, de novo: faça seu próprio desenho do circuito. Ele chama os dele de “não são grandes obras de arte” — e mesmo assim funcionam.</p>
+
+<h2 id="simult">Os dois lados trabalham ao mesmo tempo</h2>
+<p>Enquanto o sangue está no VD, o VE <b>não está vazio</b>. Divida o coração em <b>direito e esquerdo</b>: o que acontece de um lado acontece simultaneamente do outro.</p>
+<ul><li>Sangue chegando no AD (1) ⇔ sangue chegando no AE (6).</li>
+<li>AD → VD (2) ⇔ AE → VE (7).</li>
+<li>Os ventrículos contraem <b>juntos</b>: VD → tronco pulmonar (3) e VE → aorta (8) no mesmo instante.</li></ul>
+<div class="box prof"><b class="t">Quanto sangue?</b>O professor usa números redondos: algo como 240–300 mL chegando ao coração por ciclo, ~120–150 mL em cada lado. <i>Para a prova, os valores clássicos de referência num adulto em repouso:</i> volume diastólico final de ~120 mL <b>por ventrículo</b> e volume ejetado por batimento (volume sistólico) de ~70 mL — fração de ejeção em torno de 60%. Isso vai ser detalhado na aula de débito cardíaco.</div>
+
+<h2 id="pequena">Pequena circulação (pulmonar)</h2>
+<p>Começa quando o sangue passa a valva AV e chega ao <b>VD</b>. Ele vem da grande circulação: <b>pobre em O₂, cheio de CO₂</b> e com nutrientes absorvidos na digestão.</p>
+<ul><li>Tronco pulmonar → divide o fluxo entre pulmão direito e esquerdo (metade para cada).</li>
+<li>Nos capilares que envolvem os <b>alvéolos</b>, os gases se movem por <b>difusão</b>, sempre do lado de maior pressão para o de menor: CO₂ do sangue para o alvéolo, O₂ do alvéolo para o sangue.</li>
+<li>Volta pelas veias pulmonares ao AE. O sangue fica ali enchendo o átrio até a pressão vencer a valva mitral — aí termina a pequena circulação.</li></ul>
+<p><b>Por que “pequena”?</b> Porque acontece só entre coração e pulmões, dentro da caixa torácica.</p>
+
+<h2 id="grande">Grande circulação (sistêmica)</h2>
+<p>VE → aorta → artérias sistêmicas → arteríolas → <b>capilares de cada tecido</b>, onde há troca de O₂, nutrientes e hormônios (perfusão). Cada tecido tem sua demanda:</p>
+<div class="scroll"><table><tr><th>Tecido</th><th>Dependência de O₂</th><th>Implicação</th></tr>
+<tr><td>Neurônios</td><td>Altíssima</td><td>Poucos minutos sem O₂ já causam morte celular</td></tr>
+<tr><td>Intestino / vísceras</td><td>Mais tolerante</td><td>No exercício, recebe <b>menos sangue</b> — o fluxo é desviado para o músculo</td></tr>
+<tr><td>Músculo em exercício</td><td>Sobe muito</td><td>Consome mais O₂ e devolve mais CO₂ e lactato</td></tr></table></div>
+<div class="box ex"><b class="t">Na prática do treino</b>Como o intestino recebe pouco sangue durante o esforço, o que o aluno come ou bebe <b>logo antes ou durante</b> pode causar desconforto e ser mal absorvido. Ajuste o horário e o tipo da refeição pré-treino.</div>
+<p>Depois da troca, o sangue recolhe os produtos do metabolismo (CO₂, lactato e outros), passa por vênulas e veias até as <b>cavas superior e inferior</b>, e enche o AD devagar. A tricúspide resiste no começo e só cede quando o átrio está cheio — fim da grande circulação.</p>
+<p><b>Resumo das duas</b>: uma garante a <b>hematose</b>; a outra entrega o fruto da hematose a um corpo que produz energia de forma aeróbia.</p>
+
+<h2 id="pressao">O sangue corre da pressão alta para a baixa</h2>
+<figure class="fig wide">
+<svg viewBox="0 0 760 230" role="img" aria-label="Queda da pressão do ventrículo esquerdo até as veias cavas">
+<g font-size="13" fill="currentColor">
+<line x1="60" y1="190" x2="740" y2="190" stroke="currentColor" opacity=".3"/>
+<rect x="80" y="40" width="80" height="150" rx="8" fill="#c62839"/><text x="120" y="210" text-anchor="middle">VE / aorta</text><text x="120" y="32" text-anchor="middle" font-weight="700">~120 mmHg</text>
+<rect x="200" y="110" width="80" height="80" rx="8" fill="#e45a64"/><text x="240" y="210" text-anchor="middle">Arteríolas</text>
+<rect x="320" y="160" width="80" height="30" rx="8" fill="#ff6b1a"/><text x="360" y="210" text-anchor="middle">Capilares</text>
+<rect x="440" y="174" width="80" height="16" rx="6" fill="#6f97ff"/><text x="480" y="210" text-anchor="middle">Vênulas</text>
+<rect x="560" y="184" width="80" height="6" rx="3" fill="#2f5fd0"/><text x="600" y="210" text-anchor="middle">Cavas ≈ 0</text>
+<path d="M120 60 C 300 120, 450 175, 690 186" fill="none" stroke="currentColor" stroke-dasharray="5 6" opacity=".5"/>
+<text x="560" y="110" font-weight="700">VD / artéria pulmonar:</text><text x="560" y="128">bem menor (o professor cita ~40;</text><text x="560" y="146">referência clássica ~25 mmHg)</text>
+</g></svg><figcaption>A espessura do VE se explica aqui: ele precisa gerar uma pressão muitas vezes maior que o VD.</figcaption></figure>
+<div class="box prof"><b class="t">O professor destacou (spoiler)</b>Pressão alta não é “boa” só porque empurra o sangue. Se a pressão na aorta está muito alta, o VE precisa fazer muito mais força para ejetar — e mais força crônica gera <b>hipertrofia</b>. Isso volta na aula de pressão arterial.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-02.html"><small>Anterior</small>Aula 2 — Propriedades do músculo cardíaco</a><a href="aula-04.html"><small>Próxima</small>Aula 4 — Ciclo cardíaco</a></div>
+<p class="src">Material de estudo pessoal feito a partir da aula do curso CBMF (referências citadas: Moore, Guyton e McArdle), com notas de leitura crítica.</p>
+</main>
+<script>
+window.FLASH=[
+["Pequena circulação","VD → tronco pulmonar → pulmões → veias pulmonares → AE."],
+["Grande circulação","VE → aorta → tecidos → veias cavas → AD."],
+["Hematose","Troca nos capilares pulmonares: entra O₂, sai CO₂."],
+["Artéria com sangue pobre em O₂","Tronco e artérias pulmonares."],
+["Veia com sangue rico em O₂","As 4 veias pulmonares."],
+["Por que “pequena”?","Acontece só entre coração e pulmões, dentro do tórax."],
+["Cordas tendíneas","Prendem as valvas AV aos músculos papilares."],
+["Regra do fluxo","O sangue sempre vai da pressão mais alta para a mais baixa."],
+["Pressão de ejeção do VE","~120 mmHg na aorta."],
+["Intestino no exercício","Recebe menos sangue — refeição na hora errada dá desconforto."]];
+window.QUIZ=[
+{p:"Onde começa o estudo da pequena circulação?",o:["Átrio esquerdo","Ventrículo direito","Aorta","Veia cava"],c:1,e:"Ela começa quando o sangue passa a tricúspide e chega ao VD."},
+{p:"Enquanto o VD ejeta, o que faz o VE?",o:["Está vazio","Está enchendo","Também ejeta","Está em platô atrial"],c:2,e:"Os dois ventrículos contraem juntos — VD para o pulmão, VE para a aorta."},
+{p:"Qual vaso leva sangue rico em O₂ ao coração?",o:["Veia cava superior","Artéria pulmonar","Veia pulmonar","Aorta"],c:2,e:"Veia (volta ao coração) com sangue oxigenado: veias pulmonares."},
+{p:"Por que o VE é mais grosso que o VD?",o:["Recebe mais sangue","Precisa gerar pressão muito maior","Tem mais valvas","Contrai depois"],c:1,e:"~120 mmHg na aorta contra pressões bem menores na artéria pulmonar."},
+{p:"Durante o exercício, o fluxo para o intestino…",o:["Aumenta","Diminui","Não muda","Inverte"],c:1,e:"O sangue é desviado para o músculo ativo."},
+{p:"O que move os gases entre alvéolo e sangue?",o:["Transporte ativo","Difusão a favor da diferença de pressão","Bomba Na⁺/K⁺","Valvas"],c:1,e:"Cada gás vai do lado de maior pressão parcial para o de menor."},
+{p:"Quando termina a grande circulação?",o:["Quando o sangue sai da aorta","Quando a tricúspide cede e o sangue passa ao VD","No capilar muscular","Na veia pulmonar"],c:1,e:"O sangue enche o AD; quando a tricúspide abre, começa a pequena."}];
+</script>
+<script src="app.js"></script>
+</body></html>

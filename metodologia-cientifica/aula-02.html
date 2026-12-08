@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 2 · Tipos de estudos I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.grid4{grid-template-columns:1fr}}
+.grid4 .box{margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.seg button{font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--or);background:#fff;color:inherit;cursor:pointer}
+.seg button.on{background:var(--or);color:#fff}
+#cls{min-height:4.5em}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 2 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 2</div>
+<h1>Tipos de estudos I</h1>
+<p class="lead">Como classificar uma pesquisa (natureza, abordagem, objetivo, procedimento) e a diferença que mais cai em prova: transversal × longitudinal, prospectivo × retrospectivo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 330" role="img" aria-label="Linha do tempo: retrospectivo olha do presente para o passado, transversal é um recorte no presente, prospectivo vai do presente para o futuro">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<line x1="30" y1="170" x2="490" y2="170" stroke="currentColor" stroke-width="3" opacity=".35"/>
+<text x="70" y="200">passado</text><text x="260" y="200" font-weight="700">HOJE</text><text x="450" y="200">futuro</text>
+<line x1="260" y1="60" x2="260" y2="250" stroke="#ff6b1a" stroke-width="10" opacity=".85"/>
+<text x="260" y="278" fill="#ff6b1a" font-weight="700">Transversal</text><text x="260" y="296" font-size="12">um único recorte (“foto”)</text>
+<path d="M240 120 L70 120" stroke="#2f5fd0" stroke-width="5" marker-end="url(#a1)"/>
+<text x="150" y="104" fill="#2f5fd0" font-weight="700">Retrospectivo</text><text x="150" y="146" font-size="12">desfecho já aconteceu → registros</text>
+<path d="M280 120 L450 120" stroke="#c62839" stroke-width="5" marker-end="url(#a2)"/>
+<text x="365" y="104" fill="#c62839" font-weight="700">Prospectivo</text><text x="365" y="146" font-size="12">acompanha daqui em diante</text>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f5fd0"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62839"/></marker></defs>
+</g></svg>
+<figcaption>Longitudinal = filme (vários momentos); transversal = foto (um momento).</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#classificar">4 jeitos de classificar</a><a href="#natureza">Natureza</a><a href="#abordagem">Abordagem</a><a href="#objetivo">Objetivo</a><a href="#procedimento">Procedimento</a><a href="#transversal">Transversal</a><a href="#longitudinal">Longitudinal</a><a href="#tabela">Prospectivo × retrospectivo</a><a href="#treino">Treino</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Toda pesquisa tem <b>natureza</b> (básica ou aplicada), <b>abordagem</b> (qualitativa ou quantitativa), <b>objetivo</b> (exploratório, descritivo ou explicativo/experimental) e <b>procedimento</b> (teórico ou empírico). Estudos descritivos podem ser <b>transversais</b> (um recorte, bons para descrever e correlacionar, ruins para causa) ou <b>longitudinais</b> (a mesma amostra ao longo do tempo, melhores para causa). Longitudinais podem ser <b>prospectivos</b> (presente → futuro) ou <b>retrospectivos</b> (registros do passado).</div>
+
+<h2 id="classificar">Os 4 jeitos de classificar uma pesquisa</h2>
+<p>Na área do treinamento e da musculação, predominam pesquisas descritivas, <i>ex post facto</i> (o fato já aconteceu), experimentais, quase-experimentais e de intervenção. Saber classificar o estudo é o primeiro passo para saber <b>quanto confiar</b> nele.</p>
+<div class="scroll"><table><tr><th>Critério</th><th>Opções</th></tr>
+<tr><td><b>Natureza</b></td><td>Básica · Aplicada</td></tr>
+<tr><td><b>Abordagem do problema</b></td><td>Qualitativa · Quantitativa</td></tr>
+<tr><td><b>Objetivo</b></td><td>Exploratória · Descritiva · Experimental (explicativa)</td></tr>
+<tr><td><b>Procedimento técnico</b></td><td>Teórico (bibliográfico, documental) · Empírico (diagnóstico, inter-relação, pré, quase e experimental)</td></tr></table></div>
+
+<h2 id="natureza">Natureza: básica × aplicada</h2>
+<div class="grid4">
+<div class="box"><b class="t">Básica</b>Gera conhecimento <b>sem aplicação prática prevista</b>. Estudos <i>in vitro</i>, em células e em animais, olhando mecanismos (biologia molecular, bioquímica). Pode inspirar a prática, mas depois precisa ser testada em humanos.</div>
+<div class="box"><b class="t">Aplicada</b>Gera conhecimento para <b>resolver problemas práticos</b>. Ex.: o Núcleo de Alto Rendimento (NAR, São Paulo) — treinadores de atletas olímpicos levam dúvidas e os pesquisadores fazem estudos para respondê-las (força, velocidade, potência, endurance).</div></div>
+
+<h2 id="abordagem">Abordagem: qualitativa × quantitativa</h2>
+<div class="grid4">
+<div class="box"><b class="t">Qualitativa</b>Conceitos, <b>percepções, comportamentos</b>. Observação, entrevistas, questionários. Ex.: descrever como as pessoas se comportam numa situação.</div>
+<div class="box"><b class="t">Quantitativa</b>Dados <b>numéricos</b>. Ex.: 1RM de 190 kg no agachamento; espessura muscular em mm por ultrassom pré × pós-treino; tempo nos 10 km de corredores com e sem relógio.</div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Quali</b> = <b>qual</b>idade da experiência (palavras). <b>Quanti</b> = <b>quant</b>o (números). “Qualitativo” não quer dizer “de melhor qualidade”.</div>
+
+<h2 id="objetivo">Objetivo: exploratório, descritivo, experimental</h2>
+<div class="scroll"><table><tr><th>Objetivo</th><th>O que faz</th><th>Exemplo da aula</th></tr>
+<tr><td><b>Exploratório</b></td><td>Familiariza com o problema, aprimora ideias. Costuma ser bibliográfico ou <b>estudo de caso</b>.</td><td>Um fisiculturista em dieta normal e depois em <i>low carb</i>: medir força e hipertrofia nele.</td></tr>
+<tr><td><b>Descritivo</b></td><td>Observa e descreve um fenômeno; cria <b>valores normativos</b>.</td><td>Força de jogadores das séries A, B e C: média, desvio padrão, mínimo, máximo, IC 95%.</td></tr>
+<tr><td><b>Experimental</b></td><td>Identifica fatores que <b>causam</b> ou contribuem para um fenômeno, com intervenção.</td><td>16 semanas de treino com %1RM alto × baixo; medir 1RM e hipertrofia pré e pós. Ou aeróbio contínuo × intervalado e gordura por DEXA.</td></tr></table></div>
+
+<h2 id="procedimento">Procedimento: teórico × empírico</h2>
+<ul><li><b>Teórico</b>: trabalha com conceitos, teorias e modelos existentes; não intervém na realidade, mas prepara o terreno (ex.: modelagem matemática).</li>
+<li><b>Empírico</b>: coleta dados observáveis e medidos para <b>testar a teoria</b>.</li></ul>
+<div class="box ex"><b class="t">O exemplo do professor</b>Teoria: mulheres têm mais asma e vias aéreas mais hiper-reativas → talvez sejam mais sensíveis à poluição. Estudo empírico: mulheres fazendo treino intervalado expostas à poluição do ar, coletando dados para ver se a teoria se sustenta.</div>
+<p>Descritivo × experimental: o <b>descritivo</b> registra e correlaciona <b>sem manipular</b> variáveis; o <b>experimental</b> escolhe as variáveis, controla as demais e observa o efeito — é o mais prestigiado pelo controle (ex.: treino de força melhora VO₂máx, força e economia de corrida em corredores? Grupo treino × grupo controle, pré e pós).</p>
+
+<h2 id="transversal">Estudos transversais (<i>cross-sectional</i>, de prevalência)</h2>
+<ul><li>Coleta <b>em um único momento</b> — um recorte, uma “foto”.</li>
+<li>Bons para <b>descrever</b> uma população (valores normativos de salto em jogadores de futebol, potência de membros inferiores em boxeadores) e para <b>associações/correlações</b> (espessura muscular × 1RM).</li>
+<li>Vantagens: rápidos, baratos, fáceis de organizar, sem perda amostral.</li>
+<li>Limite: <b>não estabelecem causa</b>, porque não há sequência temporal entre exposição e desfecho.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula a correlação aparece como “se uma variável influencia a outra”. Cuidado: a correlação só mostra que elas <b>andam juntas</b>. Músculo maior e mais força correlacionam, mas o transversal sozinho não diz quem causa quem (lembre da margarina × divórcios da aula 1).</div>
+
+<h2 id="longitudinal">Estudos longitudinais (coorte, <i>follow-up</i>)</h2>
+<ul><li>Observam <b>a mesma amostra</b> em vários momentos, sem necessariamente manipular nada.</li>
+<li>Ex.: a força de jogadores de futebol americano muda ao longo da temporada (pré, durante, fora de temporada)?</li>
+<li>Vantagens: mostram <b>incidência</b>, inferências causais mais precisas, menos influência da variação entre indivíduos.</li>
+<li>Limites: caros e com <b>grande perda amostral</b> com o tempo.</li></ul>
+
+<h2 id="tabela">Prospectivo × retrospectivo</h2>
+<div class="scroll"><table><tr><th>Aspecto</th><th>Prospectivo</th><th>Retrospectivo</th></tr>
+<tr><td>Momento</td><td>Do presente para o futuro</td><td>Usa registros do passado</td></tr>
+<tr><td>Tempo</td><td>Longo (acompanhar os participantes)</td><td>Curto (dados já existem)</td></tr>
+<tr><td>Controle</td><td>Maior: o pesquisador define como medir</td><td>Menor: depende da qualidade de registros feitos por outros</td></tr>
+<tr><td>Custo</td><td>Alto</td><td>Baixo</td></tr>
+<tr><td>Causalidade</td><td>Mais apto a sugerir causa e efeito</td><td>Limitada</td></tr>
+<tr><td>Exemplo</td><td>Acompanhar quem começou musculação × sedentários e ver lesões ou dores futuras</td><td>Prontuários de quem tem dor lombar crônica + fichas de treino (frequência, %1RM, volume) para achar padrões</td></tr></table></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>RETRO</b>spectivo = <b>RETRO</b>visor: olha para trás (passado). <b>PRO</b>spectivo = <b>PRO</b>gride: vai para a frente (futuro).</div>
+
+<h2 id="treino">Treino: classifique o estudo</h2>
+<p>Escolha um cenário e veja a classificação.</p>
+<div class="seg" id="segs"></div>
+<div class="box" id="cls"></div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-01.html"><small>Anterior</small>Aula 1 — Filosofia da ciência</a><a href="aula-03.html"><small>Próxima</small>Aula 3 — Tipos de estudos II</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda).</p>
+</main>
+<script>
+(function(){
+var C=[
+["Força de 200 atletas medida uma vez","<b>Descritivo transversal</b> quantitativo: um recorte para criar valores normativos."],
+["Entrevistas sobre motivação para treinar","<b>Qualitativo</b> descritivo: percepções e comportamentos, não números."],
+["Mesmos atletas medidos a cada mês por 1 ano, sem intervenção","<b>Longitudinal prospectivo</b>: mesma amostra, presente → futuro, sem manipular nada."],
+["Fichas de treino antigas de quem já se lesionou","<b>Longitudinal retrospectivo</b>: parte do desfecho e olha registros do passado."],
+["2 grupos: treino %1RM alto × baixo por 16 semanas","<b>Experimental</b>: há intervenção, grupos e medidas pré e pós."],
+["Células musculares tratadas com uma substância","Pesquisa de <b>natureza básica</b> (in vitro): mecanismo, sem aplicação prática imediata."]];
+var s=document.getElementById('segs'),o=document.getElementById('cls');
+C.forEach(function(c,i){var b=document.createElement('button');b.textContent=c[0];b.onclick=function(){[].forEach.call(s.children,function(x){x.classList.remove('on')});b.classList.add('on');o.innerHTML=c[1]};s.appendChild(b)});
+s.children[0].click();
+})();
+window.FLASH=[
+["Pesquisa básica","Gera conhecimento sem aplicação prática prevista (in vitro, animais, mecanismos)."],
+["Pesquisa aplicada","Gera conhecimento para resolver problemas práticos específicos."],
+["Qualitativa","Percepções, conceitos e comportamentos."],
+["Quantitativa","Dados numéricos: 1RM, espessura muscular, tempo de prova."],
+["Estudo de caso","Acompanha uma pessoa (ex.: um fisiculturista em duas dietas)."],
+["Descritivo","Observa e descreve sem manipular variáveis."],
+["Experimental","Manipula uma variável, controla as outras e mede o efeito."],
+["Transversal","Um único momento de coleta; descreve e correlaciona, não prova causa."],
+["Longitudinal","Mesma amostra ao longo do tempo; melhor para causa, caro, perde amostra."],
+["Prospectivo","Do presente para o futuro; mais controle e custo."],
+["Retrospectivo","Registros do passado; barato, pouco controle, causalidade limitada."],
+["Teórico × empírico","Teórico trabalha com modelos; empírico coleta dados para testá-los."]];
+window.QUIZ=[
+{p:"Medir uma única vez o salto vertical de 300 jogadores para criar valores de referência é um estudo…",o:["Longitudinal prospectivo","Transversal descritivo","Experimental","Retrospectivo"],c:1,e:"Um recorte no tempo, descrevendo uma população."},
+{p:"Qual estudo é mais apto a sugerir causa e efeito?",o:["Transversal","Prospectivo","Retrospectivo com prontuários","Estudo de caso"],c:1,e:"Acompanha do presente ao futuro, com controle das medidas."},
+{p:"Principal limite do estudo retrospectivo:",o:["É caro","Depende da qualidade de registros feitos por outros","Leva décadas","Não usa números"],c:1,e:"Menos controle sobre como os dados foram coletados."},
+{p:"Entrevistar alunos sobre por que abandonam a academia é pesquisa…",o:["Quantitativa","Qualitativa","Experimental","Básica in vitro"],c:1,e:"Percepções e comportamentos."},
+{p:"Grande desvantagem dos estudos longitudinais:",o:["Não mostram incidência","Perda amostral e custo alto","Não podem ser prospectivos","São todos qualitativos"],c:1,e:"Acompanhar pessoas por muito tempo custa caro e muita gente desiste."},
+{p:"Uma correlação forte entre espessura muscular e 1RM num estudo transversal prova que…",o:["Músculo maior causa mais força","As duas variáveis estão associadas","A força causa hipertrofia","Nada, porque é qualitativo"],c:1,e:"Transversal mostra associação, não causa."},
+{p:"Estudos com células e animais buscando mecanismos são de natureza…",o:["Aplicada","Básica","Qualitativa","Retrospectiva"],c:1,e:"Conhecimento de base, sem aplicação prevista."}];
+</script>
+<script src="app.js"></script>
+</body></html>

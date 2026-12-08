@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 5 · Gestantes, cadeirantes e crianças</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:700px){.calc{grid-template-columns:1fr 1fr}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.9em;gap:4px}
+.calc input,.calc select{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}@media(max-width:700px){.res{grid-template-columns:1fr}}
+.res div{border-radius:12px;padding:12px;background:#fff6ef;border:1.5px solid #ffd2b5}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.5em;color:var(--or)}
+.stack{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:10px 0;font-size:.75em;font-weight:700;color:#fff}
+.stack i{display:flex;align-items:center;justify-content:center;font-style:normal;white-space:nowrap;overflow:hidden}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.chk{display:grid;gap:6px;margin:10px 0}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1.5px solid #e4e4e4;border-radius:12px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--or);flex:none;margin-top:2px}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Composição Corporal</a><span class="sp"></span><b>Aula 5 de 6</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Composição Corporal · Aula 5</div>
+<h1>Gestantes, cadeirantes e crianças</h1>
+<p class="lead">Quando o protocolo padrão não serve: como acompanhar o ganho de peso na gestação, estimar estatura e peso de quem não fica em pé, avaliar crianças e adolescentes pelas curvas da OMS — e o checklist de preparo para qualquer avaliação.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Ganho de peso recomendado na gestação conforme o IMC pré-gestacional: baixo peso 12,5 a 18 kg, eutrofia 11,5 a 16, sobrepeso 7 a 11,5, obesidade 5 a 9">
+<g font-size="13" text-anchor="middle">
+<text x="260" y="22" fill="currentColor" font-weight="700">Ganho total recomendado (IOM, 2009)</text>
+<line x1="60" y1="240" x2="500" y2="240" stroke="#999"/>
+<g fill="currentColor" font-size="11"><text x="60" y="258">0</text><text x="170" y="258">5</text><text x="280" y="258">10</text><text x="390" y="258">15</text><text x="500" y="258">20 kg</text></g>
+<rect x="335" y="45" width="132" height="34" rx="8" fill="#2f5fd0"/><text x="401" y="67" fill="#fff" font-weight="700">12,5–18</text><text x="54" y="67" text-anchor="end" fill="currentColor">IMC &lt; 18,5</text>
+<rect x="313" y="95" width="99" height="34" rx="8" fill="#1a8a3a"/><text x="362" y="117" fill="#fff" font-weight="700">11,5–16</text><text x="54" y="117" text-anchor="end" fill="currentColor">18,5–24,9</text>
+<rect x="214" y="145" width="99" height="34" rx="8" fill="#f0a030"/><text x="263" y="167" fill="#fff" font-weight="700">7–11,5</text><text x="54" y="167" text-anchor="end" fill="currentColor">25–29,9</text>
+<rect x="170" y="195" width="88" height="34" rx="8" fill="#c62839"/><text x="214" y="217" fill="#fff" font-weight="700">5–9</text><text x="54" y="217" text-anchor="end" fill="currentColor">≥ 30</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#gestantes">Gestantes</a><a href="#ganho">Ganho de peso</a><a href="#cadeirantes">Cadeirantes e acamados</a><a href="#criancas">Crianças e adolescentes</a><a href="#percentis">Percentis</a><a href="#preparo">Preparo para avaliar</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Gestantes</b>: cintura, quadril e dobras do tronco perdem sentido; use peso, estatura, IMC pré-gestacional (define a meta de ganho), <b>dobra do tríceps</b> e circunferência muscular do braço — comparando a mulher com ela mesma. <b>Quem não fica em pé</b>: estime estatura pela altura do joelho ou envergadura e peso pelas equações de Chumlea. <b>Crianças</b>: IMC sozinho não separa gordura de músculo; use as curvas da OMS (peso, estatura e IMC para idade) + cintura, braço e dobras em percentis.</div>
+
+<h2 id="gestantes">Gestantes: o que muda</h2>
+<ul><li>O útero leva o centro de gravidade para a frente → aumenta a <b>lordose lombar</b>.</li>
+<li>A <b>relaxina</b> aumenta a mobilidade da pelve; o quadril alarga para acomodar o bebê.</li>
+<li>Cintura, abdome, quadril, dobras abdominal e supra-ilíaca deixam de servir; pernas podem ter edema.</li>
+<li>Medidas úteis: <b>peso, estatura, IMC</b>, <b>dobra do tríceps</b> (muda pouco na gestação), <b>circunferência do braço e CMB</b> (separa quanto é músculo). Subescapular pode ajudar.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b>Na gestante não há “valor ideal” para dobras e braço: a referência é <b>ela mesma</b> — compare mês a mês com os dados pré-gestacionais.</div>
+
+<h2 id="ganho">De onde vem o ganho de peso</h2>
+<div class="stack">
+<i style="flex:3.15;background:#ff6b1a">Feto 2,7–3,6</i><i style="flex:1.15;background:#4aa3df">Líq. amn.</i><i style="flex:1.15;background:#7a3cf0">Placenta</i><i style="flex:1.7;background:#c62839">Sangue 1,6–1,8</i><i style="flex:1.15;background:#2f5fd0">Líq. extracel.</i><i style="flex:1.6;background:#f0a030">Útero 1,4–1,8</i><i style="flex:.8;background:#888">Mamas</i><i style="flex:4.05;background:#1a8a3a">Depósitos maternos 3,6–4,5</i></div>
+<p class="src">Valores em kg: feto 2,7–3,6; líquido amniótico 0,9–1,4; placenta 0,9–1,4; volume sanguíneo 1,6–1,8; líquido extracelular 0,9–1,4; útero 1,4–1,8; mamas 0,7–0,9; depósitos maternos (tecido adiposo) 3,6–4,5.</p>
+<div class="calc">
+<label>Peso pré-gestacional (kg)<input type="number" id="pp" value="62" step="0.1"></label>
+<label>Estatura (m)<input type="number" id="ge" value="1.62" step="0.01"></label>
+<label>Semana gestacional<input type="number" id="sg" value="24" min="1" max="42"></label>
+<label>Peso atual (kg)<input type="number" id="pa" value="68" step="0.1"></label></div>
+<div class="res"><div>IMC pré-gestacional<b id="ipg">—</b><span id="ipgc"></span></div><div>Meta total (IOM)<b id="meta">—</b><span id="sem"></span></div><div>Ganho até agora<b id="gan">—</b><span id="ganc"></span></div></div>
+<p class="src">Estimativa simples: ~1–2 kg no 1º trimestre e o ganho semanal do IOM a partir da 14ª semana. Para acompanhar semana a semana, use a curva de IMC por semana gestacional (Atalah, adotada pelo Ministério da Saúde).</p>
+
+<h2 id="cadeirantes">Cadeirantes, acamados e idosos curvados</h2>
+<p>Sem conseguir ficar em pé e ereto, peso e estatura precisam ser <b>estimados</b> a partir de outras medidas.</p>
+<div class="duo">
+<div class="box"><b class="t">Envergadura</b>Ponta do dedo médio de uma mão à da outra, braços abertos na horizontal (pode ser em pé, sentado ou deitado; ou marcando na parede). A <b>semienvergadura</b> vai do meio do esterno à ponta do dedo. A envergadura se aproxima da estatura.</div>
+<div class="box"><b class="t">Altura do joelho</b>Paquímetro grande: sentado ou deitado, joelho e tornozelo a 90°; haste fixa sob o calcanhar e móvel sobre a coxa logo acima da patela, paralelo à tíbia, leve pressão. Muito relacionada à estatura e varia pouco com a idade.</div></div>
+<div class="calc">
+<label>Sexo<select id="sx"><option value="m">Homem</option><option value="f">Mulher</option></select></label>
+<label>Idade<input type="number" id="id" value="70"></label>
+<label>Altura do joelho (cm)<input type="number" id="aj" value="52" step="0.1"></label>
+<label>Circunferência do braço (cm)<input type="number" id="cb" value="29" step="0.1"></label>
+<label>Circunferência da panturrilha (cm)<input type="number" id="cp" value="34" step="0.1"></label>
+<label>Dobra subescapular (mm)<input type="number" id="se" value="15" step="0.5"></label></div>
+<div class="res"><div>Estatura estimada<b id="est">—</b><span>Chumlea (1985)</span></div><div>Peso estimado<b id="pes">—</b><span>Chumlea (1988)</span></div><div>IMC estimado<b id="ime">—</b></div></div>
+<p class="src">Chumlea (1985), estatura: H = 64,19 − 0,04 × idade + 2,02 × AJ; M = 84,88 − 0,24 × idade + 1,83 × AJ. Chumlea (1988), peso: H = 0,98 × CP + 1,16 × AJ + 1,73 × CB + 0,37 × DCSE − 81,69; M = 1,27 × CP + 0,87 × AJ + 0,98 × CB + 0,4 × DCSE − 62,35. Há também equações por semienvergadura recomendadas pela OMS.</p>
+
+<h2 id="criancas">Crianças e adolescentes</h2>
+<ul><li>Sobrepeso e obesidade infantil crescem — vale saber avaliar além do “olho”.</li>
+<li><b>IMC sozinho</b> não diz se o ganho foi de gordura ou de massa magra; há poucas equações de % de gordura para obesos jovens.</li>
+<li>Parâmetros: <b>peso</b> (mais sensível no dia a dia), <b>comprimento</b> (0–2 anos, deitado) / <b>estatura</b> (&gt; 2 anos) — refletem desnutrição <b>crônica</b>; perímetros do braço e da cintura; dobras subescapular, supra-ilíaca, bíceps e tríceps (o <b>somatório</b> serve para acompanhar).</li>
+<li>Índices: <b>peso para idade</b>, <b>estatura para idade</b> (crescimento linear; déficit = desnutrição prolongada), <b>peso para estatura</b> (harmonia entre os dois) e <b>IMC para idade</b> (11–18 anos, percentis da OMS).</li>
+<li>Subescapular correlaciona-se com a gordura total; tríceps é a dobra de maior validade, com referências para todas as idades.</li>
+<li>BIA de adulto <b>não serve</b> para estimar a composição de crianças (equações diferentes); só para comparar a criança com ela mesma.</li>
+<li><b>Cintura</b> é melhor indicador de gordura visceral que o IMC: crianças com &gt; 30% de gordura e cintura &gt; 71 cm têm mais risco; &lt; 20% e &lt; 61 cm, risco mínimo.</li></ul>
+<div class="box ex"><b class="t">Crescimento esperado</b>Pelas curvas, o menino nasce com ~50 cm e chega perto de 110 cm aos 5 anos; a curva de IMC sobe rápido no 1º ano, cai e depois se estabiliza.</div>
+
+<h2 id="percentis">Lendo percentis (braço, dobras, cintura)</h2>
+<div class="scroll"><table><tr><th>Percentil</th><th>Gordura (DCT, Σ dobras)</th><th>Músculo (CMB, AMB)</th></tr>
+<tr><td>&lt; P5</td><td>Baixa reserva — desnutrição</td><td>Depleção muscular</td></tr>
+<tr><td>P5–P15</td><td>Abaixo da média — risco</td><td>Risco de déficit</td></tr>
+<tr><td>P15–P85</td><td><b>Adequado</b></td><td><b>Adequado</b></td></tr>
+<tr><td>P85–P95</td><td>Acima da média (excesso)</td><td>Acima da média — bom</td></tr>
+<tr><td>&gt; P95</td><td>Obesidade</td><td>Muita massa muscular — não é problema</td></tr></table></div>
+<ul><li><b>CMB</b> não corrige o osso; <b>AMB</b> (área muscular do braço) e <b>AMB corrigida</b> (a partir dos 19 anos) descontam o osso e refletem melhor o músculo.</li>
+<li>Cintura em crianças (Freedman et al., 5–17 anos, com tabelas para brancos e negros): ≥ P90 indica excesso de gordura abdominal.</li>
+<li>Circunferência do braço aumentada em crianças quase sempre é <b>gordura</b>, não músculo (referência de Frisancho, 1990).</li>
+<li>Crianças <b>precisam</b> de gordura: percentil muito baixo no somatório de dobras também é sinal de alerta.</li></ul>
+
+<h2 id="preparo">Checklist de preparo para qualquer avaliação</h2>
+<div class="chk">
+<label><input type="checkbox"> Mulheres: evitar o período menstrual (preferir o meio do ciclo) — menos retenção de líquido</label>
+<label><input type="checkbox"> Hidratação normal: nem “encher de água” antes, nem chegar desidratado</label>
+<label><input type="checkbox"> Sem diurético logo antes (se o médico permitir)</label>
+<label><input type="checkbox"> Sem exercício nas horas anteriores (para BIA, 24 h)</label>
+<label><input type="checkbox"> Sem álcool e cafeína nas últimas 24 h (diuréticos)</label>
+<label><input type="checkbox"> Última refeição 2–3 h antes, evitando alimentos que causem gases (alteram a cintura)</label>
+<label><input type="checkbox"> Urinar até 30 min antes</label></div>
+<div class="box prof"><b class="t">Leitura crítica</b>A aula cita “11 a 16 kg” para eutróficas; a recomendação do IOM (2009) é <b>11,5 a 16 kg</b>. E os pontos de corte de percentil para crianças variam conforme a referência: o SISVAN/Ministério da Saúde usa, por exemplo, P3–P85 como faixa de eutrofia em várias curvas da OMS.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-04.html"><small>Anterior</small>Aula 4 — Bioimpedância</a><a href="aula-06.html"><small>Próxima</small>Aula 6 — Aula prática</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Lucas).</p>
+</main>
+<script>
+(function(){
+function f(v,d){return v.toFixed(d).replace('.',',')}
+function g(){var pp=+document.getElementById('pp').value,h=+document.getElementById('ge').value,s=+document.getElementById('sg').value,pa=+document.getElementById('pa').value;var i=pp/(h*h),t;
+if(i<18.5)t=[12.5,18,0.51,'baixo peso'];else if(i<25)t=[11.5,16,0.42,'eutrofia'];else if(i<30)t=[7,11.5,0.28,'sobrepeso'];else t=[5,9,0.22,'obesidade'];
+document.getElementById('ipg').textContent=f(i,1);document.getElementById('ipgc').textContent=t[3];
+document.getElementById('meta').textContent=f(t[0],1)+'–'+f(t[1],1)+' kg';document.getElementById('sem').textContent='~'+f(t[2],2)+' kg/semana no 2º e 3º trimestres';
+var gan=pa-pp,lo=s<=13?0:(s-13)*t[2]*0.8,hi=(s<=13?2:2+(s-13)*t[2]*1.2);document.getElementById('gan').textContent=f(gan,1)+' kg';
+document.getElementById('ganc').textContent='faixa aproximada para a semana: '+f(Math.max(0,lo),1)+'–'+f(hi,1)+' kg'+(gan>hi?' → acima':gan<lo?' → abaixo':' → dentro')}
+['pp','ge','sg','pa'].forEach(function(i){document.getElementById(i).oninput=g});g();
+function c(){var s=document.getElementById('sx').value,id=+document.getElementById('id').value,aj=+document.getElementById('aj').value,cb=+document.getElementById('cb').value,cp=+document.getElementById('cp').value,se=+document.getElementById('se').value,e,p;
+if(s==='m'){e=64.19-0.04*id+2.02*aj;p=0.98*cp+1.16*aj+1.73*cb+0.37*se-81.69}else{e=84.88-0.24*id+1.83*aj;p=1.27*cp+0.87*aj+0.98*cb+0.4*se-62.35}
+document.getElementById('est').textContent=f(e,1)+' cm';document.getElementById('pes').textContent=f(p,1)+' kg';document.getElementById('ime').textContent=f(p/Math.pow(e/100,2),1)}
+['sx','id','aj','cb','cp','se'].forEach(function(i){var el=document.getElementById(i);el.oninput=c;el.onchange=c});c();
+})();
+window.FLASH=[
+["Medidas úteis na gestante","Peso, estatura, IMC, dobra do tríceps, CB e CMB."],
+["Por que o tríceps na gestação","É a dobra que menos se altera."],
+["IOM 2009 — eutrófica","Ganho de 11,5–16 kg."],
+["IOM 2009 — obesa","Ganho de 5–9 kg."],
+["Curva de Atalah","IMC por semana gestacional (Ministério da Saúde)."],
+["Altura do joelho","Estima estatura; varia pouco com a idade."],
+["Envergadura","Ponta a ponta dos dedos médios ≈ estatura."],
+["Chumlea","Equações de estatura (altura do joelho) e peso (CB, CP, AJ, DCSE)."],
+["Comprimento × estatura","Deitado até 2 anos; em pé depois."],
+["Estatura para idade baixa","Desnutrição crônica."],
+["BIA em criança","Equações de adulto não servem."],
+["Cintura em criança","Melhor que IMC para gordura visceral; ≥ P90 = excesso."],
+["P15–P85","Faixa adequada para reservas de gordura e músculo."]];
+window.QUIZ=[
+{p:"Qual medida é mais útil para acompanhar a composição de uma gestante?",o:["Cintura","Dobra abdominal","Dobra do tríceps e CMB","Quadril"],c:2,e:"Alteram-se pouco com a gestação."},
+{p:"Gestante com IMC pré-gestacional 27. Meta de ganho total (IOM):",o:["12,5–18 kg","11,5–16 kg","7–11,5 kg","5–9 kg"],c:2,e:"Sobrepeso."},
+{p:"Para estimar a estatura de um idoso acamado, o melhor é…",o:["Fita no chão","Altura do joelho","IMC","Circunferência do pescoço"],c:1,e:"Equação de Chumlea."},
+{p:"Estatura para idade abaixo do esperado em uma criança indica…",o:["Desnutrição aguda","Desnutrição crônica/prolongada","Obesidade","Nada"],c:1,e:"O crescimento linear sofre com déficit prolongado."},
+{p:"Criança com circunferência do braço acima de P95: provavelmente…",o:["Muito músculo","Excesso de gordura","Desnutrição","Erro"],c:1,e:"Em crianças, raramente é músculo."},
+{p:"CMB acima de P95 em adulto significa…",o:["Obesidade","Muita massa muscular — não é problema","Desnutrição","Edema"],c:1,e:"Para músculo, quanto mais, melhor."},
+{p:"Antes de uma avaliação, evitar alimentos que causam gases porque…",o:["Alteram o peso em 5 kg","Distendem o abdome e alteram a cintura","Mudam a estatura","Não faz diferença"],c:1,e:"Cintura e abdome ficam superestimados."}];
+</script>
+<script src="app.js"></script>
+</body></html>

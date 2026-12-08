@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 21 · Aula prática (parte 6)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pills button{font:inherit;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.pills button.on{background:#ff6b1a;color:#fff;border-color:#ff6b1a}
+.grid2{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:14px;align-items:center}@media(max-width:600px){.grid2{grid-template-columns:1fr}}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Avaliação Postural</a><span class="sp"></span><b>Aula 21 de 24</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Avaliação Postural · Aula 21 · Prática</div>
+<h1>Alongamentos em suspensão e escoliose</h1>
+<p class="lead">Alongamento lateral do tronco em barra, batente ou espaldar, teste de Adams (giba) e como pensar a escoliose: componente funcional, lados côncavo e convexo, e por que começar pela base.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Alongamento lateral segurando uma barra: braço de cima acima da cabeça, braço de baixo perto da barra">
+<g font-size="13" font-weight="700">
+<line x1="380" y1="20" x2="380" y2="260" stroke="#999" stroke-width="10"/>
+<line x1="40" y1="260" x2="480" y2="260" stroke="#bfb2a8" stroke-width="4"/>
+<path d="M250 250 L262 160 Q280 110 330 70" fill="none" stroke="#e8ddd5" stroke-width="22" stroke-linecap="round"/>
+<circle cx="345" cy="58" r="18" fill="#e8ddd5"/>
+<path d="M300 90 Q330 40 372 30" fill="none" stroke="#2f5fd0" stroke-width="10" stroke-linecap="round"/>
+<path d="M285 130 L372 150" fill="none" stroke="#1a8a3a" stroke-width="10" stroke-linecap="round"/>
+<path d="M240 200 Q225 130 260 80" fill="none" stroke="#ff6b1a" stroke-width="6" stroke-dasharray="6 4"/>
+<text x="400" y="36" fill="#2f5fd0">mão de cima</text><text x="400" y="52" fill="currentColor" font-weight="400">(lado oposto à barra)</text>
+<text x="400" y="150" fill="#1a8a3a">mão de baixo</text><text x="400" y="166" fill="currentColor" font-weight="400">(lado da barra)</text>
+<text x="60" y="140" fill="#ff6b1a">lateral do tronco</text><text x="60" y="156" fill="#ff6b1a">alongando</text></g>
+</svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#onde">Sem aparelhos</a><a href="#lat">Alongamento lateral</a><a href="#lab">Laboratório</a><a href="#adams">Teste de Adams</a><a href="#abord">Abordagem</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Nem sempre haverá espaldar: um batente de porta ou uma barra servem. O alongamento lateral em suspensão alonga o grande dorsal e a lateral do tronco e pode ajudar no <b>componente funcional</b> de uma escoliose: alonga-se mais o lado <b>côncavo</b> (fechado). Teste de Adams para separar estrutural de funcional; e sempre olhar <b>pés, joelhos e quadril</b> (e visão/vestíbulo) antes de “atacar” a coluna.</div>
+
+<h2 id="onde">Sem aparelhos? Improvise</h2>
+<p>A aula foi gravada num estúdio de pilates (com o cadillac), lembrando que o atendimento pode ser em estúdio, em casa ou num espaço simples. Batente de porta, barra ou parede substituem o espaldar.</p>
+
+<h2 id="lat">Alongamento lateral em suspensão</h2>
+<ul><li>De lado para a barra: a mão <b>do lado da barra</b> segura <b>embaixo</b>; a <b>outra</b> segura <b>acima da cabeça</b>.</li>
+<li>Curva mais torácica: pés juntos, quadril quase parado, foco na parte alta.</li>
+<li>Para alongar mais (incluindo parte baixa, TFL e banda iliotibial): a perna do lado da barra vai um pouco para trás; manter ~um pé de distância da barra.</li>
+<li>Variação baixa: mãos apoiadas acima do joelho, leve flexão da coluna, uma perna à frente e a outra cruzando para trás (alivia o quadrado lombar do lado fechado); somar rotação do tronco.</li>
+<li>Com rotação para trás e quadril à frente: também atinge peitoral menor (ajuda na depressão escapular).</li></ul>
+
+<h2 id="lab">Laboratório: qual lado alongar?</h2>
+<div class="lab">
+<div class="pills" id="cv"><button data-c="1" class="on">Convexidade à direita</button><button data-c="-1">Convexidade à esquerda</button></div>
+<div class="grid2"><svg viewBox="0 0 220 260" id="sp"></svg><div id="si"></div></div>
+</div>
+
+<h2 id="adams">Teste de Adams (teste da giba)</h2>
+<ol><li>Aluno de costas, flexiona o tronco tentando alcançar os pés (onde conseguir).</li>
+<li>Observe a altura dos dois lados da pelve e, ao <b>desenrolar devagar</b>, a altura dos dois lados das costas (lombar, torácica, até a nuca).</li>
+<li>Um lado mais alto (giba) sugere escoliose <b>estrutural</b>. Diferença de comprimento de pernas (tíbia/fêmur) precisa de avaliação com exame de imagem por profissional de saúde.</li></ol>
+
+<h2 id="abord">Abordagem da aula</h2>
+<div class="duo">
+<div class="box"><b class="t">Os dois lados</b>Lado encurtado: 2–3 séries; lado alongado: 1 de manutenção (sem levar ao máximo). Depois, exercícios de estabilidade <b>com carga</b> (não bola ou slackline).</div>
+<div class="box"><b class="t">Base primeiro</b>Ex.: pé pronado → joelho roda → quadril tomba → a visão endireita a cabeça → curva na coluna. Corrigir o pé reduz o esforço no tronco. Escolioses também podem ser descendentes (visão, vestíbulo): pergunte na anamnese.</div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Alongue o lado que fecha.”</b> O lado côncavo é o encurtado.</div>
+<div class="box prof"><b class="t">Leitura crítica</b>A <b>giba</b> não é hipertrofia muscular: é a saliência das costelas/paravertebrais causada pela <b>rotação vertebral</b>. Alongamentos genéricos não reduzem o ângulo de Cobb; os exercícios com melhor evidência são os <b>específicos para escoliose</b> (como o método Schroth), em adolescentes e acompanhados por profissional. Curvas em crescimento ou acima de ~20–25° precisam de acompanhamento médico. A ideia de que a escoliose “foi formada por causa do pé” vale, no máximo, para desvios funcionais.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-20.html"><small>Anterior</small>Aula 20 — Aula prática (parte 5)</a><a href="aula-22.html"><small>Próxima</small>Aula 22 — Aula prática (parte 7)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+var b=document.querySelectorAll('#cv button');
+function s(c){b.forEach(function(x){x.classList.toggle('on',+x.dataset.c===c)});
+var h='<line x1="110" y1="10" x2="110" y2="250" stroke="#ddd" stroke-dasharray="4 4"/>';
+h+='<path d="M110 20 Q'+(110+c*70)+' 130 110 240" fill="none" stroke="#bfb2a8" stroke-width="16" stroke-linecap="round"/>';
+var cx=110+c*40,ccx=110-c*45;
+h+='<text x="'+(cx+c*30)+'" y="134" text-anchor="middle" font-size="12" font-weight="700" fill="#2f5fd0">convexo</text>';
+h+='<path d="M'+ccx+' 70 Q'+(ccx+c*12)+' 130 '+ccx+' 190" fill="none" stroke="#c62839" stroke-width="5"/><text x="'+(ccx-c*8)+'" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#c62839">côncavo</text>';
+h+='<text x="110" y="256" text-anchor="middle" font-size="11" fill="currentColor">vista de costas</text>';
+document.getElementById('sp').innerHTML=h;
+var lado=c>0?'esquerdo':'direito',outro=c>0?'direito':'esquerdo';
+document.getElementById('si').innerHTML='<h3 style="margin-top:0;color:#c62839">Alongar o lado '+lado+'</h3><p>O lado <b>'+lado+'</b> está côncavo (fechado, encurtado). Fique com o lado <b>'+outro+'</b> virado para a barra: a mão '+outro.replace('o','a')+' segura embaixo e a mão do lado '+lado+' vai acima da cabeça, abrindo o lado '+lado+'.</p><p>Lado '+outro+' (convexo): 1 série de manutenção.</p>'}
+b.forEach(function(x){x.onclick=function(){s(+x.dataset.c)}});s(1);
+})();
+window.FLASH=[
+["Sem espaldar","Batente de porta, barra ou parede."],
+["Pegada no alongamento lateral","Mão do lado da barra embaixo; a outra acima da cabeça."],
+["Lado a alongar na escoliose","O côncavo (fechado)."],
+["Teste de Adams","Flexão do tronco de costas: giba indica estrutural."],
+["Giba","Saliência por rotação vertebral."],
+["Dose","Lado encurtado 2–3 séries; alongado 1."],
+["Ordem","Base (pés, joelhos, quadril) antes do tronco."]];
+window.QUIZ=[
+{p:"Curva em C com convexidade à direita: qual lado alongar mais?",o:["Direito","Esquerdo","Nenhum","Os dois igual"],c:1,e:"O côncavo (esquerdo) está fechado."},
+{p:"A giba no teste de Adams é causada por…",o:["Hipertrofia de um lado","Rotação vertebral","Gordura","Postura ruim momentânea"],c:1,e:"Costelas e paravertebrais rodam juntos."},
+{p:"Quais exercícios têm melhor evidência para escoliose?",o:["Alongamento genérico","Específicos para escoliose (ex.: Schroth)","Slackline","Nenhum"],c:1,e:"Com acompanhamento profissional."},
+{p:"Antes de trabalhar a curva da coluna, a aula recomenda olhar…",o:["Só a cabeça","Pés, joelhos e quadril (e visão/vestíbulo)","Só o ombro","Só a lombar"],c:1,e:"A causa pode ser ascendente ou descendente."}];
+</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 4 · Bioimpedância e avaliação de obesos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.calc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:700px){.calc{grid-template-columns:1fr 1fr}}
+.calc label{display:flex;flex-direction:column;font-weight:600;font-size:.9em;gap:4px}
+.calc input,.calc select{font:inherit;padding:8px;border:1.5px solid #ddd;border-radius:10px;width:100%;box-sizing:border-box}
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}@media(max-width:700px){.res{grid-template-columns:1fr 1fr}}
+.res div{border-radius:12px;padding:12px;background:#fff6ef;border:1.5px solid #ffd2b5}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.5em;color:var(--or)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.g3{grid-template-columns:1fr}}
+.g3 .box{margin:0}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.duo .box{margin:0}
+#vet{max-width:340px;display:block;margin:0 auto}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Composição Corporal</a><span class="sp"></span><b>Aula 4 de 6</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Composição Corporal · Aula 4</div>
+<h1>Bioimpedância e avaliação de obesos</h1>
+<p class="lead">Como a corrente elétrica “enxerga” a água do corpo, resistência, reatância e ângulo de fase, tipos de aparelho, o preparo que decide a precisão, o que significam os números do laudo — e alternativas para avaliar pessoas com obesidade.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 300" role="img" aria-label="Corrente de baixa frequência contorna as células pelo líquido extracelular; corrente de alta frequência atravessa as membranas e passa também pelo líquido intracelular">
+<g font-size="13" text-anchor="middle">
+<rect x="10" y="40" width="500" height="200" rx="18" fill="#4aa3df" opacity=".12"/>
+<text x="260" y="30" fill="currentColor" font-weight="700">Líquido extracelular</text>
+<g fill="#ff6b1a" opacity=".28" stroke="#ff6b1a" stroke-width="2"><ellipse cx="130" cy="140" rx="55" ry="40"/><ellipse cx="260" cy="140" rx="55" ry="40"/><ellipse cx="390" cy="140" rx="55" ry="40"/></g>
+<text x="130" y="145" fill="currentColor" font-size="11">intracelular</text><text x="260" y="145" fill="currentColor" font-size="11">intracelular</text><text x="390" y="145" fill="currentColor" font-size="11">intracelular</text>
+<path d="M20 80 C 70 80, 90 95, 130 92 C 170 90, 200 80, 260 92 C 320 95, 340 82, 390 92 C 430 98, 460 82, 500 82" fill="none" stroke="#2f5fd0" stroke-width="4" marker-end="url(#a)"/>
+<text x="260" y="70" fill="#2f5fd0" font-weight="700">baixa frequência: contorna as células</text>
+<path d="M20 200 L 500 200" fill="none" stroke="#c62839" stroke-width="4" marker-end="url(#b)"/>
+<path d="M75 140 L 445 140" fill="none" stroke="#c62839" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="260" y="226" fill="#c62839" font-weight="700">alta frequência: atravessa as membranas</text>
+<text x="260" y="280" fill="currentColor">Água e eletrólitos (massa magra, ~73% água) conduzem; gordura e osso resistem.</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f5fd0"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62839"/></marker></defs>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#principio">Princípio</a><a href="#fisica">R, Xc, Z e ângulo de fase</a><a href="#tipos">Tipos de aparelho</a><a href="#preparo">Preparo</a><a href="#laudo">O que o laudo mostra</a><a href="#prosc">Prós e contras</a><a href="#obesos">Obesos</a><a href="#indices">Índices e equações</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+A bioimpedância (BIA) é <b>duplamente indireta</b>: mede a oposição do corpo a uma corrente fraca (impedância Z, formada por <b>resistência R</b> e <b>reatância Xc</b>) e <b>estima</b> água, massa livre de gordura e gordura por equações. É rápida e fácil, mas muito sensível à <b>hidratação</b> — sem preparo (jejum, sem treino, sem álcool, bexiga vazia) o resultado engana. O <b>ângulo de fase</b> é um marcador de integridade celular. Em obesos, a BIA perde precisão (útil até IMC ~34); use cintura e índices como conicidade, IAC, RFM ou as equações de Weltman.</div>
+
+<h2 id="principio">O princípio</h2>
+<ul><li>Tecidos com muita <b>água e eletrólitos</b> (massa magra, ~73% de água) conduzem bem a corrente; <b>gordura, osso, pele e pulmão</b> conduzem mal.</li>
+<li>O aparelho mede a condução, estima a <b>água corporal</b> e, a partir dela, a massa livre de gordura; a gordura é o que sobra — tudo por <b>equações estatísticas</b>.</li>
+<li>Resultados variam com composição, <b>hidratação</b>, densidade, idade, etnia e sexo — por isso há muitas equações.</li>
+<li>História: estudos das propriedades elétricas dos tecidos; nos anos 60–70 a técnica para estimar água corporal; nos anos 80–90, aparelhos comerciais monofrequência; nos 2000, correções (como a do tronco) e novos parâmetros (ângulo de fase, análise vetorial).</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>A BIA não “lê” gordura: ela estima a água e deduz o resto. Por isso, apesar do ar de alta tecnologia, ela <b>não é mais precisa</b> que dobras bem feitas — e um aparelho barato de balança pode errar bastante.</div>
+
+<h2 id="fisica">Resistência, reatância, impedância e ângulo de fase</h2>
+<div class="duo">
+<div><svg id="vet" viewBox="0 0 320 220" role="img" aria-label="Triângulo vetorial: resistência no eixo horizontal, reatância no vertical, impedância na hipotenusa, ângulo de fase entre elas">
+<g font-size="13" fill="currentColor"><line x1="30" y1="190" x2="290" y2="190" stroke="#2f5fd0" stroke-width="4"/><line x1="290" y1="190" x2="290" y2="60" stroke="#c62839" stroke-width="4"/><line x1="30" y1="190" x2="290" y2="60" stroke="#ff6b1a" stroke-width="4"/>
+<path d="M90 190 A 60 60 0 0 0 84 163" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="160" y="212" fill="#2f5fd0" font-weight="700" text-anchor="middle">Resistência (R)</text><text x="300" y="130" fill="#c62839" font-weight="700">Xc</text><text x="140" y="110" fill="#ff6b1a" font-weight="700" text-anchor="middle">Impedância (Z)</text><text x="100" y="178">ângulo de fase</text></g></svg></div>
+<div><ul><li><b>R</b>: oposição dos líquidos (intra e extracelular).</li>
+<li><b>Xc</b>: efeito “capacitor” das <b>membranas celulares</b>.</li>
+<li><b>Z² = R² + Xc²</b>.</li>
+<li><b>Ângulo de fase</b> = arctan(Xc ÷ R): reflete integridade e quantidade de células. Valores mais baixos acompanham doença, desnutrição, inflamação e pior prognóstico; pode ser avaliado mesmo quando as equações da BIA não servem para aquela pessoa.</li></ul></div></div>
+<div class="calc">
+<label>Resistência R (Ω)<input type="number" id="r" value="480"></label>
+<label>Reatância Xc (Ω)<input type="number" id="xc" value="55"></label></div>
+<div class="res"><div>Impedância Z<b id="z">—</b></div><div>Ângulo de fase<b id="af">—</b><span>adultos saudáveis: ~5–7°</span></div></div>
+<p>Frequências: as <b>baixas</b> (até ~50 kHz) passam sobretudo pelo líquido <b>extracelular</b>; as <b>altas</b> atravessam as membranas e alcançam o <b>intracelular</b>. Aparelhos multifrequência separam os compartimentos de água.</p>
+
+<h2 id="tipos">Tipos de aparelho</h2>
+<div class="g3">
+<div class="box"><b class="t">Bipolar</b>Mão–mão (segurar) ou pé–pé (balança). A corrente percorre só parte do corpo e o resto é estimado: precisão <b>questionável</b>, tende a superestimar.</div>
+<div class="box"><b class="t">Tetrapolar</b>Deitado em decúbito dorsal, 4 eletrodos no lado <b>direito</b>: 2 na mão e 2 no pé (cabo <b>vermelho proximal</b>, preto distal, ~5 cm entre eles), pele limpa com álcool, braços e pernas levemente afastados do corpo.</div>
+<div class="box"><b class="t">Octopolar (segmentar)</b>8 eletrodos (mãos e pés), em pé: avalia membros e tronco separadamente. Ligar ~30 min antes, inserir sexo, idade, estatura; polegar no eletrodo de cima.</div></div>
+
+<h2 id="preparo">Preparo — é aqui que se ganha ou perde a precisão</h2>
+<div class="scroll"><table><tr><th>Orientação</th><th>Por quê</th></tr>
+<tr><td>Jejum de pelo menos <b>4 h</b></td><td>Alimento e líquido alteram a água medida</td></tr>
+<tr><td>Sem exercício intenso nas <b>24 h</b> anteriores</td><td>Suor e redistribuição de líquidos</td></tr>
+<tr><td>Sem álcool por <b>48 h</b></td><td>Efeito diurético</td></tr>
+<tr><td>Sem diuréticos por <b>7 dias</b> (se o médico permitir)</td><td>Perda de água</td></tr>
+<tr><td>Urinar ~30 min antes</td><td>Bexiga cheia altera a leitura</td></tr>
+<tr><td>Roupas leves, sem metais; repouso deitado 5–10 min (tetrapolar)</td><td>Estabilizar a distribuição de líquidos</td></tr>
+<tr><td>Ambiente em temperatura agradável</td><td>Frio/calor mudam a circulação periférica</td></tr></table></div>
+<ul><li>Prótese de silicone ou metal altera o resultado (não conduz como água).</li>
+<li><b>Não realizar</b> em gestantes nem em quem usa <b>marca-passo</b>.</li>
+<li>Desidratação tende a <b>superestimar</b> a gordura; hiper-hidratação, a subestimar.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b>A BIA é uma <b>balança de água</b>: tudo que mexe na água (comida, treino, álcool, xixi, remédio) mexe no resultado.</div>
+
+<h2 id="laudo">O que o laudo mostra</h2>
+<div class="scroll"><table><tr><th>Parâmetro</th><th>O que é</th></tr>
+<tr><td>Massa óssea (estimada)</td><td>Abaixo do esperado em idosos pode sinalizar osteopenia/osteoporose (confirmar com exame próprio)</td></tr>
+<tr><td>Massa celular corporal</td><td>Células “ativas”: músculos, órgãos, sangue — reflete estado nutricional</td></tr>
+<tr><td>Massa extracelular</td><td>O que está fora das células (plasma, colágeno, tendões, ossos)</td></tr>
+<tr><td>Água corporal total</td><td>Faixa citada: ~45–60% do peso (mulheres) e ~50–65% (homens)</td></tr>
+<tr><td>Massa livre de gordura</td><td>~73% de água; principal reflexo da condição física</td></tr>
+<tr><td>% de gordura</td><td>Costuma sair um pouco maior que pelas dobras</td></tr>
+<tr><td>Gordura visceral (nível)</td><td>1–4 saudável · 5–8 risco médio · 9–12 elevado · 13–59 muito elevado (escala do aparelho)</td></tr>
+<tr><td>Idade metabólica</td><td>Se maior que a idade real, sugere metabolismo prejudicado</td></tr>
+<tr><td>Taxa metabólica basal</td><td><b>Calculada</b> por equação (a BIA não mede gasto energético); base para o gasto energético total</td></tr></table></div>
+
+<h2 id="prosc">Vantagens e limitações</h2>
+<div class="duo">
+<div class="box"><b class="t">Vantagens</b>Confortável, não invasiva, portátil, rápida; resultado pronto sem cálculos; boa correlação com outros métodos quando bem feita; exige pouco treinamento técnico.</div>
+<div class="box"><b class="t">Limitações</b>Poucas equações específicas (atletas, obesos, jovens, idosos); aparelhos bons são caros (os octopolares podem custar como um carro); muito influenciada pela hidratação; depende do preparo e da qualidade do aparelho — balança de R$ 100 não é confiável.</div></div>
+
+<h2 id="obesos">Avaliação de pessoas com obesidade</h2>
+<ul><li>Dobras: difícil destacar a dobra e localizar os pontos; pode ser constrangedor para o avaliado.</li>
+<li>BIA: a proporção de água da massa magra muda e a gordura tende a ser <b>subestimada</b>; estudos mostram boa estimativa até <b>IMC ~34</b>. Na obesidade grave há equações específicas para aparelhos monofrequência.</li>
+<li><b>Perímetros</b> refletem gordura e massa livre de gordura, são fáceis, com menor erro e menor variação entre avaliadores — e por isso têm mais validade em obesos.</li>
+<li>Cintura é a medida recomendada para obesidade abdominal (gordura visceral), útil para acompanhar a evolução mesmo quando outras medidas falham.</li></ul>
+
+<h2 id="indices">Índices e equações (calculadora)</h2>
+<div class="calc">
+<label>Sexo<select id="sx"><option value="m">Homem</option><option value="f">Mulher</option></select></label>
+<label>Peso (kg)<input type="number" id="pe" value="110" step="0.1"></label>
+<label>Estatura (cm)<input type="number" id="es" value="172"></label>
+<label>Cintura (cm)<input type="number" id="ci" value="115" step="0.5"></label>
+<label>Abdome (cm)<input type="number" id="ab" value="120" step="0.5"></label>
+<label>Quadril (cm)<input type="number" id="qu" value="118" step="0.5"></label></div>
+<div class="res"><div>Índice de conicidade<b id="ic">—</b><span id="icc"></span></div><div>IAC<b id="iac">—</b><span id="iacc"></span></div><div>RFM (Woolcott & Bergman)<b id="rfm">—</b><span>% de gordura estimado</span></div><div>Weltman<b id="wel">—</b><span id="welc">% de gordura</span></div></div>
+<div class="scroll"><table><tr><th>Índice</th><th>Fórmula</th><th>Leitura</th></tr>
+<tr><td><b>Índice de conicidade</b> (Valdez, 1991)</td><td>Cintura (m) ÷ [0,109 × √(peso ÷ estatura em m)]</td><td>Corpo “cilindro” → “duplo cone” com gordura abdominal; risco acima de ~1,25 (H) e ~1,18 (M)</td></tr>
+<tr><td><b>IAC</b> — índice de adiposidade corporal (Bergman, 2011)</td><td>Quadril (cm) ÷ (estatura (m) × √estatura) − 18</td><td>Homens: &lt; 8 baixo; 8–20 normal; 21–25 sobrepeso; &gt; 25 obesidade. Mulheres: &lt; 21; 21–32; 33–38; &gt; 38. Não é % de gordura</td></tr>
+<tr><td><b>RFM</b> (Woolcott & Bergman, 2018)</td><td>64 − 20 × (estatura ÷ cintura) + 12 × sexo (0 = homem, 1 = mulher)</td><td>Estima % de gordura só com fita</td></tr>
+<tr><td><b>Weltman</b> (1987/1988) — obesos</td><td>H (24–68 anos): 0,31457 × média(cintura, abdome) − 0,10969 × peso + 10,8336<br>M (20–60): 0,11077 × média(cintura, abdome) − 0,17666 × estatura (cm) + 0,14354 × peso + 51,03301</td><td>Mais validade em obesos que equações de dobras</td></tr></table></div>
+<div class="box mem"><b class="t">Gatilho de memória</b>Em obesos, <b>fita &gt; adipômetro</b>. E o importante é escolher um método e <b>repetir o mesmo</b> ao longo do acompanhamento — trocando quando a pessoa mudar de perfil.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-03.html"><small>Anterior</small>Aula 3 — Circunferências e diâmetros</a><a href="aula-05.html"><small>Próxima</small>Aula 5 — Gestantes, cadeirantes e crianças</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Lucas). Fórmulas de Weltman conforme o slide da aula; índice de conicidade, IAC e RFM conforme os artigos originais. Um trecho do áudio sobre a BIA segmentar ficou ilegível.</p>
+</main>
+<script>
+(function(){
+function f(v,d){return v.toFixed(d).replace('.',',')}
+function bia(){var r=+document.getElementById('r').value,x=+document.getElementById('xc').value;document.getElementById('z').textContent=f(Math.sqrt(r*r+x*x),1)+' Ω';document.getElementById('af').textContent=f(Math.atan(x/r)*180/Math.PI,1)+'°'}
+['r','xc'].forEach(function(i){document.getElementById(i).oninput=bia});bia();
+function ix(){var s=document.getElementById('sx').value,p=+document.getElementById('pe').value,e=+document.getElementById('es').value,c=+document.getElementById('ci').value,a=+document.getElementById('ab').value,q=+document.getElementById('qu').value,em=e/100;
+var ic=(c/100)/(0.109*Math.sqrt(p/em));document.getElementById('ic').textContent=f(ic,2);document.getElementById('icc').textContent=ic>(s==='m'?1.25:1.18)?'acima do ponto de corte':'abaixo do ponto de corte';
+var iac=q/(em*Math.sqrt(em))-18;document.getElementById('iac').textContent=f(iac,1);
+var cl=s==='m'?(iac<8?'baixo':iac<=20?'normal':iac<=25?'sobrepeso':'obesidade'):(iac<21?'baixo':iac<=32?'normal':iac<=38?'sobrepeso':'obesidade');document.getElementById('iacc').textContent=cl;
+var rfm=64-20*(e/c)+(s==='f'?12:0);document.getElementById('rfm').textContent=f(rfm,1)+'%';
+var m=(c+a)/2,w=s==='m'?0.31457*m-0.10969*p+10.8336:0.11077*m-0.17666*e+0.14354*p+51.03301;document.getElementById('wel').textContent=f(w,1)+'%'}
+['sx','pe','es','ci','ab','qu'].forEach(function(i){var el=document.getElementById(i);el.oninput=ix;el.onchange=ix});ix();
+})();
+window.FLASH=[
+["BIA","Método duplamente indireto: mede impedância e estima composição por equações."],
+["Por que a gordura conduz mal","Tem pouca água e eletrólitos."],
+["Z²","R² + Xc²."],
+["Reatância","Efeito das membranas celulares (capacitância)."],
+["Ângulo de fase","arctan(Xc/R): integridade celular; baixo = pior prognóstico."],
+["Baixa × alta frequência","Extracelular × atravessa membranas (intra + extra)."],
+["Tetrapolar","Deitado, lado direito, cabo vermelho proximal, ~5 cm entre eletrodos."],
+["Preparo","Jejum 4 h, sem treino 24 h, sem álcool 48 h, urinar 30 min antes."],
+["Contraindicações","Gestantes e marca-passo."],
+["Gordura visceral (nível)","1–4 saudável; 5–8 médio; 9–12 elevado; ≥ 13 muito elevado."],
+["BIA em obesos","Perde precisão; boa até IMC ~34."],
+["Índice de conicidade","Cintura ÷ [0,109 × √(peso/estatura)]."],
+["RFM","64 − 20 × estatura/cintura + 12 × sexo (mulher = 1)."]];
+window.QUIZ=[
+{p:"A bioimpedância mede diretamente…",o:["A gordura","A oposição do corpo à corrente (impedância)","A densidade óssea","O gasto calórico"],c:1,e:"O resto é estimado por equações."},
+{p:"Um aluno fez a BIA logo após treinar e sem beber água. O resultado tende a…",o:["Ser perfeito","Superestimar a gordura (desidratação)","Subestimar a gordura","Não mudar"],c:1,e:"Menos água → mais resistência → mais “gordura”."},
+{p:"R = 480 Ω e Xc = 55 Ω. Ângulo de fase ≈",o:["1,5°","6,5°","15°","48°"],c:1,e:"arctan(55/480)."},
+{p:"Qual aparelho tende a ser menos preciso?",o:["Octopolar","Tetrapolar","Bipolar de balança","Todos iguais"],c:2,e:"A corrente percorre só parte do corpo."},
+{p:"Contraindicação da BIA:",o:["Ser atleta","Marca-passo","Ter mais de 60 anos","Usar óculos"],c:1,e:"Também gestantes."},
+{p:"Para uma pessoa com IMC 42, a melhor opção prática é…",o:["Dobras cutâneas","Perímetros e equações específicas (ex.: Weltman)","Balança de bioimpedância barata","Nenhuma avaliação"],c:1,e:"Mais validade e menos constrangimento."},
+{p:"A taxa metabólica basal do laudo de BIA é…",o:["Medida pela corrente","Calculada por equação","Medida por calorimetria","Sempre exata"],c:1,e:"A BIA não mede gasto energético."}];
+</script>
+<script src="app.js"></script>
+</body></html>

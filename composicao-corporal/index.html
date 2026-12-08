@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Composição Corporal · CBMF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lista{display:grid;gap:10px;margin:20px 0}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none}
+a.item:hover{border-color:var(--or)}
+.item .n{font-family:Outfit;font-weight:700;font-size:26px;color:var(--or);text-align:center}
+.item .t{font-weight:600}.item .d{display:block;color:var(--mute);font-size:15px;font-weight:400}
+.tag{font-size:13px;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ok{background:color-mix(in srgb,var(--or) 16%,var(--bg));color:var(--or)}.wait{background:var(--soft);color:var(--mute)}
+div.item{opacity:.7}
+.bloco{font-family:Outfit;font-weight:600;color:var(--mute);margin-top:28px}
+</style></head><body>
+<div class="top"><div class="in"><a href="../">← Módulo 3 · CBMF</a></div></div>
+<header class="hero">
+<div><div class="kick">CBMF · Módulo 3 · Saúde e Gestão</div>
+<h1>Composição Corporal</h1>
+<p class="lead">Do que o corpo é feito e como medir: modelos de composição corporal, pontos anatômicos, perímetros, diâmetros e comprimentos, bioimpedância e populações especiais. Um material por aula, com esquemas, exemplos, flashcards e teste.</p></div>
+<figure class="fig"><svg viewBox="0 0 520 300" role="img" aria-label="Modelos de composição corporal: dois compartimentos (massa gorda e massa livre de gordura) e mais compartimentos (água, proteína, mineral, gordura)">
+<g font-family="Outfit" font-weight="600" text-anchor="middle" font-size="13">
+<text x="130" y="24" fill="currentColor">2 compartimentos</text>
+<rect x="70" y="36" width="120" height="70" fill="#ff6b1a"/><text x="130" y="76" fill="#fff">Massa gorda</text>
+<rect x="70" y="106" width="120" height="170" fill="#2f5fd0"/><text x="130" y="186" fill="#fff">Massa livre</text><text x="130" y="204" fill="#fff">de gordura</text>
+<text x="380" y="24" fill="currentColor">4 compartimentos</text>
+<rect x="320" y="36" width="120" height="70" fill="#ff6b1a"/><text x="380" y="76" fill="#fff">Gordura</text>
+<rect x="320" y="106" width="120" height="100" fill="#4aa3df"/><text x="380" y="160" fill="#fff">Água</text>
+<rect x="320" y="206" width="120" height="46" fill="#c62839"/><text x="380" y="234" fill="#fff">Proteína</text>
+<rect x="320" y="252" width="120" height="24" fill="#888"/><text x="380" y="269" fill="#fff" font-size="11">Mineral</text>
+<path d="M200 70 L310 70 M200 190 L310 190" stroke="currentColor" stroke-dasharray="5 4" opacity=".5"/>
+</g></svg></figure></header>
+<main>
+<div class="bloco">Fundamentos e antropometria</div>
+<div class="lista" id="l1"></div>
+<div class="bloco">Métodos, populações e prática</div>
+<div class="lista" id="l2"></div>
+<p class="src">Material de estudo pessoal a partir das aulas do curso CBMF. Status atualizado conforme cada aula é transcrita e montada.</p>
+</main>
+<script>
+{
+const A=[
+[1,"Introdução","Modelos e métodos de composição corporal"],
+[2,"Pontos antropométricos","Onde e como localizar os pontos de referência"],
+[3,"Circunferências, diâmetros e comprimentos","Técnica de medida e uso"],
+[4,"Bioimpedância","Como funciona, preparo e limitações"],
+[5,"Gestantes, cadeirantes e crianças","Avaliação em populações especiais"],
+[6,"Aula prática","Avaliação na prática"]];
+const pronto=[1,2,3,4,5,6];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const row=([n,t,d])=>{const ok=pronto.includes(n);const nn=String(n).padStart(2,'0');
+return ok?`<a class="item" href="aula-${nn}.html"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag ok">Pronto</span></a>`
+:`<div class="item"><span class="n">${n}</span><span class="t">${esc(t)}<span class="d">${esc(d)}</span></span><span class="tag wait">Em produção</span></div>`};
+document.getElementById('l1').innerHTML=A.filter(a=>a[0]<=3).map(row).join('');
+document.getElementById('l2').innerHTML=A.filter(a=>a[0]>3).map(row).join('');
+}
+</script>
+</body></html>

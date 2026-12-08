@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 12 · Volumes e capacidades pulmonares</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips button{font:inherit;font-size:14.5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 12px;cursor:pointer;min-height:44px}
+.chips button[aria-pressed=true]{border-color:var(--or);background:var(--orsoft)}
+#spi{position:relative;min-height:300px}#spi svg{position:absolute;inset:0;width:100%;height:100%}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:560px){.calc{grid-template-columns:1fr}}
+.calc label{font-size:14px;color:var(--mute);display:block}.calc input{width:100%;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.big{font-family:Outfit;font-size:clamp(24px,4.5vw,34px);font-weight:700;color:var(--or)}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 12 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Respiratório · Aula 12</div>
+<h1>Volumes e capacidades pulmonares</h1>
+<p class="lead">Como ler uma espirometria: os 4 volumes, as 4 capacidades que nascem da soma deles, o VEF1 — e o que DPOC, enfisema e um tórax muito musculoso fazem com esses números.</p>
+</div>
+<figure class="fig">
+<div id="spi" aria-label="Espirograma interativo"><svg id="spis" role="img" aria-label="Espirograma com volumes e capacidades"></svg></div>
+<div class="chips" id="chips"></div>
+<figcaption id="spicap">Toque num volume ou capacidade para destacar no traçado.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#espiro">Espirometria</a><a href="#volumes">Volumes</a><a href="#ventila">Ventilação e espaço morto</a><a href="#capacidades">Capacidades</a><a href="#vef1">VEF1</a><a href="#doencas">Doenças</a><a href="#treino">No treino</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+<b>Volumes</b> (homem adulto de referência): corrente <b>~500 mL</b>, reserva inspiratória <b>~2,5–3 L</b>, reserva expiratória <b>~1,1–1,5 L</b>, residual <b>~1–1,2 L</b>. <b>Capacidades</b> = somas: inspiratória (VC + VRI), vital (VRI + VC + VRE, ~4,5 L), residual funcional (VRE + VR) e pulmonar total (todos, ~6 L). <b>VEF1</b>: no 1º segundo da expiração forçada devem sair ~80% da capacidade vital — abaixo disso, suspeita de doença obstrutiva.</div>
+
+<h2 id="espiro">Espirometria</h2>
+<ul><li>Exame padrão para medir volumes, feito em ambiente controlado com profissional conduzindo. Respira-se <b>pela boca, com o nariz tampado</b>, e o paciente <b>não olha a tela</b> (senão tenta “controlar” o resultado).</li>
+<li><b>Medidas diretas</b>: volume corrente, reserva inspiratória e reserva expiratória. <b>Indiretas</b> (cálculo ou outras técnicas): volume residual, capacidade residual funcional e capacidade pulmonar total.</li>
+<li>Indicada para diagnosticar doença pulmonar — sobretudo <b>DPOC</b> e <b>asma</b>.</li></ul>
+<div class="box ex"><b class="t">Errou três vezes?</b>A musculatura inspiratória, acostumada ao trabalho basal, entra em <b>fadiga</b> com manobras máximas repetidas — a 4ª tentativa sai pior. O professor conta que o paciente costuma ser mandado para casa para repetir o exame outro dia.</div>
+
+<h2 id="volumes">Os 4 volumes</h2>
+<div class="scroll"><table><tr><th>Volume</th><th>O que é</th><th>Referência</th><th>Depende de</th></tr>
+<tr><td><b>Corrente (VC)</b></td><td>Ar que entra e sai numa respiração tranquila</td><td>~500 mL · ou <b>5–8 mL/kg</b></td><td>Grupos respiratórios; diafragma e intercostais; complacência da caixa</td></tr>
+<tr><td><b>Reserva inspiratória (VRI)</b></td><td>O máximo que dá para inspirar <b>além</b> do corrente</td><td>~2,5–3 L</td><td>Força dos inspiratórios; caixa pouco rígida; pulmão complacente</td></tr>
+<tr><td><b>Reserva expiratória (VRE)</b></td><td>O máximo que dá para expirar <b>além</b> de uma expiração normal</td><td>~1,1–1,5 L</td><td>Força dos expiratórios (abdominais); retorno elástico da caixa e do pulmão</td></tr>
+<tr><td><b>Residual (VR)</b></td><td>O que <b>sempre fica</b>, mesmo após expiração máxima</td><td>~1–1,2 L</td><td>Impede o pulmão de colabar (fechar)</td></tr></table></div>
+<div class="box mem"><b class="t">Gatilho de memória</b>Pense num copo: <b>corrente</b> é o gole normal; <b>reserva inspiratória</b>, o quanto ainda cabe se você encher até a boca; <b>reserva expiratória</b>, o quanto ainda sai se você virar o copo; <b>residual</b>, a gota que nunca sai do fundo.</div>
+<div class="box prof"><b class="t">O professor destacou</b>Muito músculo sobre a caixa torácica a torna menos complacente — volume corrente e reserva inspiratória tendem a ficar menores. Músicos de sopro costumam ter grande reserva expiratória; o professor também aposta que quem faz <b>pilates</b> (muito trabalho de core) tende a expirar melhor que quem só faz musculação — uma opinião dele, sem evidência definitiva.</div>
+
+<h2 id="ventila">Ventilação por minuto e espaço morto</h2>
+<div class="box">
+<div class="calc">
+<div><label for="peso">Peso (kg)</label><input id="peso" type="number" inputmode="decimal" value="70"></div>
+<div><label for="vcml">Volume corrente (mL/kg)</label><input id="vcml" type="number" inputmode="decimal" value="7" min="5" max="8" step="0.5"></div>
+<div><label for="fr">Frequência respiratória (/min)</label><input id="fr" type="number" inputmode="numeric" value="12"></div></div>
+<div class="calc" style="margin-top:12px">
+<div><div style="font-size:13.5px;color:var(--mute)">Volume corrente</div><div class="big" id="ovc">490 mL</div></div>
+<div><div style="font-size:13.5px;color:var(--mute)">Ventilação por minuto</div><div class="big" id="ove">5,9 L</div></div>
+<div><div style="font-size:13.5px;color:var(--mute)">Chega aos alvéolos</div><div class="big" id="ova">4,1 L</div></div></div>
+<p style="margin:8px 0 0;font-size:14px;color:var(--mute)">Espaço morto anatômico considerado: ~30% do volume corrente.</p>
+</div>
+<ul><li><b>Ventilação por minuto</b> = volume corrente × frequência respiratória ≈ <b>5–6 L/min</b> em repouso.</li>
+<li><b>Espaço morto anatômico</b>: ~30% do volume corrente (~150 de 500 mL) fica nas vias aéreas e <b>não participa da troca</b>. O que chega aos alvéolos fica em torno de <b>3,5–4,2 L/min</b>.</li></ul>
+
+<h2 id="capacidades">As 4 capacidades</h2>
+<div class="scroll"><table><tr><th>Capacidade</th><th>Soma</th><th>Referência</th><th>Significado</th></tr>
+<tr><td><b>Inspiratória (CI)</b></td><td>VC + VRI</td><td>~3–3,5 L</td><td>Tudo o que dá para inspirar a partir do repouso</td></tr>
+<tr><td><b>Vital (CV)</b></td><td>VRI + VC + VRE</td><td>~4,5 L</td><td>O máximo que dá para expirar após uma inspiração máxima</td></tr>
+<tr><td><b>Residual funcional (CRF)</b></td><td>VRE + VR</td><td>~2,5–3 L</td><td>Ar que fica no pulmão ao fim de uma expiração <b>normal</b></td></tr>
+<tr><td><b>Pulmonar total (CPT)</b></td><td>VRI + VC + VRE + VR</td><td>~6 L</td><td>Tudo; em mergulhadores de apneia pode passar bastante disso</td></tr></table></div>
+<p>Deitado, a posição (decúbito) pode favorecer ou atrapalhar a expansão e alterar os valores — o exame padrão é em pé/sentado.</p>
+
+<h2 id="vef1">VEF1 — o número que denuncia obstrução</h2>
+<p><b>VEF1</b> = volume expirado forçado no <b>1º segundo</b> da manobra de capacidade vital. Na referência da aula, devem sair <b>~80%</b> da capacidade vital nesse segundo. Bem abaixo disso: o ar entra mas <b>fica preso</b> — indicativo de <b>doença pulmonar obstrutiva</b>.</p>
+<div class="box ex"><b class="t">Precisão para a prova</b>Na prática clínica se usa a razão <b>VEF1/CVF</b> (capacidade vital forçada); valores abaixo de ~0,70 após broncodilatador confirmam obstrução no critério mais usado para DPOC. O “80%” da aula é a referência de normalidade em jovens.</div>
+
+<h2 id="doencas">O que as doenças fazem com os volumes</h2>
+<ul><li><b>DPOC / enfisema</b>: alvéolos destruídos e “frouxos”, sem retorno elástico → o ar não sai → <b>volume residual aumenta</b>, reserva expiratória cai. O ar preso fica <b>viciado</b> (pobre em O₂, rico em CO₂): hipóxia, taquipneia e <b>dispneia</b>. Com o tempo, o tórax fica em <b>barril</b>. Broncodilatadores ajudam o ar a sair.</li>
+<li><b>Fibrose</b>: pulmão rígido → menos complacência → reservas menores.</li></ul>
+
+<h2 id="treino">No treino</h2>
+<div class="box prof"><b class="t">Aluno com capacidade inspiratória baixa na espirometria</b>Duas linhas de raciocínio do professor:
+<ol style="margin:6px 0 0"><li><b>Caixa rígida</b> (muito tônus ou muita massa muscular)? Trabalhe <b>alongamento e mobilidade</b> torácica.</li>
+<li><b>Músculos inspiratórios fracos</b>? Favoreça-os no treino — ele sugere elevações de ombro numa diagonal que “abre” a alça de balde das costelas. Nesse ponto já é quase reabilitação: alinhe com fisioterapeuta e médico.</li></ol></div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-11.html"><small>Anterior</small>Aula 11 — Troca gasosa</a><a href="index.html"><small>Fim da matéria</small>Voltar ao índice</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF, com notas de leitura crítica. Valores de referência aproximados para um homem adulto de 70 kg.</p>
+</main>
+<script>
+{
+const S=document.getElementById('spis'),cap=document.getElementById('spicap'),chips=document.getElementById('chips');
+const V={VRI:3,VC:.5,VRE:1.2,VR:1.2};
+const ITEMS=[["VC","Volume corrente",["VC"]],["VRI","Reserva inspiratória",["VRI"]],["VRE","Reserva expiratória",["VRE"]],["VR","Residual",["VR"]],["CI","Capacidade inspiratória",["VC","VRI"]],["CV","Capacidade vital",["VRI","VC","VRE"]],["CRF","Capacidade residual funcional",["VRE","VR"]],["CPT","Capacidade pulmonar total",["VRI","VC","VRE","VR"]]];
+let sel="VC";
+const draw=()=>{const W=S.clientWidth,H=S.clientHeight,m={l:10,r:10,t:16,b:16},h=H-m.t-m.b,w=W-m.l-m.r;
+const tot=6.2,y=v=>m.t+(1-v/tot)*h;
+const base=V.VR+V.VRE;
+let d=`M${m.l} ${y(base)}`;const pts=[];
+const seg=n=>{for(let i=0;i<n;i++){pts.push([base,base+V.VC])}};
+const seq=[base,base+V.VC,base,base+V.VC,base,base+V.VC+V.VRI,base,base+V.VC,base,V.VR,base,base+V.VC,base];
+const step=w/(seq.length);seq.forEach((v,i)=>{const x=m.l+step*(i+.5);d+=` S ${x-step*.3} ${y(v)} ${x} ${y(v)}`});
+const B={VR:[0,V.VR],VRE:[V.VR,base],VC:[base,base+V.VC],VRI:[base+V.VC,tot-0.2]};
+const on=ITEMS.find(i=>i[0]===sel)[2];
+let g='';const col={VR:"#7a3cf0",VRE:"#2f5fd0",VC:"#ff6b1a",VRI:"#c62839"};
+Object.entries(B).forEach(([k,[a,b]])=>{const act=on.includes(k);g+=`<rect x="${m.l}" y="${y(b)}" width="${w}" height="${y(a)-y(b)}" fill="${col[k]}" opacity="${act?.22:.05}"/>`;
+if(W>380)g+=`<text x="${W-m.r-6}" y="${(y(a)+y(b))/2+5}" text-anchor="end" font-size="13" font-weight="${act?700:400}" fill="currentColor" opacity="${act?1:.55}">${k}</text>`});
+g+=`<path d="${d}" fill="none" stroke="currentColor" stroke-width="2.5"/>`;
+S.innerHTML=g;
+const it=ITEMS.find(i=>i[0]===sel);const val=on.reduce((s,k)=>s+V[k],0);
+cap.textContent=`${it[1]} (${on.join(' + ')}) ≈ ${val.toLocaleString('pt-BR',{maximumFractionDigits:1})} L`};
+chips.innerHTML=ITEMS.map(([k,n])=>`<button data-k="${k}" aria-pressed="${k===sel}">${k}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.k;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+const ro=new ResizeObserver(draw);ro.observe(S);
+const pe=document.getElementById('peso'),ml=document.getElementById('vcml'),fr=document.getElementById('fr');
+const f=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:1,minimumFractionDigits:1});
+const up=()=>{const vc=(+pe.value||0)*(+ml.value||0),ve=vc*(+fr.value||0)/1000,va=ve*.7;
+document.getElementById('ovc').textContent=Math.round(vc)+' mL';document.getElementById('ove').textContent=f(ve)+' L';document.getElementById('ova').textContent=f(va)+' L'};
+[pe,ml,fr].forEach(x=>x.addEventListener('input',up));up();
+}
+window.FLASH=[
+["Volume corrente","~500 mL (5–8 mL/kg): ar de uma respiração tranquila."],
+["Volume de reserva inspiratório","Máximo que se inspira além do corrente: ~2,5–3 L."],
+["Volume de reserva expiratório","Máximo que se expira além de uma expiração normal: ~1,1–1,5 L."],
+["Volume residual","Ar que sempre fica (~1–1,2 L); impede o colapso."],
+["Capacidade inspiratória","VC + VRI."],
+["Capacidade vital","VRI + VC + VRE (~4,5 L)."],
+["Capacidade residual funcional","VRE + VR: o que fica após expiração normal."],
+["Capacidade pulmonar total","Soma dos 4 volumes (~6 L)."],
+["Ventilação por minuto","VC × FR ≈ 5–6 L/min."],
+["Espaço morto anatômico","~30% do VC (~150 mL) que não participa da troca."],
+["VEF1","Volume expirado no 1º segundo; baixo = obstrução."],
+["Enfisema e volume residual","O residual aumenta (ar preso, tórax em barril)."]];
+window.QUIZ=[
+{p:"Qual NÃO é medido diretamente na espirometria simples?",o:["Volume corrente","Reserva inspiratória","Volume residual","Reserva expiratória"],c:2,e:"O residual precisa de cálculo ou outras técnicas."},
+{p:"Capacidade vital é…",o:["VC + VRI","VRI + VC + VRE","VRE + VR","Todos os volumes"],c:1,e:"Tudo o que dá para expirar após uma inspiração máxima."},
+{p:"Um aluno de 80 kg tem volume corrente aproximado de…",o:["100–200 mL","400–640 mL","2–3 L","6 L"],c:1,e:"5–8 mL/kg × 80 kg."},
+{p:"Volume corrente 500 mL, FR 12/min. Ventilação por minuto?",o:["600 mL","6 L","60 L","500 mL"],c:1,e:"500 × 12 = 6.000 mL/min."},
+{p:"Por que parte do ar ventilado não troca gases?",o:["Fica no espaço morto anatômico","É absorvido pela boca","Vira CO₂","Vai para o estômago"],c:0,e:"~30% fica nas vias aéreas de condução."},
+{p:"No enfisema, o volume residual…",o:["Diminui","Aumenta","Zera","Não muda"],c:1,e:"Sem retorno elástico o ar fica preso."},
+{p:"VEF1 muito abaixo do esperado sugere…",o:["Pulmão saudável","Obstrução das vias aéreas","Anemia","Altitude"],c:1,e:"O ar entra mas não sai rápido: padrão obstrutivo."}];
+</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 7 · Pressão arterial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.pa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pa label{font-size:14px;color:var(--mute);display:block}
+.pa input{width:100%;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.cls{font-family:Outfit;font-size:clamp(24px,4.5vw,34px);font-weight:700;margin:14px 0 4px}
+.steps{display:flex;gap:4px;margin-top:10px}.steps i{flex:1;height:10px;border-radius:5px;opacity:.25}.steps i.on{opacity:1}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 7 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Cardiovascular · Aula 7</div>
+<h1>Pressão arterial</h1>
+<p class="lead">A variável que o corpo mais defende: de onde ela vem (DC × resistência), quem a corrige em meio segundo e quem a corrige em dias — e o que acontece com ela no supino, no leg press e depois do treino.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 400" role="img" aria-label="Balança da pressão arterial: controle rápido nervoso e controle lento hormonal">
+<g font-family="Outfit" text-anchor="middle">
+<rect x="170" y="24" width="180" height="70" rx="16" fill="#ff6b1a"/><text x="260" y="56" font-size="22" font-weight="700" fill="#fff">PA = DC × RPT</text><text x="260" y="78" font-size="12" fill="#fff">débito × resistência periférica</text>
+<rect x="20" y="130" width="225" height="120" rx="16" fill="#2f5fd0" opacity=".14" stroke="#2f5fd0"/>
+<text x="132" y="158" font-size="17" font-weight="700" fill="currentColor">Curto prazo · nervoso</text>
+<text x="132" y="182" font-size="13" fill="currentColor">barorreceptores (seio carotídeo</text><text x="132" y="200" font-size="13" fill="currentColor">e arco da aorta) → bulbo (NTS)</text><text x="132" y="224" font-size="13" font-weight="700" fill="#2f5fd0">verifica a cada ~0,5 s</text>
+<rect x="275" y="130" width="225" height="120" rx="16" fill="#c62839" opacity=".12" stroke="#c62839"/>
+<text x="387" y="158" font-size="17" font-weight="700" fill="currentColor">Longo prazo · hormonal</text>
+<text x="387" y="182" font-size="13" fill="currentColor">ADH · renina-angiotensina-</text><text x="387" y="200" font-size="13" fill="currentColor">aldosterona · peptídeo natriurético</text><text x="387" y="224" font-size="13" font-weight="700" fill="#c62839">minutos a semanas</text>
+<path d="M200 94 L140 130 M320 94 L380 130" stroke="currentColor" opacity=".35" stroke-width="2"/>
+<rect x="110" y="290" width="300" height="80" rx="16" fill="#11804a" opacity=".14" stroke="#11804a"/>
+<text x="260" y="320" font-size="17" font-weight="700" fill="currentColor">Objetivo: perfusão</text><text x="260" y="344" font-size="13" fill="currentColor">a quantidade certa de sangue em cada tecido</text>
+<path d="M132 250 L210 290 M387 250 L310 290" stroke="currentColor" opacity=".35" stroke-width="2"/>
+</g></svg>
+<figcaption>Feedback negativo: se a PA cai, o corpo sobe DC e resistência; se sobe, faz o contrário.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#def">Definição</a><a href="#para">Para que serve</a><a href="#curto">Controle rápido</a><a href="#longo">Controle lento</a><a href="#class">Classificação</a><a href="#treino">No treino</a><a href="#plano">Plano para hipertensos</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+PA = força do sangue contra a parede dos vasos = <b>DC × resistência periférica total</b>. Serve para <b>perfundir</b> os tecidos. Controle <b>rápido</b>: barorreceptores → bulbo → simpático/parassimpático. Controle <b>lento</b>: <b>ADH</b> e <b>renina-angiotensina-aldosterona</b> (sobem a PA) e <b>peptídeo natriurético atrial</b> (baixa a PA). No exercício a PA sobe mais com <b>carga alta, isometria e grandes grupos musculares</b>; depois do treino, ela cai.</div>
+
+<h2 id="def">De onde vem a pressão</h2>
+<p>O VE ejeta com força, o sangue bate nos <b>vasos de condutância</b> (aorta), que distendem e voltam empurrando o sangue adiante. Matematicamente:</p>
+<div class="box mem"><b class="t">Fórmula-chave</b><b>PA = DC × RPT</b> &nbsp;→&nbsp; e como DC = FC × VS, tudo o que mexe em FC, VS ou no calibre das arteríolas mexe na PA.</div>
+<div class="scroll"><table><tr><th>Mexe no débito</th><th>Mexe na resistência periférica</th></tr>
+<tr><td><b>Volume de sangue</b> (hidratação, soro → mais pré-carga)<br><b>FC</b><br><b>Força de contração</b> (Frank-Starling, simpático)</td><td><b>Simpático</b>: noradrenalina contrai (receptores α) — mas em receptores <b>β2</b> do músculo ativo, dilata<br><b>Hormônios</b> (mais lentos): ADH/vasopressina, angiotensina II, adrenalina da suprarrenal</td></tr></table></div>
+<div class="box ex"><b class="t">Estresse crônico x exercício</b>Quem vive estressado desloca o balanço autonômico para o simpático (mais constrição, mais FC, mais força) → PA tende a subir. O treino regular desloca para o parassimpático no repouso: mais dilatação, menos FC, mais enchimento → PA tende a cair. O <b>pós-exercício</b> é um aliado.</div>
+<p><b>Pressão baixa não é doença</b> — geralmente é “mais baixa que a média”. Diferente é a <b>hipotensão</b> (queda brusca), que pode causar desmaio por falta de perfusão no cérebro. Se o aluno diz “minha pressão é baixa”, <b>afira</b>: um aparelho digital de braço validado é barato. Relógios e anéis inteligentes <b>não substituem</b> um aparelho validado.</p>
+
+<h2 id="para">Para que serve: perfusão</h2>
+<p>Analogia do professor: o coração é a caixa d'água; os tecidos, uma cidade. Cada casa precisa receber água na quantidade e na pressão certas. Sem pressão suficiente, falta sangue — o exemplo clássico é alguém em pé num lugar quente que “tem a pressão caída” e desmaia: deitado, o sangue chega mais fácil ao encéfalo.</p>
+<p>Pressão alta demais por muito tempo maltrata a parede dos vasos: pequenos vasos podem romper (hemorragia) e uma artéria enfraquecida pode dilatar e romper — o <b>aneurisma</b> (o da aorta abdominal é especialmente grave). E o VE trabalha mais para abrir as semilunares.</p>
+
+<h2 id="curto">Controle rápido: barorreceptores</h2>
+<ol><li><b>Barorreceptores</b> no <b>seio carotídeo</b> (bifurcação da carótida comum) e no <b>arco da aorta</b> sentem a distensão a cada ~0,5 s.</li>
+<li>Mandam a informação ao <b>núcleo do trato solitário</b> (no bulbo).</li>
+<li><b>PA alta</b> → mais <b>parassimpático</b> no coração (cai FC e força) e menos <b>simpático</b> nos vasos (dilatam). Em ~2 s a PA normaliza.</li>
+<li><b>PA baixa</b> → mais <b>simpático</b> no coração (sobe FC e força) e nos vasos (contraem).</li></ol>
+<div class="box prof"><b class="t">O professor destacou — o barorreceptor “se acostuma”</b>Se a PA fica oscilando para cima por alguns dias seguidos (ex.: 110×80 subindo para 140×90 sob estresse), o barorreceptor passa a aceitar o valor alto como “normal” e deixa de corrigir. Ele funciona melhor com PA média entre <b>~80 e 100 mmHg</b> e perde eficácia nos extremos. Quem precisa de remédio para hipertensão provavelmente já tem esse controle comprometido.</div>
+<p>Depois do exercício os barorreceptores ficam <b>mais sensíveis</b> por um período (o professor cita 24–48 h) — por isso o treino regular ajuda tanto. Mas em <b>intensidade adequada</b>: treinos muito intensos sobem adrenalina e cortisol. Na mesma intensidade, o aeróbio tem efeito hipotensor maior que o resistido.</p>
+<div class="box prof"><b class="t">Aluno hipertenso medicado</b>Exercício também baixa a PA; somado ao remédio, o aluno pode passar mal. Registre o treino (tipo, volume, intensidade, data de início) e <b>comunique o médico</b>, sugerindo reavaliar medicação e dieta diante do efeito hipotensor do exercício.</div>
+
+<h2 id="longo">Controle lento: hormônios</h2>
+<p>Começa minutos depois que o barorreceptor falha e pode durar dias (o professor cita até ~21 dias).</p>
+<h3>ADH (hormônio antidiurético, vasopressina)</h3>
+<ul><li>Produzido no <b>hipotálamo</b> (núcleos paraventricular e supraóptico) e liberado pela <b>neuro-hipófise</b>.</li>
+<li>Os <b>osmorreceptores</b> do hipotálamo disparam quando o sangue fica <b>concentrado</b> (osmolaridade alta — ex.: desidratação) ou quando o volume cai.</li>
+<li>Efeitos: o rim <b>retém água</b> (volume de sangue sobe) e arteríolas e artérias musculares <b>contraem</b>.</li></ul>
+<p style="font-size:14.5px;color:var(--mute)"><i>Correção:</i> na aula o gatilho aparece como “sangue diluído”; nos livros, o ADH é liberado com sangue <b>concentrado</b> — é por isso que ele segura água.</p>
+<h3>Sistema renina-angiotensina-aldosterona (SRAA)</h3>
+<figure class="fig wide"><svg viewBox="0 0 760 230" role="img" aria-label="Cascata renina-angiotensina-aldosterona">
+<g font-size="13" text-anchor="middle" fill="currentColor">
+<rect x="10" y="20" width="140" height="56" rx="12" fill="#c62839" opacity=".15"/><text x="80" y="44">PA baixa →</text><text x="80" y="62">menos sangue no rim</text>
+<rect x="180" y="20" width="140" height="56" rx="12" fill="#ff6b1a" opacity=".2"/><text x="250" y="44" font-weight="700">Rim libera renina</text><text x="250" y="62">(aparelho justaglomerular)</text>
+<rect x="350" y="20" width="160" height="56" rx="12" fill="#ff6b1a" opacity=".2"/><text x="430" y="44">angiotensinogênio</text><text x="430" y="62">→ angiotensina I</text>
+<rect x="540" y="20" width="210" height="56" rx="12" fill="#ff6b1a" opacity=".2"/><text x="645" y="44">ECA (pulmões)</text><text x="645" y="62" font-weight="700">→ angiotensina II</text>
+<path d="M150 48h28M320 48h28M510 48h28" stroke="currentColor" stroke-width="2" opacity=".5"/>
+<rect x="420" y="120" width="160" height="56" rx="12" fill="#2f5fd0" opacity=".15"/><text x="500" y="144" font-weight="700">Vasoconstrição</text><text x="500" y="162">↑ resistência periférica</text>
+<rect x="600" y="120" width="150" height="56" rx="12" fill="#2f5fd0" opacity=".15"/><text x="675" y="144" font-weight="700">Suprarrenal: aldosterona</text><text x="675" y="162">retém sódio e água</text>
+<path d="M600 76 L520 120 M680 76 L675 120" stroke="currentColor" stroke-width="2" opacity=".5"/>
+<text x="585" y="210" font-weight="700" fill="#11804a">→ PA volta a subir</text></g></svg></figure>
+<p>Ativa em desidratados, em quem suou muito e em hemorragias.</p>
+<h3>Peptídeo natriurético atrial (PNA)</h3>
+<p>O único dos três que age com a <b>PA alta</b>: sangue demais estira os átrios, os miócitos atriais liberam o peptídeo, que causa <b>vasodilatação</b> (e eliminação de sódio pela urina). Com PA alta crônica, porém, todo esse sistema se desgasta.</p>
+<div class="box ex"><b class="t">Ligando com os remédios</b>Anti-hipertensivos atuam em pontos deste mapa: aumentam a excreção de sódio (diuréticos), bloqueiam a ECA ou a angiotensina II, ou freiam o simpático (betabloqueadores).</div>
+
+<h2 id="class">Classificação da PA</h2>
+<p>A aula usou a tabela da diretriz anterior. Em setembro de 2025 a <b>Diretriz Brasileira de Hipertensão Arterial</b> (SBC, SBH e SBN) passou a chamar de pré-hipertensão a faixa de 120 a 139 e/ou 80 a 89 mmHg, que antes era considerada normal ou limítrofe. A calculadora abaixo usa a versão de 2025:</p>
+<div class="box">
+<div class="pa"><div><label for="pas">Sistólica (mmHg)</label><input id="pas" type="number" inputmode="numeric" value="125"></div><div><label for="pad">Diastólica (mmHg)</label><input id="pad" type="number" inputmode="numeric" value="82"></div></div>
+<div class="cls" id="cls"></div><div id="clsmsg" style="color:var(--mute)"></div>
+<div class="steps" id="steps"><i style="background:#11804a"></i><i style="background:#e4a11b"></i><i style="background:#ff6b1a"></i><i style="background:#c62839"></i><i style="background:#7a0f1d"></i></div>
+</div>
+<div class="scroll"><table><tr><th>Categoria (2025)</th><th>Sistólica</th><th></th><th>Diastólica</th></tr>
+<tr><td>Normal</td><td>&lt;120</td><td>e</td><td>&lt;80</td></tr>
+<tr><td>Pré-hipertensão</td><td>120–139</td><td>e/ou</td><td>80–89</td></tr>
+<tr><td>Hipertensão estágio 1</td><td>140–159</td><td>e/ou</td><td>90–99</td></tr>
+<tr><td>Hipertensão estágio 2</td><td>160–179</td><td>e/ou</td><td>100–109</td></tr>
+<tr><td>Hipertensão estágio 3</td><td>≥180</td><td>e/ou</td><td>≥110</td></tr></table></div>
+<div class="box prof"><b class="t">O professor destacou</b>Pré-hipertenso que muda o estilo de vida pode voltar ao normal; sedentário com os mesmos hábitos tende a virar estágio 1. Treine até o <b>estágio 2</b> (medicado, com exercício bem recomendado). <b>Estágio 3 não treina</b>: precisa de intervenção médica primeiro, porque a PA já força os vasos e o exercício a eleva ainda mais.</div>
+
+<h2 id="treino">A PA durante o exercício</h2>
+<p>Medidas intra-arteriais (direto na artéria, batimento a batimento) mostradas na aula, a partir do McArdle, em pessoas normotensas:</p>
+<div class="scroll"><table><tr><th>Situação</th><th>PA aproximada</th></tr>
+<tr><td>Isometria a 25% da contração máxima</td><td>~172 / 106</td></tr>
+<tr><td>Isometria a 100% da contração máxima</td><td>~225 / 156</td></tr>
+<tr><td>Supino a 25% da contração máxima (fim da série)</td><td>~169 / 104</td></tr>
+<tr><td>Supino a 50% da contração máxima (fim da série)</td><td>~232 / 154</td></tr></table></div>
+<ul><li>Mais carga → mais recrutamento, mais adrenalina e mais <b>compressão mecânica</b> dos vasos → mais PA.</li>
+<li><b>Isometria</b> eleva mais que o exercício dinâmico (concêntrico/excêntrico).</li>
+<li><b>Grupos musculares grandes</b> (leg press) elevam mais que pequenos (rosca direta).</li>
+<li>Medir no banco depois da série dá números bem menores — a PA cai rápido ao parar.</li>
+<li>Depois de um treino de pernas a PA pode <b>despencar</b>: cuidado com tontura na saída.</li>
+<li>Ganhar muita massa muscular tende a elevar a PA (músculo comprimindo vasos).</li></ul>
+
+<h2 id="plano">Plano para o aluno hipertenso</h2>
+<p>No gráfico de intervenções da aula, <b>exercício sozinho</b> baixa a PA mas ela oscila; <b>perda de peso</b> baixa nos primeiros meses e depois sobe um pouco; <b>menos sódio</b> baixa um pouco; e a <b>combinação exercício + perda de peso + menos sódio</b> dá a maior queda e cria um novo patamar.</p>
+<div class="box ex"><b class="t">Na prática</b>Ao fazer a anamnese de um hipertenso, proponha um plano de <b>6 a 12 meses</b> baseado em estudos — e alinhe a expectativa: não é porque começou a caminhar que a PA cai em dias.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-06.html"><small>Anterior</small>Aula 6 — Vasos sanguíneos</a><a href="aula-08.html"><small>Próxima</small>Aula 8 — Sistema respiratório</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (referências citadas: Guyton e McArdle), com correções de leitura crítica. Classificação da PA atualizada pela Diretriz Brasileira de Hipertensão Arterial 2025 (SBC/SBH/SBN).</p>
+</main>
+<script>
+{
+const pas=document.getElementById('pas'),pad=document.getElementById('pad'),cls=document.getElementById('cls'),msg=document.getElementById('clsmsg'),st=document.querySelectorAll('#steps i');
+const C=[["Normal","#11804a","Treino livre de restrições pela PA."],["Pré-hipertensão","#e4a11b","Hora de mudar estilo de vida: exercício, peso, sódio."],["Hipertensão estágio 1","#ff6b1a","Exercício é grande aliado; acompanhamento médico."],["Hipertensão estágio 2","#c62839","Medicado + exercício recomendado, com comunicação ao médico."],["Hipertensão estágio 3","#7a0f1d","Não treinar antes de intervenção médica."]];
+const upd=()=>{const s=+pas.value||0,d=+pad.value||0;let i=0;
+if(s>=180||d>=110)i=4;else if(s>=160||d>=100)i=3;else if(s>=140||d>=90)i=2;else if(s>=120||d>=80)i=1;
+cls.textContent=C[i][0];cls.style.color=C[i][1];msg.textContent=C[i][2];st.forEach((x,j)=>x.classList.toggle('on',j===i))};
+pas.addEventListener('input',upd);pad.addEventListener('input',upd);upd();
+}
+window.FLASH=[
+["Fórmula da PA","PA = débito cardíaco × resistência periférica total."],
+["Função da PA","Perfundir os tecidos na quantidade e pressão certas."],
+["Onde ficam os barorreceptores","Seio carotídeo e arco da aorta."],
+["PA alta: resposta dos barorreceptores","Mais parassimpático no coração, menos simpático nos vasos."],
+["Limitação do barorreceptor","Perde eficácia nos extremos e se “acostuma” a PA alta mantida."],
+["ADH","Hipotálamo → neuro-hipófise; retém água e contrai vasos."],
+["Renina","Liberada pelo rim quando chega pouco sangue; transforma angiotensinogênio em angiotensina I."],
+["ECA","Enzima (pulmões) que transforma angiotensina I em II."],
+["Angiotensina II","Vasoconstrição + estímulo à aldosterona."],
+["Peptídeo natriurético atrial","Liberado com átrio estirado (PA alta): vasodilatação."],
+["Estágio 3","≥180 e/ou ≥110 — não treinar antes de intervenção médica."],
+["Pré-hipertensão (diretriz 2025)","120–139 e/ou 80–89 mmHg."],
+["O que mais eleva a PA no treino","Carga alta, isometria e grandes grupos musculares."]];
+window.QUIZ=[
+{p:"Se a resistência periférica dobra e o débito não muda, a PA…",o:["Cai","Não muda","Tende a subir","Zera"],c:2,e:"PA = DC × RPT."},
+{p:"Para onde os barorreceptores mandam a informação?",o:["Córtex motor","Núcleo do trato solitário, no bulbo","Hipófise","Rim"],c:1,e:"O NTS integra e ajusta simpático e parassimpático."},
+{p:"Qual sistema age com a PA alta?",o:["SRAA","ADH","Peptídeo natriurético atrial","Simpático"],c:2,e:"Átrio estirado libera o peptídeo, que dilata os vasos."},
+{p:"Onde a angiotensina I vira angiotensina II?",o:["Fígado","Rim","Pulmões, pela ECA","Coração"],c:2,e:"A enzima conversora de angiotensina está principalmente nos pulmões."},
+{p:"Qual situação eleva mais a PA?",o:["Rosca direta leve","Isometria a 100% da contração máxima","Caminhada","Alongamento"],c:1,e:"Isometria máxima chega a ~225/156 nas medidas intra-arteriais."},
+{p:"Aluno com 185/112 em repouso. Conduta?",o:["Treino leve","Só aeróbio","Não treinar e encaminhar ao médico","Isometria"],c:2,e:"Estágio 3: intervenção médica antes de qualquer treino."},
+{p:"Por que avisar o médico quando um hipertenso medicado começa a treinar?",o:["Para aumentar a dose","Porque o exercício também baixa a PA e pode somar ao remédio","Por burocracia","Porque o treino anula o remédio"],c:1,e:"Efeito hipotensor do exercício + remédio pode causar hipotensão."},
+{p:"Qual plano baixou mais a PA no gráfico da aula?",o:["Só exercício","Só menos sódio","Só perda de peso","Exercício + perda de peso + menos sódio"],c:3,e:"A combinação criou um novo patamar de PA."}];
+</script>
+<script src="app.js"></script>
+</body></html>

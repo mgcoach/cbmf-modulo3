@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 7 · Bases de dados, descritores e operadores booleanos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.seg button{font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--or);background:#fff;color:inherit;cursor:pointer}
+.seg button.on{background:var(--or);color:#fff}
+.q{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff6ef;border:1.5px dashed var(--or);border-radius:12px;padding:12px;word-break:break-word}
+#venn svg{max-width:420px;display:block;margin:0 auto}
+.bld{display:grid;gap:8px;margin:10px 0}
+.bld .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bld input,.bld select{font:inherit;padding:7px 9px;border:1.5px solid #ddd;border-radius:10px}
+.bld input{flex:1 1 180px}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 7 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 7</div>
+<h1>Bases de dados, descritores e operadores booleanos</h1>
+<p class="lead">Onde ficam os artigos (PubMed, Web of Science, ScienceDirect, SciELO), como achar as palavras certas (MeSH e DeCS) e como combiná-las com AND, OR e NOT para chegar exatamente no que você quer.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 300" role="img" aria-label="Diagramas de Venn: AND é a interseção, OR é a união, NOT exclui o segundo termo">
+<g font-size="14" text-anchor="middle" fill="currentColor">
+<g transform="translate(10,40)"><circle cx="60" cy="90" r="52" fill="#ff6b1a" opacity=".22" stroke="#ff6b1a"/><circle cx="110" cy="90" r="52" fill="#2f5fd0" opacity=".22" stroke="#2f5fd0"/>
+<path d="M85 45 A52 52 0 0 1 85 135 A52 52 0 0 1 85 45Z" fill="#c62839"/><text x="85" y="180" font-weight="700">AND</text><text x="85" y="200" font-size="12">os dois</text></g>
+<g transform="translate(180,40)"><circle cx="60" cy="90" r="52" fill="#c62839" opacity=".85"/><circle cx="110" cy="90" r="52" fill="#c62839" opacity=".85"/><text x="85" y="180" font-weight="700">OR</text><text x="85" y="200" font-size="12">qualquer um</text></g>
+<g transform="translate(350,40)"><circle cx="60" cy="90" r="52" fill="#c62839"/><circle cx="110" cy="90" r="52" fill="#fff" stroke="#2f5fd0" stroke-width="2"/><text x="85" y="180" font-weight="700">NOT</text><text x="85" y="200" font-size="12">exclui o 2º</text></g>
+<text x="260" y="24" font-weight="700">A = laranja · B = azul · resultado = vermelho</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#bases">Bases de dados</a><a href="#descritores">Descritores</a><a href="#booleanos">Operadores</a><a href="#monte">Monte sua busca</a><a href="#campos">Buscar por campo</a><a href="#acesso">Acessar o artigo</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Busque nas <b>bases de dados</b> (PubMed, Web of Science, ScienceDirect, SciELO) usando sempre a <b>busca avançada</b>. Use <b>descritores padronizados</b> (MeSH, em inglês; DeCS, em português/inglês/espanhol). Combine com <b>AND</b> (interseção: todos os termos), <b>OR</b> (união: sinônimos) e <b>NOT</b> (exclusão). Termos compostos vão <b>entre aspas</b>. Dá para buscar por autor, afiliação, título ou texto.</div>
+
+<h2 id="bases">Bases de dados</h2>
+<div class="scroll"><table><tr><th>Base</th><th>Observação</th></tr>
+<tr><td><b>PubMed</b> (Medline)</td><td>A principal da saúde; da National Library of Medicine (EUA)</td></tr>
+<tr><td><b>Web of Science</b></td><td>Multidisciplinar, com métricas de citação</td></tr>
+<tr><td><b>ScienceDirect</b></td><td>Plataforma da editora Elsevier</td></tr>
+<tr><td><b>SciELO</b></td><td>Revistas da América Latina, especialmente do Brasil</td></tr>
+<tr><td><b>Google Acadêmico</b></td><td>Fácil, mas <b>não filtra qualidade</b> — cuidado</td></tr></table></div>
+<p>Em todas: use a <b>busca avançada</b>, onde você escolhe o campo (todos os campos, autor, título…), digita o termo e escolhe o operador.</p>
+
+<h2 id="descritores">Descritores: as palavras certas</h2>
+<p>Termos <b>padronizados</b>, definidos por especialistas, que descrevem um assunto e recuperam a informação nas bases.</p>
+<ul><li><b>DeCS</b> (Descritores em Ciências da Saúde): busque “treinamento de força” → descritor em português, inglês (<i>Resistance Training</i>) e espanhol, sinônimos e a definição.</li>
+<li><b>MeSH</b> (Medical Subject Headings, da NLM): tudo em inglês; mostra a definição e termos relacionados (<i>Strength Training</i>, <i>Weight Lifting</i>…) que podem ampliar a busca.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>DeCS</b> = <b>D</b>e <b>C</b>asa (tem português). <b>MeSH</b> = <b>M</b>undo (só inglês). Ache o termo no DeCS, leve o inglês para o MeSH e para o PubMed.</div>
+
+<h2 id="booleanos">Operadores booleanos</h2>
+<p>Definem como a base combina as palavras. Trocar um operador muda a busca <b>drasticamente</b>. Toque em cada um:</p>
+<div class="seg" id="segop"></div>
+<div id="venn"></div>
+<div class="q" id="qex"></div>
+<p id="qtxt"></p>
+<div class="box prof"><b class="t">Dicas de sintaxe</b>
+<b>Aspas</b> em termos compostos: <code>"resistance training"</code>. <b>Parênteses</b> para agrupar sinônimos antes do AND: <code>("resistance training" OR "weight lifting") AND hypertrophy</code>. No PubMed o operador de exclusão se escreve <b>NOT</b> (a aula chama de “AND NOT”). Use NOT com cuidado: excluir <i>males</i> tira também estudos com homens <b>e</b> mulheres.</div>
+
+<h2 id="monte">Monte sua busca</h2>
+<p>O exemplo da aula: treino resistido ou levantamento de peso, com hipertrofia, sem homens — no PubMed deu 76 artigos (no filtro de 1 ano).</p>
+<div class="bld" id="bld">
+<div class="row"><input id="t1" value="resistance training"><select id="o1"><option>OR</option><option>AND</option><option>NOT</option></select><input id="t2" value="weight lifting"></div>
+<div class="row"><select id="o2"><option>AND</option><option>OR</option><option>NOT</option></select><input id="t3" value="hypertrophy"></div>
+<div class="row"><select id="o3"><option>NOT</option><option>AND</option><option>OR</option></select><input id="t4" value="males"></div>
+</div>
+<div class="q" id="out"></div>
+<p id="outtxt"></p>
+
+<h2 id="campos">Buscar por campo</h2>
+<div class="scroll"><table><tr><th>Campo</th><th>Quando usar</th><th>Exemplo</th></tr>
+<tr><td><b>Autor</b></td><td>Você lembra quem escreveu</td><td>Sobrenome, vírgula, primeiro nome: <code>Oneda, Gustavo</code></td></tr>
+<tr><td><b>Afiliação</b></td><td>Acompanhar um laboratório/grupo</td><td>Laboratório de Esforço Físico (UFSC)</td></tr>
+<tr><td><b>Texto/título</b></td><td>Lembra um termo do post ou do artigo</td><td><code>"progressive overload"</code></td></tr>
+<tr><td><b>Misturando</b></td><td>Afunilar rápido</td><td><code>rest-pause</code> no texto AND autor <code>Oneda</code> → o artigo aparece direto</td></tr></table></div>
+<p>Na lateral da base: filtre por <b>ano</b> (1, 5, 10 anos), tipo de artigo e disponibilidade de texto completo.</p>
+
+<h2 id="acesso">Acessar o artigo</h2>
+<ol><li>Clique no artigo ou cole o <b>DOI</b> → página da revista.</li>
+<li>Se for pago: procure o <b>autor correspondente</b> (ícone de cartinha ou “Author information”) e mande e-mail educado pedindo o PDF — em inglês se for estrangeiro (tradutor ou IA ajudam; não deixe o idioma te travar).</li>
+<li><b>ResearchGate</b>: cole o título; se houver, “Download”; se não, “Request full-text”.</li>
+<li>O <b>ORCID</b> ao lado do nome leva ao perfil do pesquisador.</li></ol>
+<div class="box prof"><b class="t">Teses e dissertações</b>São fontes primárias, mas <b>não passam pela revisão por pares</b> de uma revista — preferir artigos de boas revistas quando existirem.</div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-06.html"><small>Anterior</small>Aula 6 — Busca por evidências confiáveis</a><a href="aula-08.html"><small>Próxima</small>Aula 8 — Introdução e método</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda).</p>
+</main>
+<script>
+(function(){
+function svg(m){var a='#ff6b1a',b='#2f5fd0',r='#c62839';var s='<svg viewBox="0 0 300 170"><defs><clipPath id="ca"><circle cx="115" cy="85" r="70"/></clipPath></defs>';
+if(m==='OR')s+='<circle cx="115" cy="85" r="70" fill="'+r+'"/><circle cx="185" cy="85" r="70" fill="'+r+'"/>';
+else if(m==='AND')s+='<circle cx="115" cy="85" r="70" fill="'+a+'" opacity=".2"/><circle cx="185" cy="85" r="70" fill="'+b+'" opacity=".2"/><circle cx="185" cy="85" r="70" fill="'+r+'" clip-path="url(#ca)"/>';
+else s+='<circle cx="115" cy="85" r="70" fill="'+r+'"/><circle cx="185" cy="85" r="70" fill="#fff" stroke="'+b+'" stroke-width="2"/>';
+s+='<text x="80" y="90" font-size="16" font-weight="700" fill="#222">A</text><text x="215" y="90" font-size="16" font-weight="700" fill="#222">B</text></svg>';return s}
+var O={AND:['"resistance training" AND hypertrophy AND "trained men"','Interseção: só artigos que têm <b>todos</b> os termos. Afunila a busca.'],OR:['"strength training" OR "resistance training" OR "weight lifting"','União: artigos com <b>qualquer um</b> dos termos. Use para sinônimos; amplia a busca.'],NOT:['"resistance training" AND hypertrophy NOT males','Exclusão: tira os artigos que têm o termo depois do NOT.']};
+var sg=document.getElementById('segop'),v=document.getElementById('venn'),q=document.getElementById('qex'),t=document.getElementById('qtxt');
+Object.keys(O).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){[].forEach.call(sg.children,function(x){x.classList.remove('on')});b.classList.add('on');v.innerHTML=svg(k);q.textContent=O[k][0];t.innerHTML=O[k][1]};sg.appendChild(b)});sg.children[0].click();
+var ids=['t1','o1','t2','o2','t3','o3','t4'],out=document.getElementById('out'),ot=document.getElementById('outtxt');
+function qt(x){x=x.trim();return x.indexOf(' ')>-1?'"'+x+'"':x}
+function up(){var g=function(i){return document.getElementById(i).value};
+var s='('+qt(g('t1'))+' '+g('o1')+' '+qt(g('t2'))+')';
+if(g('t3').trim())s+=' '+g('o2')+' '+qt(g('t3'));
+if(g('t4').trim())s+=' '+g('o3')+' '+qt(g('t4'));
+out.textContent=s;
+ot.innerHTML='Leitura: '+(g('o1')==='OR'?'qualquer um dos dois primeiros termos':g('o1')==='AND'?'os dois primeiros juntos':'o primeiro sem o segundo')+(g('t3').trim()?', '+(g('o2')==='AND'?'obrigatoriamente com ':g('o2')==='OR'?'ou então ':'excluindo ')+'<b>'+g('t3')+'</b>':'')+(g('t4').trim()?', '+(g('o3')==='NOT'?'excluindo ':g('o3')==='AND'?'e também com ':'ou ')+'<b>'+g('t4')+'</b>':'')+'.'}
+ids.forEach(function(i){var e=document.getElementById(i);e.oninput=up;e.onchange=up});up();
+})();
+window.FLASH=[
+["Base de dados","Local onde os artigos ficam indexados (PubMed, Web of Science, SciELO)."],
+["Google Acadêmico","Prático, mas não filtra qualidade."],
+["Descritor","Termo padronizado por especialistas para recuperar informação."],
+["DeCS","Descritores em português, inglês e espanhol."],
+["MeSH","Descritores da NLM, em inglês, usados no PubMed."],
+["AND","Interseção: todos os termos."],
+["OR","União: qualquer termo (sinônimos)."],
+["NOT","Exclui artigos com o termo."],
+["Aspas","Termo composto: \"resistance training\"."],
+["Busca por autor","Sobrenome, primeiro nome."],
+["Autor correspondente","Quem submeteu o artigo; e-mail para pedir o PDF."],
+["Teses/dissertações","Fonte primária sem revisão por pares de revista."]];
+window.QUIZ=[
+{p:"Para incluir sinônimos (strength training, resistance training) na busca, use…",o:["AND","OR","NOT","Aspas só"],c:1,e:"OR une os termos e amplia a busca."},
+{p:"\"resistance training\" AND hypertrophy AND women retorna artigos que…",o:["Têm qualquer um dos termos","Têm os três termos","Não têm mulheres","Têm só hipertrofia"],c:1,e:"AND exige todos."},
+{p:"Onde achar o descritor em português de “treinamento de força”?",o:["MeSH","DeCS","Scopus","ResearchGate"],c:1,e:"O DeCS é trilíngue."},
+{p:"Por que colocar \"resistance training\" entre aspas?",o:["Para excluir","Para a base buscar a expressão inteira","Por estética","Para buscar por autor"],c:1,e:"Sem aspas, as palavras podem ser buscadas separadas."},
+{p:"Qual base é mais focada em revistas latino-americanas?",o:["PubMed","SciELO","Web of Science","ScienceDirect"],c:1,e:"Inclusive muitas brasileiras."},
+{p:"Um risco de usar NOT males é…",o:["Aumentar demais a busca","Excluir também estudos com homens e mulheres","Nenhum","Trocar o idioma"],c:1,e:"NOT remove qualquer artigo com o termo."}];
+</script>
+<script src="app.js"></script>
+</body></html>

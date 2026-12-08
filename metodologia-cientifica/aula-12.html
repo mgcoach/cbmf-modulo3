@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 12 · Estatística 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.wiz{border:1.5px solid #e4e4e4;border-radius:16px;padding:14px;margin:12px 0}
+.wiz .qq{font-weight:700;margin-bottom:8px}
+.wiz .bt{display:flex;flex-wrap:wrap;gap:8px}
+.wiz button{font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--or);background:#fff;color:inherit;cursor:pointer}
+.wiz button:hover{background:#fff1e8}
+.wiz .res{font-family:Outfit,sans-serif;font-size:1.4em;font-weight:700;color:var(--or)}
+.wiz .trail{font-size:.9em;color:#666;margin-bottom:8px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0}@media(max-width:640px){.g2{grid-template-columns:1fr}}
+.g2 figure{margin:0}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Metodologia</a><span class="sp"></span><b>Aula 12 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Metodologia Científica · Aula 12</div>
+<h1>Estatística 2: qual teste?</h1>
+<p class="lead">Testes t (uma amostra, independentes, pareado), ANOVAs (uma e duas vias, com e sem medidas repetidas), interação × efeito principal, post hoc e regressão linear — e um assistente para escolher o teste certo.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 330" role="img" aria-label="Árvore de decisão: quantos grupos ou momentos, se são as mesmas pessoas ou pessoas diferentes, e quantos fatores levam ao teste t ou à ANOVA adequada">
+<g font-size="13" text-anchor="middle" fill="currentColor">
+<rect x="185" y="10" width="150" height="40" rx="10" fill="#222"/><text x="260" y="35" fill="#fff" font-weight="700">Comparar médias</text>
+<path d="M230 52 L120 92 M290 52 L400 92" stroke="currentColor" stroke-width="2"/>
+<rect x="40" y="94" width="160" height="40" rx="10" fill="#2f5fd0"/><text x="120" y="119" fill="#fff" font-weight="700">2 grupos/momentos</text>
+<rect x="320" y="94" width="160" height="40" rx="10" fill="#ff6b1a"/><text x="400" y="119" fill="#fff" font-weight="700">3+ ou 2 fatores</text>
+<path d="M90 136 L55 176 M150 136 L185 176" stroke="currentColor" stroke-width="2"/>
+<rect x="5" y="178" width="110" height="52" rx="10" fill="#2f5fd0" opacity=".18" stroke="#2f5fd0"/><text x="60" y="200" font-weight="700">t independente</text><text x="60" y="218" font-size="11">pessoas diferentes</text>
+<rect x="130" y="178" width="110" height="52" rx="10" fill="#2f5fd0" opacity=".18" stroke="#2f5fd0"/><text x="185" y="200" font-weight="700">t pareado</text><text x="185" y="218" font-size="11">mesmas pessoas</text>
+<path d="M360 136 L310 176 M440 136 L450 176" stroke="currentColor" stroke-width="2"/>
+<rect x="255" y="178" width="120" height="52" rx="10" fill="#ff6b1a" opacity=".2" stroke="#ff6b1a"/><text x="315" y="200" font-weight="700">ANOVA 1 via</text><text x="315" y="218" font-size="11">1 fator</text>
+<rect x="390" y="178" width="125" height="52" rx="10" fill="#ff6b1a" opacity=".2" stroke="#ff6b1a"/><text x="452" y="200" font-weight="700">ANOVA 2 vias</text><text x="452" y="218" font-size="11">2 fatores</text>
+<text x="385" y="258" font-size="12">mesmas pessoas em vários momentos → “de medidas repetidas”</text>
+<rect x="320" y="270" width="160" height="40" rx="10" fill="#c62839"/><text x="400" y="295" fill="#fff" font-weight="700">diferença? → post hoc</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#base">Antes de tudo</a><a href="#t">Testes t</a><a href="#anova1">ANOVA 1 via</a><a href="#anova2">ANOVA 2 vias</a><a href="#interacao">Interação × efeito principal</a><a href="#mr">Medidas repetidas</a><a href="#reg">Regressão</a><a href="#qual">Qual teste?</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Tudo começa nas variáveis: <b>independente</b> (fator: grupo, sexo, tempo, condição) e <b>dependente</b> (o que se mede). Com dados de <b>distribuição normal</b>: 2 grupos diferentes → <b>t independente</b>; mesmo grupo em 2 momentos/condições → <b>t pareado</b>; 3+ grupos → <b>ANOVA de uma via</b>; 2 fatores → <b>ANOVA de duas vias</b> (interação e efeitos principais); mesmas pessoas em vários momentos → <b>ANOVA de medidas repetidas</b>. ANOVA só diz <b>se</b> há diferença; o <b>post hoc</b> diz <b>onde</b>. <b>Regressão</b> prevê Y a partir de um ou mais X.</div>
+
+<h2 id="base">Antes de tudo: variáveis e normalidade</h2>
+<ul><li>Na ANOVA, a variável independente costuma ser chamada de <b>fator</b> (sinônimos).</li>
+<li>VIs comuns no treino: <b>tempo</b> (pré × pós) e <b>tipo de intervenção</b> (tradicional, drop-set, rest-pause; contínuo × intervalado).</li>
+<li>Os testes desta aula são <b>paramétricos</b>: exigem dados com <b>distribuição normal</b> (sino simétrico, média = mediana; ex.: estatura da população).</li>
+<li>Sem normalidade usam-se os equivalentes <b>não paramétricos</b>, que trabalham com postos (ordem) dos dados e costumam reportar mediana.</li></ul>
+
+<h2 id="t">Testes t (comparam 2 médias)</h2>
+<div class="scroll"><table><tr><th>Teste</th><th>Quando</th><th>Exemplo</th></tr>
+<tr><td><b>t para uma amostra</b></td><td>Média da amostra × um valor conhecido</td><td>A estatura média da amostra difere da média da população?</td></tr>
+<tr><td><b>t para amostras independentes</b></td><td>Dois grupos de <b>pessoas diferentes</b></td><td>Força de homens × mulheres; salto vertical de jogadores do NBB × NBA</td></tr>
+<tr><td><b>t pareado</b> (dependente)</td><td>O <b>mesmo grupo</b> em 2 momentos ou 2 condições</td><td>Salto/1RM antes × depois de uma sessão (fadiga); volume total com alta × baixa poluição do ar</td></tr></table></div>
+<div class="box mem"><b class="t">Gatilho de memória</b>“Independente” no nome do teste t fala dos <b>grupos</b> (pessoas diferentes), não da variável independente. <b>Pareado</b> = cada pessoa tem seu “par” — ela mesma.</div>
+
+<h2 id="anova1">ANOVA de uma via (um fator)</h2>
+<p>Compara <b>3 ou mais grupos independentes</b> com um único fator.</p>
+<ul><li>Ex.: dobra tricipital de goleiros, zagueiros, meio-campistas e atacantes → fator = posição.</li>
+<li>Ex. do grupo: volume total (séries × reps × carga) de tradicional, drop-set e rest-pause → p ≥ 0,05, sem diferença.</li>
+<li>Se houver diferença (p &lt; 0,05), rodar <b>post hoc</b> (Bonferroni, Tukey, Šidák…) para saber <b>quem difere de quem</b>.</li></ul>
+
+<h2 id="anova2">ANOVA de duas vias (dois fatores)</h2>
+<p>Cruza dois fatores. Ex.: <b>sexo</b> (homem/mulher) × <b>condição</b> (cafeína/controle) → 4 grupos. Ou sexo × universidade (UFSC/UDESC) na agilidade. Ou times vencedores/perdedores × fase de grupos/final em distância percorrida e sprints.</p>
+
+<h2 id="interacao">Interação × efeito principal</h2>
+<div class="g2">
+<figure class="fig"><svg viewBox="0 0 300 220" role="img" aria-label="Agilidade por sexo em duas universidades, linhas paralelas indicando efeito principal sem interação">
+<g font-size="12" fill="currentColor">
+<line x1="40" y1="20" x2="40" y2="180" stroke="#999"/><line x1="40" y1="180" x2="280" y2="180" stroke="#999"/>
+<text x="90" y="198" text-anchor="middle">Feminino</text><text x="230" y="198" text-anchor="middle">Masculino</text>
+<line x1="90" y1="100" x2="230" y2="60" stroke="#ff6b1a" stroke-width="3"/><circle cx="90" cy="100" r="5" fill="#ff6b1a"/><circle cx="230" cy="60" r="5" fill="#ff6b1a"/>
+<line x1="90" y1="150" x2="230" y2="110" stroke="#2f5fd0" stroke-width="3"/><circle cx="90" cy="150" r="5" fill="#2f5fd0"/><circle cx="230" cy="110" r="5" fill="#2f5fd0"/>
+<text x="240" y="58" fill="#ff6b1a">UFSC</text><text x="240" y="108" fill="#2f5fd0">UDESC</text>
+<text x="160" y="16" text-anchor="middle" font-weight="700">Linhas paralelas</text></g></svg>
+<figcaption>Paralelas = o efeito de um fator é o mesmo nos níveis do outro (sem interação).</figcaption></figure>
+<figure class="fig"><svg viewBox="0 0 300 220" role="img" aria-label="Linhas que se cruzam indicando interação entre os fatores">
+<g font-size="12" fill="currentColor">
+<line x1="40" y1="20" x2="40" y2="180" stroke="#999"/><line x1="40" y1="180" x2="280" y2="180" stroke="#999"/>
+<text x="90" y="198" text-anchor="middle">Controle</text><text x="230" y="198" text-anchor="middle">Cafeína</text>
+<line x1="90" y1="140" x2="230" y2="50" stroke="#ff6b1a" stroke-width="3"/><line x1="90" y1="130" x2="230" y2="120" stroke="#2f5fd0" stroke-width="3"/>
+<text x="240" y="48" fill="#ff6b1a">grupo A</text><text x="240" y="118" fill="#2f5fd0">grupo B</text>
+<text x="160" y="16" text-anchor="middle" font-weight="700">Linhas não paralelas</text></g></svg>
+<figcaption>Interação = o efeito de um fator <b>depende</b> do outro (ex. ilustrativo: cafeína ajudaria muito um grupo e pouco o outro).</figcaption></figure></div>
+<ul><li><b>Interação</b>: compara cada combinação (ex.: mulheres da UFSC × mulheres da UDESC…).</li>
+<li><b>Efeito principal</b>: “esquece” um fator e junta os dados. Efeito principal do sexo = todas as mulheres × todos os homens (somando as duas universidades); efeito principal do local = UFSC × UDESC (somando os sexos).</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b>Efeito principal = olhar com <b>um olho fechado</b> (ignora o outro fator). Interação = olhar com <b>os dois olhos</b>.</div>
+
+<h2 id="mr">ANOVA de medidas repetidas</h2>
+<ul><li><b>Uma via</b>: o <b>mesmo grupo</b> em 3 ou mais momentos/condições. Ex.: tonelagem semanal de treino em 3 momentos distintos.</li>
+<li><b>Duas vias</b>: dois fatores, sendo ao menos um de medidas repetidas — o clássico <b>grupo × tempo</b> dos estudos de treino (ex.: PSE da sessão em diferentes momentos para grupos com treinos diferentes; tradicional × rest-pause × drop-set no pré e pós).</li>
+<li>Mesma regra: diferença na ANOVA → post hoc.</li></ul>
+<p class="src">Um trecho da gravação nesta parte ficou ilegível; o conteúdo segue o resumo final da aula e os slides.</p>
+
+<h2 id="reg">Regressão linear</h2>
+<ul><li><b>Simples</b>: prevê Y (dependente) a partir de um X (independente): <b>Y = a + b·X</b> (a = intercepto; b = inclinação, quanto Y muda a cada unidade de X).</li>
+<li><b>Múltipla</b>: vários preditores: <b>Y = β₀ + β₁X₁ + β₂X₂ + … + βₖXₖ</b>. Mostra quanto cada X afeta Y.</li>
+<li>Ex. (aula 11): o volume-carga ajudou a prever a hipertrofia.</li></ul>
+
+<h2 id="qual">Assistente: qual teste usar?</h2>
+<div class="wiz" id="wiz"></div>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-11.html"><small>Anterior</small>Aula 11 — Estatística 1</a><a href="aula-13.html"><small>Próxima</small>Aula 13 — Artigos em inglês</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (prof. Gustavo Aneda).</p>
+</main>
+<script>
+(function(){
+var T={
+s:{q:"O que você quer fazer?",o:[["Comparar médias","n"],["Prever um valor a partir de outros","r"]]},
+r:{q:"Quantos preditores (X)?",o:[["Um","R:Regressão linear simples"],["Mais de um","R:Regressão linear múltipla"]]},
+n:{q:"Os dados têm distribuição normal?",o:[["Sim","f"],["Não","R:Use o equivalente não paramétrico (postos/mediana)"]]},
+f:{q:"Quantos fatores (variáveis independentes)?",o:[["Um","g"],["Dois","h"]]},
+g:{q:"Quantos grupos, momentos ou condições?",o:[["Um grupo × valor conhecido","R:Teste t para uma amostra"],["Dois","t2"],["Três ou mais","a1"]]},
+t2:{q:"São as mesmas pessoas nos dois?",o:[["Não, pessoas diferentes","R:Teste t para amostras independentes"],["Sim, as mesmas","R:Teste t pareado"]]},
+a1:{q:"São as mesmas pessoas em todos?",o:[["Não","R:ANOVA de uma via + post hoc"],["Sim","R:ANOVA de medidas repetidas de uma via + post hoc"]]},
+h:{q:"Algum fator é medido nas mesmas pessoas (ex.: tempo pré-pós)?",o:[["Não","R:ANOVA de duas vias (interação e efeitos principais) + post hoc"],["Sim","R:ANOVA de medidas repetidas de duas vias (ex.: grupo × tempo) + post hoc"]]}};
+var w=document.getElementById('wiz'),trail=[];
+function show(k){var n=T[k];w.innerHTML='<div class="trail">'+(trail.length?trail.join(' → '):'')+'</div><div class="qq">'+n.q+'</div><div class="bt"></div>';var bt=w.querySelector('.bt');
+n.o.forEach(function(o){var b=document.createElement('button');b.textContent=o[0];b.onclick=function(){trail.push(o[0]);if(o[1].indexOf('R:')===0){w.innerHTML='<div class="trail">'+trail.join(' → ')+'</div><div class="res">'+o[1].slice(2)+'</div><div class="bt" style="margin-top:10px"><button id="rs">Recomeçar</button></div>';document.getElementById('rs').onclick=function(){trail=[];show('s')}}else show(o[1])};bt.appendChild(b)})}
+show('s');
+})();
+window.FLASH=[
+["Teste t para uma amostra","Média da amostra × valor conhecido."],
+["t independente","Dois grupos de pessoas diferentes."],
+["t pareado","O mesmo grupo em 2 momentos ou condições."],
+["ANOVA de uma via","3+ grupos independentes, 1 fator."],
+["ANOVA de duas vias","2 fatores; testa interação e efeitos principais."],
+["ANOVA de medidas repetidas","Mesmas pessoas em 3+ momentos (ou grupo × tempo)."],
+["Post hoc","Diz entre quais grupos está a diferença (Bonferroni, Tukey, Šidák)."],
+["Interação","O efeito de um fator depende do outro."],
+["Efeito principal","Efeito de um fator ignorando o outro."],
+["Fator","Sinônimo de variável independente na ANOVA."],
+["Regressão linear múltipla","Y = β₀ + β₁X₁ + β₂X₂ + …"],
+["Sem normalidade","Testes não paramétricos."]];
+window.QUIZ=[
+{p:"Comparar o 1RM de homens e mulheres:",o:["t pareado","t independente","ANOVA de medidas repetidas","Regressão"],c:1,e:"Dois grupos de pessoas diferentes."},
+{p:"Salto vertical antes e depois de uma sessão, nas mesmas pessoas:",o:["t independente","t pareado","ANOVA de duas vias","t para uma amostra"],c:1,e:"Mesmo grupo, dois momentos."},
+{p:"% de gordura de goleiros, zagueiros, meias e atacantes:",o:["t pareado","ANOVA de uma via","ANOVA de duas vias","Correlação"],c:1,e:"Um fator (posição) com 4 níveis."},
+{p:"A ANOVA deu p = 0,01. O próximo passo é…",o:["Encerrar","Post hoc para ver onde está a diferença","Rodar t para uma amostra","Mudar o α"],c:1,e:"ANOVA só diz que existe diferença."},
+{p:"Três tipos de treino, medidos pré e pós:",o:["ANOVA de uma via","ANOVA de medidas repetidas de duas vias (grupo × tempo)","t independente","Regressão simples"],c:1,e:"Um fator entre grupos e um repetido (tempo)."},
+{p:"“Efeito principal do sexo” compara…",o:["Cada combinação sexo × local","Todas as mulheres × todos os homens, ignorando o outro fator","Só a UFSC","As médias pré e pós"],c:1,e:"Junta os dados do outro fator."},
+{p:"Prever a hipertrofia a partir do volume-carga e da frequência:",o:["ANOVA","Regressão linear múltipla","t pareado","Bland-Altman"],c:1,e:"Vários preditores para um desfecho."}];
+</script>
+<script src="app.js"></script>
+</body></html>

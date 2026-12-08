@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 4 · Torque e ângulos de resistência (parte 1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab select,.lab button{font:inherit;font-weight:700;padding:8px 12px;border-radius:10px;border:1.5px solid #ffd2b5;background:#fff}
+.lab button{cursor:pointer;background:var(--or);color:#fff;border-color:var(--or)}
+.lab input[type=range]{width:100%;accent-color:var(--or)}
+.lab .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.lab .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px}@media(max-width:700px){.lab .grid{grid-template-columns:1fr}}
+.tipo{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--or);color:#fff;font-weight:700;font-size:.85em}
+.cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:760px){.cards4{grid-template-columns:1fr 1fr}}
+.cards4 div{border:1.5px solid #e4e4e4;border-radius:14px;padding:10px;text-align:center;font-size:.9em}
+.cards4 b{display:block;margin-top:4px}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 4 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 4</div>
+<h1>Torque e ângulos de resistência — parte 1</h1>
+<p class="lead">Como o torque da resistência muda ao longo da amplitude, como desenhar a curva torque-ângulo sem fazer conta, e por que dois exercícios “iguais” no cabo podem ter curvas totalmente diferentes.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Quatro formatos de curva torque-ângulo: ascendente, descendente, U invertido e constante">
+<g font-size="13" text-anchor="middle">
+<g transform="translate(20,40)"><rect width="110" height="110" rx="12" fill="#fff6ef" stroke="#ffd2b5"/><polyline points="12,95 50,70 98,18" fill="none" stroke="#ff6b1a" stroke-width="4"/><text x="55" y="132" fill="currentColor" font-weight="700">Ascendente</text></g>
+<g transform="translate(145,40)"><rect width="110" height="110" rx="12" fill="#fff6ef" stroke="#ffd2b5"/><polyline points="12,18 60,50 98,95" fill="none" stroke="#2f5fd0" stroke-width="4"/><text x="55" y="132" fill="currentColor" font-weight="700">Descendente</text></g>
+<g transform="translate(270,40)"><rect width="110" height="110" rx="12" fill="#fff6ef" stroke="#ffd2b5"/><path d="M12 95 Q55 -20 98 95" fill="none" stroke="#c62839" stroke-width="4"/><text x="55" y="132" fill="currentColor" font-weight="700">U invertido</text></g>
+<g transform="translate(395,40)"><rect width="110" height="110" rx="12" fill="#fff6ef" stroke="#ffd2b5"/><line x1="12" y1="45" x2="98" y2="45" stroke="#1a8a3a" stroke-width="4"/><text x="55" y="132" fill="currentColor" font-weight="700">Constante</text></g>
+<text x="260" y="22" fill="currentColor" font-weight="700" font-size="15">Torque da resistência × ângulo (fase concêntrica)</text>
+<text x="260" y="220" fill="currentColor">Pico de torque = onde a alavanca fica perpendicular à linha de ação da resistência</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#conceito">Conceitos</a><a href="#grafico">Lendo o gráfico</a><a href="#peso">Peso livre</a><a href="#lab">Laboratório interativo</a><a href="#cabos">Cabos e polias</a><a href="#pelvica">Elevação pélvica</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Com <b>peso livre</b>, o torque é máximo quando a alavanca está <b>horizontal</b> (perpendicular à gravidade). Com <b>cabo</b>, é máximo quando a alavanca fica <b>perpendicular ao cabo</b>, o que muda conforme a altura e a posição da polia. Saber onde fica o pico de torque é o primeiro passo para comparar exercícios: rosca direta e rosca Scott, elevação lateral e desenvolvimento, crossover alto e aberto.</div>
+
+<h2 id="conceito">Torque: revisão rápida</h2>
+<ul><li>É a <b>tendência</b> de uma força girar um corpo — existe mesmo sem rotação (isometria). É o “equivalente angular” da força.</li>
+<li>Torque = força × distância perpendicular ao eixo; também τ = I·α, com I = m·r².</li>
+<li>Como a distância muda com o ângulo, o torque <b>varia ao longo da amplitude</b>. A aceleração também muda a força real (aula 1).</li></ul>
+
+<h2 id="grafico">Lendo o gráfico torque-ângulo</h2>
+<ul><li>Eixo horizontal: ângulo articular (ou tempo, ou % da fase concêntrica). Eixo vertical: torque da resistência.</li>
+<li>O ponto mais alto é o <b>pico de torque</b>: onde o exercício é mecanicamente mais exigente.</li>
+<li>Na sala não precisa calcular: olhe a alavanca, a linha de ação da resistência e estime o formato.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>“Quadradinho = pico.”</b> Onde a alavanca e a linha da resistência formam 90°, ali está o maior torque. Alavanca alinhada com a resistência = torque zero.</div>
+
+<h2 id="peso">Peso livre: os 4 exemplos da aula</h2>
+<div class="cards4">
+<div>Rosca direta<b>U invertido</b>0 com braço estendido, pico com antebraço horizontal (90°), cai no fim.</div>
+<div>Rosca Scott<b>U invertido deslocado</b>Já começa com torque (antebraço inclinado), pico na horizontal, quase zero no topo.</div>
+<div>Elevação lateral<b>Ascendente</b>0 com braço ao lado do corpo, pico a 90° de abdução, no fim da concêntrica.</div>
+<div>Desenvolvimento<b>Praticamente descendente</b>Começa quase na horizontal (pico logo no início), diminui até o topo.</div></div>
+<p>Rosca direta e Scott têm o mesmo cotovelo, mas a Scott começa com o ombro mais flexionado e com torque já no início — repercussões musculares diferentes.</p>
+
+<h2 id="lab">Laboratório interativo</h2>
+<div class="lab">
+<div class="row"><select id="ex"></select><button id="play">▶ Animar</button><span class="tipo" id="tipo"></span></div>
+<input type="range" id="pr" min="0" max="100" value="0">
+<div class="grid"><svg viewBox="0 0 300 260" id="cena" role="img" aria-label="Alavanca e linha de ação da resistência"></svg><svg viewBox="0 0 380 260" id="curva" role="img" aria-label="Curva torque-ângulo do exercício"></svg></div>
+<p id="obs" class="src"></p>
+</div>
+<p class="src">Modelo simplificado: alavanca única de comprimento fixo, força constante (peso ou cabo apontando para a polia), sem aceleração e sem atrito. Torque relativo = 1 quando a força é perpendicular à alavanca.</p>
+
+<h2 id="cabos">Cabos e polias: a polia muda tudo</h2>
+<ul><li>No cabo, a força aponta para a <b>polia</b>. Quando ela não é perpendicular à alavanca, parte da força “se perde”: só o componente perpendicular gera torque (decomposição vetorial).</li>
+<li><b>Crossover com polia alta (cabo quase vertical)</b>: braço horizontal no início → 90° com o cabo → <b>pico no início</b>, curva <b>descendente</b>.</li>
+<li><b>Crossover com polia mais aberta</b>: o cabo chega inclinado. No início parte da força puxa o braço para o lado; a perpendicular só acontece no <b>meio</b> → curva em <b>U invertido</b>.</li>
+<li><b>Rosca no cabo de baixo</b> = peso livre: pico com o antebraço horizontal.</li>
+<li><b>Rosca com o cabo vindo da frente</b> (braço à frente): começa alinhado ao cabo (torque ≈ 0) e o pico vem com o cotovelo <b>mais flexionado</b>.</li>
+<li>Tríceps na polia: mesma lógica — com cabo de cima, pico com o cotovelo a ~90°; com cabo vindo da frente, o pico se desloca para mais extensão, e parte da força vira momento no ombro e cisalhamento no cotovelo.</li></ul>
+<div class="box ex"><b class="t">Na prescrição</b>“Crossover para peitoral inferior” não é um exercício só: a altura e a abertura da polia mudam onde está a maior exigência. Antes de prescrever, olhe a <b>linha do cabo</b>.</div>
+
+<h2 id="pelvica">Elevação pélvica: curva descendente para o quadril</h2>
+<p>A força de reação no pé é diagonal (vertical + atrito). No início da concêntrica ela passa longe do quadril (torque grande); ao estender, aproxima-se do quadril e se distribui também para o joelho. Resultado: torque de quadril <b>descendente</b>, com a magnitude da reação também caindo (Brazil e colaboradores; as costas no banco também recebem reação, mas a maior parte vai para os pés). Detalhes na <a href="aula-03.html#pelvica">aula 3</a>.</p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-03.html"><small>Anterior</small>Aula 3 — Diagrama de corpo livre</a><a href="aula-05.html"><small>Próxima</small>Aula 5 — Torque e ângulos de resistência (parte 2)</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var D=Math.PI/180;
+var E=[
+{n:'Rosca direta (peso livre)',a:-90,b:60,g:1,o:'Antebraço vertical: alavanca alinhada com o peso, torque zero. Pico com o antebraço horizontal.'},
+{n:'Rosca Scott (peso livre)',a:-40,b:80,g:1,o:'Começa com o antebraço inclinado sobre o banco: já há torque no início.'},
+{n:'Elevação lateral (peso livre)',a:-90,b:0,g:1,o:'Pico no fim da concêntrica, com o braço a 90° de abdução.'},
+{n:'Desenvolvimento (simplificado)',a:-8,b:80,g:1,o:'Começa quase na horizontal: pico logo no início, depois cai.'},
+{n:'Crossover — polia alta (cabo vertical)',a:0,b:-85,p:[1,3],o:'Braço horizontal e cabo vertical no início: 90°, pico no começo.'},
+{n:'Crossover — polia aberta (lateral e alta)',a:20,b:-90,p:[2.2,2.2],o:'O cabo chega inclinado; a perpendicular acontece no meio do movimento.'},
+{n:'Rosca no cabo de baixo',a:-90,b:60,p:[0.15,-3],o:'Cabo quase vertical: comporta-se como peso livre.'},
+{n:'Rosca com cabo vindo da frente (braço à frente)',a:0,b:120,p:[3,0],o:'Começa alinhada ao cabo (torque ≈ 0); pico com o cotovelo mais flexionado.'}];
+var sel=$('ex');E.forEach(function(e,i){var o=document.createElement('option');o.value=i;o.textContent=e.n;sel.appendChild(o)});
+function tq(e,th){var hx=Math.cos(th*D),hy=Math.sin(th*D),dx,dy;if(e.g){dx=0;dy=-1}else{dx=e.p[0]-hx;dy=e.p[1]-hy;var m=Math.hypot(dx,dy);dx/=m;dy/=m}
+var t=hx*dy-hy*dx,s=Math.sign(e.b-e.a);return Math.max(0,-s*t)}
+function shape(c){var n=c.length,mx=Math.max.apply(null,c),im=c.indexOf(mx);if(Math.max.apply(null,c)-Math.min.apply(null,c)<.08)return'Constante';if(im<=n*.12)return'Descendente';if(im>=n*.88)return'Ascendente';return'U invertido'}
+var cur=0,pts=[];
+function build(){var e=E[cur];pts=[];for(var k=0;k<=100;k++)pts.push(tq(e,e.a+(e.b-e.a)*k/100));$('tipo').textContent=shape(pts);$('obs').textContent=e.o;draw()}
+function draw(){var e=E[cur],k=+$('pr').value,th=e.a+(e.b-e.a)*k/100,cx=150,cy=130,L=90,hx=cx+L*Math.cos(th*D),hy=cy-L*Math.sin(th*D),s='';
+s+='<defs><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62839"/></marker></defs>';
+var a0=e.a*D,a1=e.b*D;s+='<path d="M'+(cx+L*Math.cos(a0))+' '+(cy-L*Math.sin(a0))+' A'+L+' '+L+' 0 0 '+(e.b>e.a?0:1)+' '+(cx+L*Math.cos(a1))+' '+(cy-L*Math.sin(a1))+'" fill="none" stroke="#ddd" stroke-width="2" stroke-dasharray="4 4"/>';
+if(e.g){s+='<line x1="'+hx+'" y1="'+hy+'" x2="'+hx+'" y2="'+(hy+55)+'" stroke="#c62839" stroke-width="4" marker-end="url(#mk)"/><rect x="'+(hx-9)+'" y="'+(hy-9)+'" width="18" height="18" rx="4" fill="#888"/>'}
+else{var px=cx+L*e.p[0],py=cy-L*e.p[1];px=Math.max(8,Math.min(292,px));py=Math.max(8,Math.min(252,py));s+='<line x1="'+hx+'" y1="'+hy+'" x2="'+px+'" y2="'+py+'" stroke="#c62839" stroke-width="3" stroke-dasharray="6 4"/><circle cx="'+px+'" cy="'+py+'" r="9" fill="none" stroke="#c62839" stroke-width="3"/><text x="'+px+'" y="'+(py+(py>200?-14:24))+'" text-anchor="middle" font-size="11" fill="#c62839">polia</text>';
+var dx=px-hx,dy=py-hy,m=Math.hypot(dx,dy);s+='<line x1="'+hx+'" y1="'+hy+'" x2="'+(hx+dx/m*50)+'" y2="'+(hy+dy/m*50)+'" stroke="#c62839" stroke-width="4" marker-end="url(#mk)"/>'}
+s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+hx+'" y2="'+hy+'" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="'+cx+'" cy="'+cy+'" r="9" fill="#ff6b1a"/><text x="'+cx+'" y="'+(cy+26)+'" text-anchor="middle" font-size="11" fill="#ff6b1a" font-weight="700">eixo</text>';
+$('cena').innerHTML=s;
+var L2=40,R2=365,T2=20,B2=210,c='<line x1="'+L2+'" y1="'+B2+'" x2="'+R2+'" y2="'+B2+'" stroke="#999"/><line x1="'+L2+'" y1="'+T2+'" x2="'+L2+'" y2="'+B2+'" stroke="#999"/>';
+c+='<polyline fill="none" stroke="#ff6b1a" stroke-width="4" points="'+pts.map(function(v,i){return(L2+(R2-L2)*i/100)+','+(B2-(B2-T2)*v)}).join(' ')+'"/>';
+c+='<circle cx="'+(L2+(R2-L2)*k/100)+'" cy="'+(B2-(B2-T2)*pts[k])+'" r="8" fill="#c62839"/>';
+c+='<text x="'+((L2+R2)/2)+'" y="'+(B2+22)+'" text-anchor="middle" font-size="12" fill="currentColor">% da fase concêntrica</text><text x="'+(L2+4)+'" y="'+(T2-4)+'" font-size="12" fill="#ff6b1a" font-weight="700">Torque relativo: '+Math.round(pts[k]*100)+'%</text>';
+$('curva').innerHTML=c}
+sel.onchange=function(){cur=+sel.value;$('pr').value=0;build()};$('pr').oninput=draw;
+var tm=null;$('play').onclick=function(){if(tm){clearInterval(tm);tm=null;return}$('pr').value=0;tm=setInterval(function(){var v=+$('pr').value+1;if(v>100){clearInterval(tm);tm=null;return}$('pr').value=v;draw()},30)};
+build();
+})();
+window.FLASH=[
+["Torque","Tendência de rotação; existe mesmo sem movimento."],
+["Pico de torque com peso livre","Alavanca horizontal."],
+["Pico de torque com cabo","Alavanca perpendicular ao cabo."],
+["Rosca direta","U invertido, pico a 90° de cotovelo."],
+["Rosca Scott","Já começa com torque; pico na horizontal; quase zero no topo."],
+["Elevação lateral","Ascendente; pico a 90° de abdução."],
+["Desenvolvimento","Praticamente descendente."],
+["Crossover polia alta","Descendente (pico no início)."],
+["Crossover polia aberta","U invertido (pico no meio)."],
+["Elevação pélvica (quadril)","Descendente."]];
+window.QUIZ=[
+{p:"Na rosca direta com halter, onde está o pico de torque?",o:["Braço estendido","Antebraço horizontal (~90°)","No topo","É constante"],c:1,e:"Maior distância horizontal ao cotovelo."},
+{p:"Elevação lateral com halter tem curva…",o:["Ascendente","Descendente","Constante","U invertido"],c:0,e:"Pico com o braço a 90° de abdução."},
+{p:"Crossover com cabo vertical e braço começando horizontal:",o:["Pico no fim","Pico no início, curva descendente","Torque zero","Constante"],c:1,e:"90° entre braço e cabo logo no início."},
+{p:"Com cabo, o pico de torque acontece quando…",o:["A alavanca fica horizontal","A alavanca fica perpendicular ao cabo","O cabo fica vertical","A carga é máxima"],c:1,e:"A referência é a linha do cabo, não a gravidade."},
+{p:"Rosca no cabo baixo, quase vertical, se comporta como…",o:["Peso livre","Elástico","Máquina isocinética","Polia aberta"],c:0,e:"Linha de ação quase vertical."},
+{p:"Na elevação pélvica, a curva de torque do quadril é…",o:["Ascendente","Descendente","U invertido","Constante"],c:1,e:"Maior no início da concêntrica."}];
+</script>
+<script src="app.js"></script>
+</body></html>

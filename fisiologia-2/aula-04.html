@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 4 · Ciclo cardíaco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.fases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 4px}
+@media(max-width:640px){.fases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fase{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg);cursor:pointer;text-align:left;font:inherit;color:inherit;min-height:44px}
+.fase b{display:block;font-family:Outfit;font-size:15px}.fase span{font-size:13.5px;color:var(--mute)}
+.fase[aria-pressed=true]{border-color:var(--or);background:var(--orsoft)}
+#painel{min-height:120px}
+.vv{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.vv i{font-style:normal;font-size:13.5px;border-radius:999px;padding:4px 10px;border:1px solid var(--line)}
+.vv i.ab{background:color-mix(in srgb,var(--ok) 15%,var(--bg));border-color:var(--ok)}
+.vv i.fe{background:color-mix(in srgb,var(--bad) 10%,var(--bg));border-color:var(--bad)}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 4 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Cardiovascular · Aula 4</div>
+<h1>Ciclo cardíaco</h1>
+<p class="lead">Tudo o que acontece entre uma sístole ventricular e a próxima — comandado por uma única regra: o sangue vai da pressão maior para a menor, e as valvas só obedecem a essa diferença.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 400" role="img" aria-label="Roda do ciclo cardíaco com quatro fases">
+<g transform="translate(260 200)">
+<circle r="150" fill="none" stroke="currentColor" opacity=".12" stroke-width="44"/>
+<path d="M0 -150 A150 150 0 0 1 150 0" fill="none" stroke="#2f5fd0" stroke-width="44"/>
+<path d="M150 0 A150 150 0 0 1 106 106" fill="none" stroke="#7a3cf0" stroke-width="44"/>
+<path d="M106 106 A150 150 0 0 1 -150 0" fill="none" stroke="#c62839" stroke-width="44"/>
+<path d="M-150 0 A150 150 0 0 1 0 -150" fill="none" stroke="#ff6b1a" stroke-width="44"/>
+<text x="0" y="-8" text-anchor="middle" font-size="20" font-weight="700" fill="currentColor">Ciclo</text>
+<text x="0" y="16" text-anchor="middle" font-size="14" fill="currentColor" opacity=".75">sístole → sístole</text>
+<text x="118" y="-118" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">1 Enchimento</text>
+<text x="200" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">2 Contração</text>
+<text x="200" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">isovolumétrica</text>
+<text x="-40" y="182" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">3 Ejeção</text>
+<text x="-182" y="-112" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">4 Relaxamento</text>
+<text x="-182" y="-94" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">isovolumétrico</text>
+</g></svg>
+<figcaption>Azul: ventrículo enchendo. Roxo: ventrículo virando “panela de pressão”. Vermelho: sangue saindo. Laranja: relaxando com tudo fechado.</figcaption>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#regra">A regra</a><a href="#valvas">Como as valvas sabem</a><a href="#fases">As 4 fases</a><a href="#volumes">Volumes</a><a href="#pressao">Pressão e ejeção</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Ciclo cardíaco = eventos entre <b>uma sístole ventricular e outra</b>. Quatro fases: <b>enchimento</b> (AV abertas, 80% passivo + 20% da contração atrial) → <b>contração isovolumétrica</b> (tudo fechado, pressão sobe) → <b>ejeção</b> (semilunares abertas) → <b>relaxamento isovolumétrico</b> (tudo fechado, pressão cai). Sobra ~50 mL no ventrículo (volume sistólico final) e saem ~70–80 mL por batimento.</div>
+
+<h2 id="regra">A regra que move tudo</h2>
+<p>O sistema é uma <b>bomba fechada</b>, e o sangue sempre flui da <b>pressão maior para a menor</b>. As valvas só abrem quando a pressão de um lado supera a do outro. “Sístole”, aqui, é sempre a do <b>ventrículo</b>.</p>
+<p>Entender o ciclo é o que, no fim, explica por que a pressão “normal” é 120 por 80: o primeiro número nasce da ejeção, o segundo da fase em que tudo está fechado e o sangue escoa das artérias. O professor sugere montar um <b>mapa do ciclo</b> no caderno — a roda acima é um ponto de partida.</p>
+<div class="box ex"><b class="t">Quem tem dificuldade no ciclo</b>Pessoas com <b>sopro</b> (valva que não veda) e <b>hipertensos</b> (o ventrículo precisa vencer uma pressão maior). Já a pressão baixa, abaixo de ~110×70, costuma ser um estado fisiológico em que o coração trabalha com menos esforço; hipotensão de verdade vem de perda de líquido (desidratação) ou hemorragia. <b>Manter o aluno hidratado</b> ajuda o coração: volume e viscosidade certos.</div>
+
+<h2 id="valvas">Como as valvas sabem a hora de abrir</h2>
+<ul><li>Valva <b>não é miocárdio</b>: é tecido conjuntivo, não recebe estímulo elétrico nem nervo. Quem decide é a <b>diferença de pressão</b>.</li>
+<li>Abrem <b>em pares do mesmo tipo</b>: as duas AV juntas (com as semilunares fechadas), depois as duas semilunares juntas (com as AV fechadas). Lado direito e esquerdo trabalham em espelho.</li>
+<li>Se as quatro ficassem fechadas, o sangue não passaria. Se ficassem abertas, quando a pressão da aorta e do tronco pulmonar superasse a dos ventrículos haveria <b>refluxo</b>.</li>
+<li><b>Cordas tendíneas + músculos papilares</b>: quando o ventrículo contrai, o sangue empurra as cúspides para cima; as cordas seguram as valvas no lugar para não virarem para dentro do átrio.</li></ul>
+<div class="box mem"><b class="t">Gatilho de memória</b>Valva é <b>porta de pressão</b>, não interruptor elétrico. Quem empurra mais forte abre.</div>
+
+<h2 id="fases">As quatro fases (toque em cada uma)</h2>
+<div class="fases" id="fases-b"></div>
+<div class="box" id="painel"></div>
+<div class="box prof"><b class="t">O professor destacou — os 20% do átrio</b>Num infarto que atinja só o átrio, o <b>sedentário</b> quase não percebe: os 80% que passam livremente já mantêm o fluxo. No <b>atleta de força ou fisiculturista</b>, esses 20% fazem diferença.</div>
+<div class="box ex"><b class="t">Analogia da champanhe</b>Sem agitar, a rolha não sai. Agitando, a pressão interna sobe até a rolha disparar. Na contração isovolumétrica o ventrículo “agita a garrafa”: contrai sem mudar o volume até a pressão vencer as semilunares (~120 mmHg no VE).</div>
+
+<h2 id="volumes">Os volumes de cada batimento</h2>
+<figure class="fig wide">
+<svg viewBox="0 0 760 200" role="img" aria-label="Volume no ventrículo: cerca de 120 no fim do enchimento, 70 ejetados e 50 restantes">
+<g font-size="14" fill="currentColor">
+<rect x="60" y="40" width="420" height="60" rx="10" fill="#c62839" opacity=".18"/>
+<rect x="60" y="40" width="245" height="60" rx="10" fill="#c62839"/>
+<text x="182" y="76" text-anchor="middle" fill="#fff" font-weight="700">ejetado ~70–80 mL</text>
+<text x="392" y="76" text-anchor="middle" font-weight="700">fica ~50 mL</text>
+<text x="60" y="128">Volume no fim do enchimento ≈ 120–130 mL por ventrículo</text>
+<text x="60" y="150">Fração de ejeção = ejetado ÷ volume no fim do enchimento ≈ 55–65% no coração saudável</text>
+<text x="60" y="176" fill="#c62839" font-weight="700">Abaixo de ~50% = sinal de alerta (pós-infarto, insuficiência)</text>
+</g></svg></figure>
+<ul><li><b>Volume sistólico final</b>: o que <b>sobra</b> no ventrículo depois da contração, ~50 mL. Segundo o professor, esse resíduo ajuda a nutrir endocárdio, músculos papilares e cordas.</li>
+<li><b>Volume ejetado</b> (volume sistólico): ~70–80 mL no ventrículo saudável de uma pessoa sedentária — o treino pode aumentar esse valor.</li>
+<li><i>Nomenclatura:</i> nos livros, o que “sobra” costuma aparecer como <b>volume sistólico final</b> (VSF) e o que sai como <b>volume sistólico</b> (VS). Não confunda os dois.</li></ul>
+<div class="box prof"><b class="t">O professor destacou — aluno infartado</b>Peça o exame e olhe a <b>fração de ejeção</b>. Abaixo de 50% é número de risco; um ventrículo que ejeta ~35 mL por batimento deixa a pessoa com resistência aeróbia baixíssima. Esse aluno muitas vezes precisa de <b>reabilitação com fisioterapeuta</b> antes de musculação — o treino pode prejudicar mais do que proteger.</div>
+
+<h2 id="pressao">Pressão arterial e tempo de ejeção</h2>
+<p>Quanto <b>menor a pressão</b> na aorta, mais cedo o ventrículo vence as semilunares e <b>mais tempo sobra para ejetar</b> — mais sangue sai por batimento, melhor a perfusão. Com 180 de sistólica, o VE passa boa parte da contração só tentando abrir a valva, e anos assim levam a <b>remodelamento e hipertrofia</b>.</p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido — qual fase é essa?</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-03.html"><small>Anterior</small>Aula 3 — Circulação</a><a href="aula-05.html"><small>Próxima</small>Aula 5 — Débito cardíaco</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (referências citadas: Moore, Guyton e McArdle). Um trecho do áudio desta aula ficou ilegível; a parte do enchimento ventricular foi completada com a descrição clássica dos livros-texto.</p>
+</main>
+<script>
+{
+const F=[
+{t:"1 · Enchimento ventricular",s:"AV abertas",ab:["Tricúspide","Mitral"],fe:["Pulmonar","Aórtica"],x:"O sangue que encheu os átrios vence a pressão dos ventrículos e as AV abrem. <b>~80% passa sozinho</b>, só pela diferença de pressão. No fim, a onda P dispara a <b>contração atrial</b>, que empurra os <b>~20%</b> restantes. Na imagem do professor: átrio quase vazio, ventrículo cheio, AV ainda abertas — fim do enchimento."},
+{t:"2 · Contração isovolumétrica",s:"tudo fechado",ab:[],fe:["Tricúspide","Mitral","Pulmonar","Aórtica"],x:"O ventrículo começa a contrair; a pressão fecha as AV. As semilunares ainda não abriram: o ventrículo contrai <b>sem mudar de volume</b>, só subindo a pressão — vira uma panela de pressão. O VE precisa chegar perto de <b>120 mmHg</b> (pressão da aorta); o VD, bem menos. Dura milésimos de segundo."},
+{t:"3 · Ejeção",s:"semilunares abertas",ab:["Pulmonar","Aórtica"],fe:["Tricúspide","Mitral"],x:"A pressão do ventrículo supera a da aorta e do tronco pulmonar e as semilunares abrem. Primeiro a ejeção é <b>rápida</b> (muito sangue, muita pressão), depois <b>lenta</b>, conforme o volume e a força diminuem."},
+{t:"4 · Relaxamento isovolumétrico",s:"tudo fechado",ab:[],fe:["Tricúspide","Mitral","Pulmonar","Aórtica"],x:"O ventrículo relaxa, a pressão dentro dele despenca e o sangue da aorta e do tronco pulmonar tende a voltar: é isso que <b>fecha as semilunares</b>. As AV continuam fechadas. Enquanto isso, as cavas e as veias pulmonares voltam a encher os átrios — quando a pressão atrial superar a ventricular, o ciclo recomeça."}];
+const esc=s=>s;
+const b=document.getElementById('fases-b'),p=document.getElementById('painel');
+b.innerHTML=F.map((f,i)=>`<button class="fase" aria-pressed="${i===0}" data-i="${i}"><b>${f.t}</b><span>${f.s}</span></button>`).join('');
+const show=i=>{const f=F[i];p.innerHTML=`<b class="t">${f.t}</b><div class="vv">${f.ab.map(v=>`<i class="ab">${v}: aberta</i>`).join('')}${f.fe.map(v=>`<i class="fe">${v}: fechada</i>`).join('')}</div>${f.x}`;b.querySelectorAll('.fase').forEach((x,j)=>x.setAttribute('aria-pressed',j===i))};
+b.addEventListener('click',e=>{const x=e.target.closest('.fase');if(x)show(+x.dataset.i)});show(0);
+}
+window.FLASH=[
+["Ciclo cardíaco","Eventos entre uma sístole ventricular e a próxima."],
+["O que abre e fecha as valvas?","A diferença de pressão entre as cavidades (valva é tecido conjuntivo, sem estímulo elétrico)."],
+["Enchimento ventricular","~80% passivo + ~20% pela contração atrial."],
+["Contração isovolumétrica","Todas as valvas fechadas; o ventrículo contrai e só a pressão sobe."],
+["Ejeção","Semilunares abertas; primeiro rápida, depois lenta."],
+["Relaxamento isovolumétrico","Todas fechadas; a pressão cai e as semilunares fecham pelo refluxo."],
+["Volume que sobra no ventrículo","~50 mL (volume sistólico final)."],
+["Volume ejetado (sedentário saudável)","~70–80 mL por batimento."],
+["Fração de ejeção de alerta","Abaixo de ~50%."],
+["Função das cordas tendíneas","Segurar as valvas AV para não virarem para o átrio na contração."]];
+window.QUIZ=[
+{p:"Semilunares fechadas, AV fechadas, ventrículo contraindo sem sangue saindo. Que fase é?",o:["Enchimento","Contração isovolumétrica","Ejeção","Relaxamento isovolumétrico"],c:1,e:"Contraindo + tudo fechado = contração isovolumétrica."},
+{p:"AV abertas, semilunares fechadas, sangue passando do átrio ao ventrículo. Que fase é?",o:["Enchimento ventricular","Ejeção","Contração isovolumétrica","Relaxamento"],c:0,e:"É o enchimento — 80% passivo, 20% atrial."},
+{p:"Semilunares abertas e sangue saindo dos ventrículos. Que fase é?",o:["Relaxamento","Enchimento","Ejeção","Contração isovolumétrica"],c:2,e:"Pressão ventricular venceu a arterial: ejeção."},
+{p:"O que fecha as semilunares?",o:["Um impulso elétrico","O refluxo de sangue quando a pressão ventricular cai","As cordas tendíneas","A contração atrial"],c:1,e:"Quando o ventrículo relaxa, o sangue tende a voltar e fecha as semilunares."},
+{p:"Por que um sedentário com infarto só no átrio quase não sente diferença?",o:["Porque o átrio não contrai","Porque ~80% do enchimento é passivo","Porque o nó AV compensa","Porque a pressão cai"],c:1,e:"A contração atrial só responde por ~20% do enchimento."},
+{p:"Pressão arterial mais baixa (dentro do normal) tende a…",o:["Encurtar a ejeção","Aumentar o tempo de ejeção","Fechar as AV","Aumentar o volume que sobra"],c:1,e:"O ventrículo vence a aorta mais cedo e tem mais tempo para ejetar."},
+{p:"Um aluno pós-infarto tem fração de ejeção de 35%. A conduta mais prudente é…",o:["Treino de força intenso","Encaminhar para reabilitação supervisionada antes da musculação","HIIT para melhorar","Ignorar o exame"],c:1,e:"Fração de ejeção abaixo de 50% é sinal de risco; reabilitação vem primeiro."}];
+</script>
+<script src="app.js"></script>
+</body></html>

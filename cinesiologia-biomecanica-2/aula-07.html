@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 7 · Peitoral maior</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}@media(max-width:700px){.tri{grid-template-columns:1fr}}
+.tri .box{margin:0}
+.lab{border:1.5px solid #ffd2b5;border-radius:16px;padding:14px;margin:14px 0;background:#fffaf6}
+.lab select,.lab button{font:inherit;font-weight:700;padding:7px 12px;border-radius:10px;border:1.5px solid #ffd2b5;background:#fff;cursor:pointer}
+.lab button.on{background:var(--or);color:#fff;border-color:var(--or)}
+.lab input[type=range]{width:100%;accent-color:var(--or)}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}@media(max-width:700px){.res{grid-template-columns:1fr}}
+.res div{border-radius:12px;padding:11px;background:#fff;border:1.5px solid #ffd2b5;font-size:.9em}
+.res b{display:block;font-family:Outfit,sans-serif;font-size:1.3em;color:var(--or)}
+.bars{display:grid;gap:8px;margin:10px 0}
+.bars div{display:grid;grid-template-columns:170px 1fr;align-items:center;gap:8px;font-size:.9em}
+.bars span.t{height:20px;border-radius:6px;transition:width .3s}
+svg text{font-family:'Source Sans 3',sans-serif}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Cinesiologia e Biomecânica 2</a><span class="sp"></span><b>Aula 7 de 14</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Cinesiologia e Biomecânica 2 · Aula 7</div>
+<h1>Peitoral maior</h1>
+<p class="lead">Anatomia funcional, as porções clavicular e esternocostal, o que a eletromiografia mostra para cada exercício, braços de momento, excursão funcional e por que o supino com barra pede mais tríceps que com halteres.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 280" role="img" aria-label="Peitoral maior em leque: porção clavicular (flexão), esternocostal (adução horizontal) e inferior ou abdominal (adução no plano frontal e extensão)">
+<g font-size="13">
+<circle cx="440" cy="90" r="14" fill="#888"/><text x="440" y="66" text-anchor="middle" fill="currentColor" font-weight="700">úmero</text>
+<path d="M140 60 L440 90" stroke="#ff6b1a" stroke-width="22" stroke-linecap="round" opacity=".9"/>
+<path d="M120 110 L440 92" stroke="#c62839" stroke-width="20" stroke-linecap="round" opacity=".85"/>
+<path d="M120 150 L440 94" stroke="#c62839" stroke-width="20" stroke-linecap="round" opacity=".75"/>
+<path d="M140 195 L440 96" stroke="#2f5fd0" stroke-width="20" stroke-linecap="round" opacity=".85"/>
+<text x="40" y="58" fill="#ff6b1a" font-weight="700">Clavicular</text><text x="40" y="74" fill="currentColor" font-size="11">flexão do ombro</text>
+<text x="20" y="128" fill="#c62839" font-weight="700">Esternocostal</text><text x="20" y="144" fill="currentColor" font-size="11">adução horizontal</text>
+<text x="30" y="212" fill="#2f5fd0" font-weight="700">Inferior / abdominal</text><text x="30" y="228" fill="currentColor" font-size="11">adução frontal, extensão</text>
+<text x="300" y="250" text-anchor="middle" fill="currentColor">Todas: rotação medial do ombro</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#anatomia">Anatomia</a><a href="#divisoes">Porções</a><a href="#funcoes">Funções e exercícios</a><a href="#lab">Qual exercício para qual porção</a><a href="#bracos">Braços de momento</a><a href="#excursao">Excursão funcional</a><a href="#supino">Barra × halteres</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+O peitoral maior é um leque fusiforme do tórax ao úmero. A <b>esternocostal</b> é a maior e domina a <b>adução horizontal</b> (supino reto, voador); a <b>clavicular</b> se comporta quase como um músculo à parte e é mais exigida na <b>flexão</b> (elevação frontal, supino inclinado, crossover de baixo para cima); a parte <b>inferior</b> trabalha na <b>adução no plano frontal</b> e na <b>extensão</b> a partir do braço elevado (crossover de cima, declinado, pulôver). No supino com barra, o atrito cria uma força horizontal que aumenta o torque no cotovelo — mais tríceps que com halteres.</div>
+
+<h2 id="anatomia">Anatomia</h2>
+<div class="tri">
+<div class="box"><b class="t">Origem</b>Metade medial da face anterior da <b>clavícula</b>; face anterior do <b>esterno</b>; cartilagens costais das <b>seis primeiras costelas</b> (e aponeurose do oblíquo externo, na parte abdominal).</div>
+<div class="box"><b class="t">Inserção</b>Lábio lateral do <b>sulco intertubercular</b> do úmero.</div>
+<div class="box"><b class="t">Forma</b>Leque, fibras paralelas (fusiforme): grande excursão e velocidade.</div></div>
+<div class="box mem"><b class="t">Gatilho de memória</b><b>Aproximar origem e inserção = a função.</b> Trazer o úmero para o centro do tórax (adução horizontal), girá-lo para dentro (rotação medial), subir em diagonal (clavicular) ou descer em diagonal (inferior).</div>
+
+<h2 id="divisoes">Porções: clavicular e esternocostal</h2>
+<ul><li>A literatura divide o músculo em <b>clavicular</b> e <b>esternocostal</b> (alguns trabalhos antigos falam também em porção <b>abdominal</b>, a mais inferior). Estudos anatômicos descrevem até 7 subdivisões esternocostais em leque.</li>
+<li>A porção clavicular é tratada por muitos autores como uma <b>entidade à parte</b>, quase outra camada.</li>
+<li>Inervação: nervo peitoral <b>lateral</b> (clavicular e esternocostal) e <b>medial</b> (esternocostal e inferior).</li>
+<li>Irrigação: ramos da artéria <b>toracoacromial</b> (superiores e inferiores) e da <b>torácica lateral</b>, cada uma mais ligada a uma região.</li>
+<li>Inervação e irrigação diferentes sustentam a ideia de que dá para enfatizar regiões — sem exagerar na compartimentação.</li></ul>
+<div class="box prof"><b class="t">Leitura crítica</b>Na aula aparece que o nervo <b>axilar</b> inervaria a porção clavicular (junto com o deltoide). Pela anatomia clássica, o nervo axilar inerva <b>deltoide e redondo menor</b>; o peitoral maior inteiro recebe os nervos <b>peitorais lateral e medial</b>, com a porção clavicular suprida principalmente pelo lateral. A forte <b>sinergia entre clavicular e deltoide anterior</b> continua valendo — ela vem da linha de ação parecida (flexão do ombro).</div>
+
+<h2 id="funcoes">Funções e exercícios</h2>
+<p>Eletromiografia de 19 segmentos do ombro em 4 direções (Paton e Brown, 1994; Brown e colaboradores, 2007):</p>
+<div class="tri">
+<div class="box"><b class="t">Esternocostal</b><b>Adução horizontal</b> e rotação medial. Supino reto, voador (peck deck: máquina de raio fixo, torque constante), crossover na linha do peito.</div>
+<div class="box"><b class="t">Clavicular</b><b>Flexão do ombro</b> (plano sagital) e planos mistos (flexão + adução horizontal). Elevação frontal, crossover de baixo para cima, supino inclinado.</div>
+<div class="box"><b class="t">Inferior</b><b>Adução no plano frontal</b> com o braço elevado e <b>extensão</b> a partir da flexão. Supino declinado, crossover de cima para baixo, pulôver.</div></div>
+<ul><li><b>Paralela não é exercício de clavicular.</b> Ela é flexão no plano sagital, mas parte da hiperextensão: com o úmero atrás, as fibras claviculares não estão alinhadas para puxar o braço à frente. Tende a pedir mais dos feixes <b>inferiores</b>.</li>
+<li>No crossover para a parte inferior, faz sentido um <b>pico de torque no início</b> (braço elevado), onde as fibras inferiores estão alinhadas. Na adução frontal, a ativação das outras porções sobe à medida que o braço desce.</li>
+<li><b>Pulôver</b>: num estudo de Marchetti e colaboradores, a ativação do peitoral maior foi maior que a do grande dorsal — com o braço bem flexionado, o braço de momento do grande dorsal parece pequeno.</li>
+<li>Supino inclinado a ~15° × reto: mais ativação clavicular no inclinado e mais esternocostal no reto, confirmando o que a biomecânica já sugeria.</li></ul>
+
+<h2 id="lab">Qual exercício para qual porção</h2>
+<div class="lab">
+<select id="ex"></select>
+<div class="bars" id="eb"></div>
+<p id="et" class="src"></p>
+</div>
+<p class="src">Ênfase relativa qualitativa, a partir das funções e dos estudos citados na aula. Todas as porções trabalham em todos os exercícios; muda a ênfase.</p>
+
+<h2 id="bracos">Braços de momento e tamanho</h2>
+<ul><li>O peitoral maior é o <b>motor primário da adução horizontal</b>. Tem também grande braço para <b>adução no plano frontal</b> (sobretudo a parte inferior).</li>
+<li>Na <b>flexão</b>, o braço da porção clavicular cresce até ~100–120° e depois cai: flexionar muito além de ~120° provavelmente não ajuda o peitoral.</li>
+<li>Área de secção: não é o maior músculo do membro superior — o tríceps chega a ser maior.</li>
+<li>Braço de momento pequeno ≠ sem hipertrofia. Em desvantagem mecânica (principalmente alongado), o músculo precisa fazer mais força. Só estudos de hipertrofia confirmam.</li>
+<li>Deltoide e peitoral são muito sinérgicos: ainda não se sabe se o desenvolvimento hipertrofia mais o deltoide que o supino.</li></ul>
+
+<h2 id="excursao">Excursão funcional e alongamento</h2>
+<ul><li>Fusiforme → <b>grande excursão</b>: dá para estimular o peitoral em comprimentos bem diferentes.</li>
+<li>Num modelo do supino, as fibras <b>inferiores</b> (costelas 5–6 e parte abdominal) chegaram a alongar <b>40–45%</b> além do comprimento de repouso no fim da excêntrica — perdendo força ativa e dependendo de tensão passiva.</li>
+<li>O estudo associa isso à ruptura do peitoral, mas <b>cautela</b>: lesão não depende só de um fator biomecânico, e o tecido se adapta à carga progressiva.</li></ul>
+
+<h2 id="supino">Supino com barra × com halteres</h2>
+<p>Ativação de peitoral e deltoide parecida; <b>tríceps bem menor com halteres</b> (Saeterbakken e colaboradores). A explicação é mecânica:</p>
+<div class="lab">
+<div><button id="bH" class="on">Halteres</button> <button id="bB">Barra</button></div>
+<label style="display:block;margin-top:8px;font-weight:700">Abertura da pegada (na barra): <span id="gv">média</span><input type="range" id="gr" min="0" max="2" step="1" value="1"></label>
+<svg viewBox="0 0 520 240" id="sup" role="img" aria-label="Vista frontal do braço no supino com forças e braços de momento"></svg>
+<div class="res"><div>Força na mão<b id="fr">—</b></div><div>Torque no ombro<b id="to">—</b></div><div>Torque no cotovelo<b id="tc">—</b></div></div>
+</div>
+<ul><li><b>Halteres</b>: só a força peso, vertical, passando sobre o cotovelo → grande torque no ombro, quase nada no cotovelo.</li>
+<li><b>Barra</b>: na adução horizontal a mão tende a escorregar para fora; o <b>atrito</b> impede e gera uma reação horizontal. Somando com o peso, a resultante fica <b>diagonal</b> e passa a ter distância também do cotovelo → mais trabalho de tríceps.</li>
+<li>Pegada mais aberta → mais braço de momento no ombro, menos no cotovelo; mais fechada → o contrário.</li>
+<li>“Halter é melhor porque tem mais braço no ombro”? Não é bem assim: com barra você usa mais carga (o tríceps ajuda) e a comparação justa é por <b>carga relativa</b> (% de 1RM).</li></ul>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-06.html"><small>Anterior</small>Aula 6 — Biomecânica muscular</a><a href="aula-08.html"><small>Próxima</small>Aula 8 — Deltoides</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF.</p>
+</main>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var E=[
+{n:'Supino reto',v:[.55,1,.6],t:'Adução horizontal pura: ênfase esternocostal.'},
+{n:'Voador (peck deck)',v:[.5,1,.55],t:'Mesma cinemática do supino reto, com torque constante (máquina de raio fixo).'},
+{n:'Supino inclinado (~15–30°)',v:[1,.75,.4],t:'Plano misto (adução horizontal + flexão): mais clavicular.'},
+{n:'Elevação frontal',v:[1,.35,.15],t:'Flexão no plano sagital: a função da clavicular.'},
+{n:'Crossover de baixo para cima',v:[1,.6,.25],t:'Diagonal ascendente alinhada às fibras claviculares.'},
+{n:'Supino declinado',v:[.35,.8,1],t:'Adução horizontal + adução frontal: feixes inferiores.'},
+{n:'Crossover de cima para baixo',v:[.3,.7,1],t:'Pico de torque com o braço elevado favorece a parte inferior.'},
+{n:'Paralela',v:[.3,.7,.9],t:'Flexão a partir da hiperextensão: as fibras claviculares não ficam alinhadas.'},
+{n:'Pulôver',v:[.3,.6,1],t:'Extensão a partir da flexão: peitoral (inferior) mais ativo que o grande dorsal.'}];
+var C=['#ff6b1a','#c62839','#2f5fd0'],N=['Clavicular','Esternocostal','Inferior/abdominal'];
+var s=$('ex');E.forEach(function(e,i){var o=document.createElement('option');o.value=i;o.textContent=e.n;s.appendChild(o)});
+function eb(){var e=E[+s.value];$('eb').innerHTML=e.v.map(function(v,i){return '<div><span>'+N[i]+'</span><span class="t" style="width:'+(v*100)+'%;background:'+C[i]+'"></span></div>'}).join('');$('et').textContent=e.t}
+s.onchange=eb;eb();
+var barra=false;
+function sup(){var g=+$('gr').value;$('gv').textContent=['fechada','média','aberta'][g];
+var sx=70,sy=190,ex=sx+[120,150,180][g],ey=190,tilt=barra?[-18,0,22][g]:0,hx=ex+tilt,hy=60,W=110,Fh=barra?30:0,s2='<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>';
+s2+='<line x1="'+sx+'" y1="'+sy+'" x2="'+ex+'" y2="'+ey+'" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="'+ex+'" y1="'+ey+'" x2="'+hx+'" y2="'+hy+'" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>';
+s2+='<circle cx="'+sx+'" cy="'+sy+'" r="9" fill="#ff6b1a"/><text x="'+sx+'" y="'+(sy+26)+'" text-anchor="middle" font-size="12" fill="#ff6b1a" font-weight="700">ombro</text><circle cx="'+ex+'" cy="'+ey+'" r="8" fill="#2f5fd0"/><text x="'+(ex+12)+'" y="'+(ey+22)+'" font-size="12" fill="#2f5fd0" font-weight="700">cotovelo</text>';
+if(barra)s2+='<line x1="'+(hx-90)+'" y1="'+(hy-8)+'" x2="'+(hx+60)+'" y2="'+(hy-8)+'" stroke="#888" stroke-width="8"/>';else s2+='<rect x="'+(hx-18)+'" y="'+(hy-20)+'" width="36" height="20" rx="5" fill="#888"/>';
+var dx=-Fh,dy=W,m=Math.hypot(dx,dy);
+if(barra)s2+='<line x1="'+hx+'" y1="'+hy+'" x2="'+(hx-60)+'" y2="'+hy+'" stroke="#1a8a3a" stroke-width="3" marker-end="url(#m)"/><text x="'+(hx-64)+'" y="'+(hy+14)+'" text-anchor="end" font-size="11" fill="#1a8a3a">atrito (medial)</text>';
+s2+='<line x1="'+hx+'" y1="'+hy+'" x2="'+(hx+dx/m*165)+'" y2="'+(hy+dy/m*165)+'" stroke="#c62839" stroke-width="5" marker-end="url(#m)"/><text x="'+(hx+10)+'" y="'+(hy+40)+'" font-size="12" fill="#c62839" font-weight="700">'+(barra?'resultante':'peso')+'</text>';
+$('sup').innerHTML=s2;
+function dist(px,py){var ux=dx/m,uy=dy/m;return Math.abs((px-hx)*uy-(py-hy)*ux)}
+$('fr').textContent=barra?'diagonal (peso + atrito)':'vertical (só peso)';$('to').textContent=Math.round(dist(sx,sy))+' (relativo)';$('tc').textContent=Math.round(dist(ex,ey))+' (relativo)'}
+$('bH').onclick=function(){barra=false;$('bH').className='on';$('bB').className='';sup()};$('bB').onclick=function(){barra=true;$('bB').className='on';$('bH').className='';sup()};$('gr').oninput=sup;sup();
+})();
+window.FLASH=[
+["Origem do peitoral maior","Clavícula (metade medial), esterno, cartilagens costais 1–6."],
+["Inserção","Lábio lateral do sulco intertubercular do úmero."],
+["Função principal","Adução horizontal do ombro."],
+["Porção clavicular","Flexão do ombro; quase uma entidade à parte."],
+["Parte inferior","Adução frontal com braço elevado e extensão."],
+["Inervação","Nervos peitorais lateral e medial."],
+["Paralela","Não favorece a clavicular: parte da hiperextensão."],
+["Pulôver","Peitoral mais ativo que o grande dorsal (Marchetti)."],
+["Flexão acima de ~120°","Braço da clavicular cai; pouco ganho para o peitoral."],
+["Fibras inferiores no supino","Alongam até 40–45% além do repouso."],
+["Barra × halteres","Barra: atrito gera força horizontal → mais torque no cotovelo (tríceps)."],
+["Pegada aberta","Mais ombro, menos cotovelo."]];
+window.QUIZ=[
+{p:"Qual exercício enfatiza mais a porção clavicular?",o:["Supino declinado","Crossover de cima para baixo","Supino inclinado","Pulôver"],c:2,e:"Plano misto com flexão."},
+{p:"Por que a paralela não é ideal para a clavicular?",o:["Não tem flexão","Parte da hiperextensão, com as fibras claviculares desalinhadas","Usa só tríceps","É exercício de costas"],c:1,e:"Mais feixes inferiores."},
+{p:"Por que o tríceps ativa mais no supino com barra?",o:["A barra é mais pesada","O atrito cria componente horizontal e a resultante ganha distância do cotovelo","A pegada é mais fechada","O halter isola o tríceps"],c:1,e:"Resultante diagonal."},
+{p:"Na adução no plano frontal com braço elevado, a porção mais exigida é…",o:["Clavicular","Inferior/abdominal","Nenhuma","Só deltoide"],c:1,e:"Fibras alinhadas com o braço elevado."},
+{p:"Qual nervo NÃO inerva o peitoral maior?",o:["Peitoral lateral","Peitoral medial","Axilar","Nenhum"],c:2,e:"O axilar inerva deltoide e redondo menor."},
+{p:"O peitoral maior é fusiforme. Isso significa…",o:["Pouca excursão","Grande excursão e velocidade","Penação de 45°","Pouca força"],c:1,e:"Fibras paralelas."}];
+</script>
+<script src="app.js"></script>
+</body></html>

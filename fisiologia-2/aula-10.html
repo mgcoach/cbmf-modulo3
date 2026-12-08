@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula 10 · Transporte de gases</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.tg{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.tg button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:44px}
+.tg button[aria-pressed=true]{border-color:var(--or);background:var(--orsoft)}
+.curve{position:relative;min-height:300px}.curve svg{position:absolute;inset:0;width:100%;height:100%}
+</style></head><body>
+<div class="top"><div class="in"><a href="index.html">← Fisiologia 2</a><span class="sp"></span><b>Aula 10 de 12</b></div></div>
+
+<header class="hero">
+<div>
+<div class="kick">Fisiologia 2 · Respiratório · Aula 10</div>
+<h1>Transporte de gases</h1>
+<p class="lead">Como o O₂ e o CO₂ viajam no sangue, por que a hemoglobina é indispensável, e como o músculo em treino “convence” a hemoglobina a soltar mais oxigênio.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 520 380" role="img" aria-label="Proporções do transporte de oxigênio e de gás carbônico">
+<g font-size="14" fill="currentColor">
+<text x="20" y="34" font-family="Outfit" font-size="18" font-weight="700">Oxigênio</text>
+<rect x="20" y="48" width="480" height="40" rx="10" fill="#c62839"/><rect x="20" y="48" width="10" height="40" rx="4" fill="#ffb3ba"/>
+<text x="270" y="74" text-anchor="middle" fill="#fff" font-weight="700">~98% na hemoglobina (oxi-hemoglobina)</text>
+<text x="20" y="108">~1,5–2% dissolvido no plasma</text>
+<text x="20" y="168" font-family="Outfit" font-size="18" font-weight="700">Gás carbônico</text>
+<rect x="20" y="182" width="336" height="40" rx="10" fill="#2f5fd0"/><rect x="356" y="182" width="100" height="40" fill="#7a3cf0"/><rect x="456" y="182" width="44" height="40" rx="6" fill="#6f97ff"/>
+<text x="188" y="208" text-anchor="middle" fill="#fff" font-weight="700">~70% bicarbonato</text>
+<text x="406" y="208" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">~21% Hb</text>
+<text x="20" y="244">bicarbonato (HCO₃⁻) · carbamino-hemoglobina · ~7–9% dissolvido</text>
+<rect x="20" y="276" width="480" height="84" rx="14" fill="#ff6b1a" opacity=".12"/>
+<text x="260" y="306" text-anchor="middle" font-weight="700">Só dissolvido? ~15 mL de O₂ por minuto</text>
+<text x="260" y="330" text-anchor="middle">O corpo em repouso pede ~250 mL/min → sem hemoglobina, a conta não fecha</text>
+</g></svg>
+</figure>
+</header>
+
+<main>
+<nav class="toc"><a href="#formas">3 formas</a><a href="#o2">Oxigênio</a><a href="#curva">Curva de saturação</a><a href="#desvios">O que desloca a curva</a><a href="#co2">Gás carbônico</a><a href="#co">Monóxido</a><a href="#revisao">Revisão</a></nav>
+
+<div class="box resumo"><b class="t">Em 30 segundos</b>
+Gás no sangue viaja <b>dissolvido</b>, <b>ligado à hemoglobina</b> ou <b>modificado</b>. O₂: ~98% na <b>hemoglobina</b>. CO₂: ~70% como <b>bicarbonato</b>, ~21% na hemoglobina, o resto dissolvido. Sangue arterial: PO₂ ~100 mmHg, saturação ~98%. Venoso: PO₂ ~40, ainda <b>~75% saturado</b> — reserva para o esforço. No exercício, <b>H⁺, calor, CO₂ e 2,3-BPG</b> deslocam a curva e fazem a hemoglobina <b>soltar mais O₂</b> no músculo.</div>
+
+<h2 id="formas">As três formas de transporte</h2>
+<ol><li><b>Dissolvido</b> no plasma (sem carregador). O O₂ se dissolve mal em água; o CO₂ se dissolve bem melhor.</li>
+<li><b>Ligado à hemoglobina</b> — metaloproteína da hemácia, com sítios para O₂ e CO₂ (e para H⁺).</li>
+<li><b>Modificado quimicamente</b> — o CO₂ vira <b>bicarbonato</b> (CO₂ + H₂O → ácido carbônico → H⁺ + HCO₃⁻, pela anidrase carbônica). O bicarbonato é um <b>tampão</b>: impede o sangue de acidificar.</li></ol>
+
+<h2 id="o2">Oxigênio</h2>
+<div class="box ex"><b class="t">A conta que mostra por que a hemoglobina existe</b>~3 mL de O₂ dissolvido por litro de sangue × débito de 5 L/min = <b>~15 mL de O₂ por minuto</b>. O corpo em repouso consome <b>~250 mL/min</b>. Com hemoglobina, chegam aos tecidos <b>~1 litro de O₂ por minuto</b> — sobram ~750 mL de reserva para quando a demanda subir (correr, treinar). Encéfalo e coração nunca podem ficar sem.</div>
+<ul><li>Cada hemoglobina leva <b>4 O₂</b>, um em cada grupo heme, que tem <b>ferro (Fe²⁺)</b>.</li>
+<li>Hemoglobina + O₂ = <b>oxi-hemoglobina</b>. O <b>oxímetro de dedo</b> estima essa saturação por luz (normal ~95–99%).</li>
+<li>A hemácia nasce na <b>medula óssea</b> e vive ~<b>120 dias</b>.</li>
+<li>No pulmão (PO₂ alta) o O₂ se liga; no tecido (PO₂ baixa) ele se solta — se não soltasse, de nada adiantaria.</li></ul>
+<div class="box prof"><b class="t">O professor destacou — anemia ferropriva</b>Sem ferro suficiente, o corpo não fabrica hemoglobina adequada: o paciente transporta menos O₂ e fica fraco e debilitado. <i>Precisão:</i> na anemia ferropriva o problema é haver <b>menos hemoglobina</b> (hemácias pequenas e pálidas), e não hemoglobinas que carregam “só 2 ou 3” oxigênios.</div>
+
+<h2 id="curva">A curva de saturação da hemoglobina</h2>
+<div class="box">
+<div class="tg" id="tg"><button aria-pressed="true" data-k="n">Repouso</button><button aria-pressed="false" data-k="d">Exercício intenso</button><button aria-pressed="false" data-k="e">Frio / CO₂ baixo</button></div>
+<div class="curve"><svg id="cv" role="img" aria-label="Curva de dissociação da oxi-hemoglobina"></svg></div>
+<p id="cvtxt" style="margin:8px 0 0;color:var(--mute);font-size:15px"></p>
+</div>
+<div class="scroll"><table><tr><th>Ponto</th><th>PO₂</th><th>Saturação</th><th>Leitura</th></tr>
+<tr><td>Sangue arterial (pós-hematose)</td><td>~100 mmHg</td><td>~98%</td><td>Hemoglobina quase cheia</td></tr>
+<tr><td>Sangue venoso (repouso)</td><td>~40 mmHg</td><td>~75%</td><td>“Desoxigenado” ainda tem muito O₂: é a reserva</td></tr>
+<tr><td>Hipóxia grave</td><td>~20 mmHg</td><td>~35%</td><td>Perda de força e de consciência</td></tr></table></div>
+
+<h2 id="desvios">O que muda a afinidade da hemoglobina</h2>
+<div class="scroll"><table><tr><th>Desloca para a direita (solta O₂ mais fácil)</th><th>Desloca para a esquerda (segura O₂)</th></tr>
+<tr><td>↑ H⁺ (pH mais ácido)<br>↑ Temperatura<br>↑ PCO₂<br>↑ 2,3-BPG (2,3-bifosfoglicerato, da via glicolítica)</td><td>↓ H⁺<br>↓ Temperatura<br>↓ PCO₂ (como no alvéolo)<br>↓ 2,3-BPG</td></tr></table></div>
+<p><b>No treino resistido intenso</b>: sobe H⁺ (ácido carbônico + ácido lático), sobe a temperatura (por isso suamos), sobe o CO₂ e a glicólise trabalha mais. Tudo desloca a curva para a direita: para a mesma PO₂, a hemoglobina <b>entrega mais O₂ ao músculo</b> que está trabalhando. Quanto mais intenso, maior o desvio — e o descondicionado demora mais a se ajustar.</p>
+<div class="box mem"><b class="t">Gatilho de memória</b>Músculo “<b>quente, ácido e cheio de CO₂</b>” → hemoglobina <b>abre a mão</b> e solta o O₂. Pulmão “<b>frio e com pouco CO₂</b>” → hemoglobina <b>fecha a mão</b> e pega O₂.</div>
+<p style="font-size:14.5px;color:var(--mute)"><i>Nota:</i> na aula o desvio é explicado como “priorizar a remoção de CO₂”. A interpretação clássica dos livros (efeito Bohr) enfatiza o outro lado: facilitar a <b>entrega de O₂</b> ao tecido ativo — as duas coisas acontecem juntas.</p>
+
+<h2 id="co2">Gás carbônico</h2>
+<div class="scroll"><table><tr><th>Forma</th><th>%</th><th>Como funciona</th></tr>
+<tr><td><b>Bicarbonato</b></td><td>~70%</td><td>Na hemácia, a anidrase carbônica forma ácido carbônico → H⁺ + HCO₃⁻. O <b>H⁺ se liga à hemoglobina</b> (não cai direto no plasma); o <b>HCO₃⁻ sai para o plasma em troca de cloreto</b> e vira tampão de pH</td></tr>
+<tr><td><b>Carbamino-hemoglobina</b></td><td>~21%</td><td>CO₂ ligado à parte proteica da hemoglobina; forma-se onde a PCO₂ é alta (tecidos) e se desfaz onde é baixa (pulmão)</td></tr>
+<tr><td><b>Dissolvido</b></td><td>~7–9%</td><td>Pode a qualquer momento entrar na hemácia, virar bicarbonato ou sair no pulmão</td></tr></table></div>
+<ul><li>Sempre existe CO₂ no sangue, arterial e venoso.</li>
+<li>Os níveis de O₂ e CO₂ são vigiados pelos <b>quimiorreceptores</b> (aula 9), que aceleram (taquipneia) ou desaceleram (bradipneia) a respiração.</li>
+<li>O sangue venoso é mais escuro sobretudo porque a hemoglobina está com menos O₂ (desoxi-hemoglobina).</li></ul>
+
+<h2 id="co">Monóxido de carbono (CO)</h2>
+<p>O <b>monóxido</b> se liga à hemoglobina com afinidade centenas de vezes maior que o O₂ e solta com enorme dificuldade — ocupa os sítios e o O₂ não consegue se ligar. É a causa de muitas mortes por intoxicação em ambientes fechados (queima de gás, carvão). O <b>dióxido</b> (CO₂), ao contrário, liga e solta normalmente.</p>
+
+<h2 id="revisao">Revisão ativa</h2>
+<h3>Flashcards</h3>
+<div class="cards" id="flash"></div>
+<h3>Teste rápido</h3>
+<div id="quiz"></div>
+
+<div class="nav"><a href="aula-09.html"><small>Anterior</small>Aula 9 — Músculos e controle da respiração</a><a href="aula-11.html"><small>Próxima</small>Aula 11 — Troca gasosa</a></div>
+<p class="src">Material de estudo pessoal a partir da aula do curso CBMF (referências: Guyton e McArdle), com correções de leitura crítica.</p>
+</main>
+<script>
+{
+const S=document.getElementById('cv'),T=document.getElementById('cvtxt');let k='n';
+const P50={n:27,d:35,e:21};
+const TX={n:'Repouso: P50 ~27 mmHg. A 100 mmHg, ~98%; a 40 mmHg, ~75%.',d:'Exercício: curva à direita. Na mesma PO₂ do músculo, a hemoglobina está menos saturada — ou seja, soltou mais O₂ para o tecido.',e:'Frio/CO₂ baixo: curva à esquerda. A hemoglobina segura mais O₂ (bom no pulmão, pior para entregar).'};
+const sat=(p,p50)=>{const n=2.7;return Math.pow(p,n)/(Math.pow(p,n)+Math.pow(p50,n))};
+const draw=()=>{const W=S.clientWidth,H=S.clientHeight,m={l:46,r:14,t:14,b:38},w=W-m.l-m.r,h=H-m.t-m.b;
+const x=p=>m.l+p/120*w,y=s=>m.t+(1-s)*h;
+const line=p50=>{let d='';for(let p=0;p<=120;p+=2)d+=(p?'L':'M')+x(p).toFixed(1)+' '+y(sat(p,p50)).toFixed(1);return d};
+let g='';[0,.25,.5,.75,1].forEach(s=>{g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(s)}" y2="${y(s)}" stroke="currentColor" opacity=".1"/><text x="${m.l-6}" y="${y(s)+4}" font-size="12" text-anchor="end" fill="currentColor">${s*100}%</text>`});
+[0,20,40,60,80,100,120].forEach(p=>{g+=`<text x="${x(p)}" y="${H-14}" font-size="12" text-anchor="middle" fill="currentColor">${W<420&&p%40?'':p}</text>`});
+g+=`<text x="${m.l+w/2}" y="${H}" font-size="12" text-anchor="middle" fill="currentColor">PO₂ (mmHg)</text>`;
+g+=`<line x1="${x(40)}" x2="${x(40)}" y1="${m.t}" y2="${m.t+h}" stroke="#2f5fd0" stroke-dasharray="4 5"/><text x="${x(40)+4}" y="${m.t+h-6}" font-size="12" fill="#2f5fd0">tecido</text>`;
+g+=`<line x1="${x(100)}" x2="${x(100)}" y1="${m.t}" y2="${m.t+h}" stroke="#c62839" stroke-dasharray="4 5"/><text x="${x(100)-4}" y="${m.t+h-6}" font-size="12" text-anchor="end" fill="#c62839">pulmão</text>`;
+if(k!=='n')g+=`<path d="${line(27)}" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/>`;
+g+=`<path d="${line(P50[k])}" fill="none" stroke="#ff6b1a" stroke-width="3.5"/>`;
+const s40=sat(40,P50[k]);g+=`<circle cx="${x(40)}" cy="${y(s40)}" r="5" fill="#ff6b1a"/><text x="${x(40)+8}" y="${y(s40)-6}" font-size="13" fill="currentColor">${Math.round(s40*100)}%</text>`;
+S.innerHTML=g;T.textContent=TX[k]};
+const ro=new ResizeObserver(draw);ro.observe(S);
+const tg=document.getElementById('tg');tg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;k=b.dataset.k;tg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+}
+window.FLASH=[
+["3 formas de transportar gás","Dissolvido, ligado à hemoglobina e modificado (bicarbonato)."],
+["Onde vai ~98% do O₂","Na hemoglobina (oxi-hemoglobina)."],
+["O₂ dissolvido por minuto","~15 mL — muito abaixo dos ~250 mL/min de consumo em repouso."],
+["Quantos O₂ por hemoglobina","4 (um por grupo heme com ferro)."],
+["Saturação do sangue venoso em repouso","~75% (PO₂ ~40 mmHg)."],
+["Fatores que desviam a curva para a direita","↑H⁺, ↑temperatura, ↑PCO₂, ↑2,3-BPG."],
+["Efeito do exercício na curva","Desvio à direita: hemoglobina entrega mais O₂ ao músculo."],
+["Principal forma de transporte do CO₂","Bicarbonato (~70%)."],
+["Troca de cloreto","O HCO₃⁻ sai da hemácia para o plasma em troca de Cl⁻."],
+["Carbamino-hemoglobina","CO₂ ligado à hemoglobina (~21%)."],
+["Monóxido de carbono","Liga-se à hemoglobina com afinidade enorme e quase não solta."]];
+window.QUIZ=[
+{p:"Por que o O₂ dissolvido sozinho não manteria o corpo vivo?",o:["Porque é tóxico","Porque entrega só ~15 mL/min contra ~250 mL/min de demanda","Porque vira bicarbonato","Porque não atravessa o capilar"],c:1,e:"A hemoglobina multiplica a capacidade de transporte."},
+{p:"Com PO₂ de 40 mmHg em repouso, a saturação é cerca de…",o:["20%","50%","75%","98%"],c:2,e:"O sangue venoso ainda tem bastante O₂ de reserva."},
+{p:"Qual destes desvia a curva para a esquerda?",o:["Aumento de temperatura","Aumento de H⁺","Queda da PCO₂","Aumento de 2,3-BPG"],c:2,e:"Menos CO₂ aumenta a afinidade — como no alvéolo."},
+{p:"No músculo em treino intenso, a hemoglobina…",o:["Segura mais O₂","Solta mais O₂","Para de transportar","Vira carbamino-hemoglobina"],c:1,e:"Calor, ácido e CO₂ deslocam a curva para a direita."},
+{p:"Qual a principal forma de transporte do CO₂?",o:["Dissolvido","Carbamino-hemoglobina","Bicarbonato","Ligado ao ferro"],c:2,e:"~70% vira bicarbonato, que ainda tampona o pH."},
+{p:"O que acontece com o H⁺ gerado na hemácia?",o:["Cai direto no plasma","Liga-se à hemoglobina","Sai pelo pulmão","Vira O₂"],c:1,e:"A hemoglobina tampona o H⁺."},
+{p:"Por que o monóxido de carbono é tão perigoso?",o:["Acidifica o sangue","Ocupa a hemoglobina e quase não solta","Destrói o pulmão","Aumenta o bicarbonato"],c:1,e:"Sem sítios livres, o O₂ não é transportado."}];
+</script>
+<script src="app.js"></script>
+</body></html>
